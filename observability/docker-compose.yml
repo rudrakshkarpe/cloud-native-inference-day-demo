@@ -1,0 +1,68 @@
+# Local observability stack for the demo: OTel Collector (tail sampling) -> Jaeger,
+# Prometheus scraping vLLM (or llm-d-inference-sim) and DCGM, Grafana with the demo dashboards.
+#
+# vLLM runs elsewhere (a GPU host behind an SSH tunnel, or the simulator), so point it here:
+#   ssh -L 8000:localhost:8000 gpu-host                  # vLLM metrics on localhost:8000
+#   ssh -R 4317:localhost:4317 gpu-host                  # vLLM sends spans back to this collector
+#   docker compose up -d
+#   docker compose --profile gpu up -d                   # on the GPU host itself, adds dcgm-exporter
+#
+# Grafana: http://localhost:3000 (anonymous viewer)   Jaeger: http://localhost:16686
+name: token-profiling
+
+services:
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.114.0
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes:
+      - ./otel-collector.yaml:/etc/otelcol/config.yaml:ro
+    ports:
+      - "4317:4317"   # OTLP gRPC in (point vLLM --otlp-traces-endpoint here)
+      - "4318:4318"   # OTLP HTTP in
+    depends_on: [jaeger]
+
+  jaeger:
+    image: jaegertracing/jaeger:2.1.0
+    ports:
+      - "16686:16686" # UI
+
+  prometheus:
+    image: prom/prometheus:v3.0.1
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.retention.time=7d
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports:
+      - "9090:9090"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  grafana:
+    image: grafana/grafana:11.4.0
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/request-anatomy.json
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports:
+      - "3000:3000"
+    depends_on: [prometheus, jaeger]
+
+  dcgm-exporter:
+    profiles: ["gpu"]
+    image: nvcr.io/nvidia/k8s/dcgm-exporter:3.3.9-3.6.1-ubuntu22.04
+    # dcp-metrics-included.csv adds the profiling counters (SM active, tensor active, DRAM active)
+    command: ["-f", "/etc/dcgm-exporter/dcp-metrics-included.csv"]
+    cap_add: [SYS_ADMIN]
+    ports:
+      - "9400:9400"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

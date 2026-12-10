@@ -1,0 +1,16 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  # vLLM or llm-d-inference-sim (both expose vllm:* metrics on /metrics)
+  - job_name: vllm
+    static_configs:
+      - targets: ["host.docker.internal:8000"]
+        labels:
+          track: gpu
+
+  # dcgm-exporter (compose profile "gpu", or a DaemonSet in Kubernetes)
+  - job_name: dcgm
+    static_configs:
+      - targets: ["dcgm-exporter:9400"]

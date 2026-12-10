@@ -1,0 +1,53 @@
+# OTel Collector: receive spans from vLLM (and the gateway / EPP in Track A),
+# keep the interesting ones with tail-based sampling, send them to Jaeger.
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 0.0.0.0:4317
+      http:
+        endpoint: 0.0.0.0:4318
+
+processors:
+  memory_limiter:
+    check_interval: 1s
+    limit_mib: 512
+  # Wait for the whole trace, then decide. A request is kept if ANY policy matches.
+  tail_sampling:
+    decision_wait: 15s
+    num_traces: 50000
+    policies:
+      - name: slow-requests          # anything slower than 2 s end to end
+        type: latency
+        latency:
+          threshold_ms: 2000
+      - name: slow-first-token       # vLLM records TTFT as a span attribute, in seconds
+        type: numeric_attribute
+        numeric_attribute:
+          key: gen_ai.latency.time_to_first_token
+          min_value: 1
+          max_value: 1000000
+      - name: errors
+        type: status_code
+        status_code:
+          status_codes: [ERROR]
+      - name: baseline-1-percent     # a small random sample of normal traffic for comparison
+        type: probabilistic
+        probabilistic:
+          sampling_percentage: 1
+  batch: {}
+
+exporters:
+  otlp/jaeger:
+    endpoint: jaeger:4317
+    tls:
+      insecure: true
+  debug:
+    verbosity: basic
+
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [memory_limiter, tail_sampling, batch]
+      exporters: [otlp/jaeger, debug]
