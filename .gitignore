@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Raw Nsight Systems captures embed the capture host's environment
+# (hostname, SSH client address). Publish the CSV summaries instead.
+*.nsys-rep
+*.sqlite
+*.qdstrm
+
+# Keys and local state
+*.pem
+*-key
+.env
+.DS_Store
