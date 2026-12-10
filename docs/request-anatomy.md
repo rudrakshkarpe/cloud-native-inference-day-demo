@@ -2,15 +2,54 @@
 
 Every number in this repo maps to one stage of this path. Learn the path first; the tools come after.
 
+One request, end to end. Timings are a typical request from our OTel traces
+(Qwen2.5-7B on L40S, concurrency 32, 1,024 prompt tokens, 256 output tokens).
+
 ```mermaid
-flowchart LR
-    C[Client] --> G[Gateway<br/>Envoy / Istio]
-    G --> E[EPP<br/>endpoint picker]
-    E --> Q[Engine queue<br/>waiting requests]
-    Q --> P[Prefill<br/>process the prompt]
-    P --> D[Decode<br/>one token per step]
-    D --> S[Stream<br/>tokens back]
-    S --> C
+sequenceDiagram
+    autonumber
+    participant C as Client
+    participant G as Gateway (Envoy)
+    participant E as EPP (llm-d router)
+    participant A as vLLM API server
+    participant S as EngineCore scheduler
+    participant K as KV cache manager
+    participant W as GPU worker
+
+    C->>G: POST /v1/completions (stream)
+    G->>E: ext-proc: which pod?
+    Note over E: admission queue<br/>filters, scorers (prefix affinity,<br/>KV usage, queue depth), picker
+    E-->>G: target pod
+    G->>A: forward request
+    A->>A: tokenize 1,024 tokens
+    A->>S: add request (ZMQ)
+    Note over S: waiting queue<br/>typical 0 ms, slowest 1.8 s
+    S->>K: allocate blocks, look up prefix cache
+    K-->>S: cached blocks + free blocks
+    rect rgba(37, 125, 224, 0.12)
+        Note over S,W: PREFILL 346 ms (chunked, shares steps with other requests' decodes)
+        S->>W: step: prefill chunk + running decodes
+        W-->>S: KV cache written, first token sampled
+    end
+    S-->>A: token 1
+    A-->>C: first token (TTFT 514 ms)
+    rect rgba(0, 184, 148, 0.12)
+        Note over S,W: DECODE 8.6 s = 255 steps x ~34 ms (TPOT), batched with ~31 other requests
+        loop every step
+            S->>K: need a new block?
+            alt KV cache full
+                K-->>S: no free block
+                S->>S: preempt a request, free its blocks (recomputed later)
+            end
+            S->>W: step: one token for every running request
+            W-->>S: sampled tokens
+            S-->>A: new token
+            A-->>C: SSE chunk
+        end
+    end
+    A-->>C: [DONE] (E2E 9.1 s)
+    S->>K: free blocks (kept in prefix cache until evicted)
+    K--)E: KV events (ZMQ) update the block index
 ```
 
 | Stage | What happens | Owner | Typical tool |

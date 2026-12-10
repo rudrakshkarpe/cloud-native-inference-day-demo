@@ -9,10 +9,107 @@ and shows the tool that answers the question at each step.
 
 > **Tracing finds the slow stage. Profiling explains it.**
 
+## Architecture
+
+Thick arrows are the request path. Dotted arrows are telemetry, the KV-cache feedback loop, and where each profiler attaches.
+
 ```mermaid
 flowchart LR
-    C[Client] --> G[Gateway] --> E[EPP<br/>picks the pod] --> Q[Queue] --> P[Prefill] --> D[Decode] --> S[Stream]
+    U(["Client<br/>OpenAI-compatible API"])
+
+    subgraph K8S["Kubernetes cluster"]
+        direction LR
+
+        subgraph GW["① Gateway · Envoy (Istio / Envoy Gateway)"]
+            direction TB
+            LIS["Listener · TLS · auth"]
+            HR["HTTPRoute → InferencePool"]
+            LIS --> HR
+        end
+
+        subgraph EPP["② llm-d router · Endpoint Picker (ext-proc)"]
+            direction TB
+            ADM["Admission<br/>flow-control queue"]
+            FIL["Filters<br/>model · LoRA · health"]
+            SCO["Scorers<br/>prefix-cache affinity<br/>KV usage · queue depth"]
+            PICK["Picker → target pod"]
+            IDX[("KV block index")]
+            ADM --> FIL --> SCO --> PICK
+            IDX -.-> SCO
+        end
+
+        subgraph POD["vLLM pod · 1 of N in the InferencePool"]
+            direction TB
+            API["③ API server process<br/>tokenize · detokenize · SSE stream"]
+            subgraph CORE["④ EngineCore process"]
+                direction TB
+                SCH["Scheduler<br/>waiting → running<br/>chunked prefill · preemption"]
+                KVM["KV cache manager<br/>16-token blocks · prefix cache"]
+                SCH <--> KVM
+            end
+            subgraph GPU["⑤ GPU worker · NVIDIA L40S"]
+                direction TB
+                PF["Prefill<br/>prompt → KV cache"]
+                DC["Decode<br/>one token per step<br/>CUDA graph replay"]
+                PF --> DC
+            end
+            API -- "ZMQ" --> SCH
+            SCH -- "batch per step" --> PF
+            DC -- "sampled tokens" --> API
+        end
+    end
+
+    subgraph OBS["Always on"]
+        direction TB
+        OTC["OTel Collector<br/>tail sampling"] --> JAE["Jaeger"]
+        DCGM["dcgm-exporter"] --> PROM["Prometheus"]
+        JAE --> GRAF["Grafana"]
+        PROM --> GRAF
+    end
+
+    subgraph PROF["On demand, short windows"]
+        direction TB
+        PYS["py-spy · CPU stacks"]
+        TOR["PyTorch profiler → Perfetto"]
+        NSY["Nsight Systems · NVTX steps"]
+    end
+
+    U ==> LIS
+    HR == "ext-proc: which pod?" ==> ADM
+    PICK == "target pod" ==> HR
+    HR ==> API
+    API ==> U
+
+    KVM -. "KV events (ZMQ)" .-> IDX
+    API -. "/metrics: queue, KV usage" .-> SCO
+    EPP -. "spans llm_d.epp.*" .-> OTC
+    API -. "span llm_request" .-> OTC
+    API -. "/metrics vllm:*" .-> PROM
+    GPU -. "SM / tensor / DRAM counters" .-> DCGM
+    PYS -.-> API
+    PYS -.-> CORE
+    TOR -.-> GPU
+    NSY -.-> GPU
+
+    classDef hot stroke:#f47230,stroke-width:2px
+    classDef gpu stroke:#00b894,stroke-width:2px
+    classDef tel stroke:#257de0,stroke-width:2px
+    class SCO,PICK,SCH,KVM hot
+    class PF,DC gpu
+    class OTC,JAE,PROM,GRAF,DCGM,PYS,TOR,NSY tel
 ```
+
+| # | Component | Where latency hides | Signal |
+|---|---|---|---|
+| ① | Gateway | TLS, auth, retries | Envoy access logs and spans |
+| ② | EPP | Admission queue; a routing choice that misses the prefix cache (case 1) | `llm_d.epp.*` span attributes, Go pprof |
+| ③ | API server | Tokenizing long prompts, detokenizing and streaming | py-spy |
+| ④ | EngineCore | Queue time, preemption when KV blocks run out (case 3), CPU work between steps (case 2) | `gen_ai.latency.*` span attributes, `vllm:*` metrics, NVTX step names |
+| ⑤ | GPU worker | Prefill chunks sharing steps with decodes; idle gaps between kernels | DCGM, PyTorch profiler, Nsight Systems |
+
+Orange outlines: where scheduling decisions are made. Green: GPU work. Blue: observability.
+
+The request lifecycle with real timings from our traces is in [docs/request-anatomy.md](docs/request-anatomy.md).
 
 ## Headline results
 
