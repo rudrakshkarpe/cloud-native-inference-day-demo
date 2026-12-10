@@ -11,93 +11,64 @@ and shows the tool that answers the question at each step.
 
 ## Architecture
 
-Thick arrows are the request path. Dotted arrows are telemetry, the KV-cache feedback loop, and where each profiler attaches.
+### 1. The request path
+
+Read top to bottom. Thick arrows carry the request; dotted arrows are the feedback the router uses to pick a pod.
 
 ```mermaid
-flowchart LR
-    U(["Client<br/>OpenAI-compatible API"])
+flowchart TB
+    U(["Client · POST /v1/completions · stream=true"])
 
-    subgraph K8S["Kubernetes cluster"]
+    subgraph GW["① Gateway · Envoy (Istio or Envoy Gateway)"]
         direction LR
-
-        subgraph GW["① Gateway · Envoy (Istio / Envoy Gateway)"]
-            direction TB
-            LIS["Listener · TLS · auth"]
-            HR["HTTPRoute → InferencePool"]
-            LIS --> HR
-        end
-
-        subgraph EPP["② llm-d router · Endpoint Picker (ext-proc)"]
-            direction TB
-            ADM["Admission<br/>flow-control queue"]
-            FIL["Filters<br/>model · LoRA · health"]
-            SCO["Scorers<br/>prefix-cache affinity<br/>KV usage · queue depth"]
-            PICK["Picker → target pod"]
-            IDX[("KV block index")]
-            ADM --> FIL --> SCO --> PICK
-            IDX -.-> SCO
-        end
-
-        subgraph POD["vLLM pod · 1 of N in the InferencePool"]
-            direction TB
-            API["③ API server process<br/>tokenize · detokenize · SSE stream"]
-            subgraph CORE["④ EngineCore process"]
-                direction TB
-                SCH["Scheduler<br/>waiting → running<br/>chunked prefill · preemption"]
-                KVM["KV cache manager<br/>16-token blocks · prefix cache"]
-                SCH <--> KVM
-            end
-            subgraph GPU["⑤ GPU worker · NVIDIA L40S"]
-                direction TB
-                PF["Prefill<br/>prompt → KV cache"]
-                DC["Decode<br/>one token per step<br/>CUDA graph replay"]
-                PF --> DC
-            end
-            API -- "ZMQ" --> SCH
-            SCH -- "batch per step" --> PF
-            DC -- "sampled tokens" --> API
-        end
+        LIS["Listener<br/>TLS · auth · rate limits"] --> HR["HTTPRoute<br/>→ InferencePool"]
     end
 
-    subgraph OBS["Always on"]
+    subgraph EPP["② llm-d router · Endpoint Picker (Envoy ext-proc)"]
+        direction LR
+        ADM["Admission<br/>flow-control queue"] --> FIL["Filters<br/>model · LoRA · health"] --> SCO["Scorers<br/>prefix-cache affinity<br/>KV usage · queue depth"] --> PICK["Picker<br/>→ target pod"]
+        IDX[("KV block index<br/>which pod holds<br/>which prefix")]
+        IDX -.-> SCO
+    end
+
+    subgraph POD["vLLM pod · 1 of N in the InferencePool"]
         direction TB
-        OTC["OTel Collector<br/>tail sampling"] --> JAE["Jaeger"]
-        DCGM["dcgm-exporter"] --> PROM["Prometheus"]
-        JAE --> GRAF["Grafana"]
-        PROM --> GRAF
+        API["③ API server process<br/>tokenize prompt · detokenize · SSE stream"]
+
+        subgraph CORE["④ EngineCore process"]
+            direction LR
+            WQ["Waiting queue"] --> SCH["Scheduler<br/>builds one batch per step<br/>chunked prefill · preemption"]
+            SCH <--> KVM["KV cache manager<br/>16-token blocks · prefix cache<br/>evicts least recently freed"]
+        end
+
+        subgraph GPU["⑤ GPU worker · NVIDIA L40S · Qwen2.5-7B bf16"]
+            direction LR
+            PF["Prefill<br/>all prompt tokens at once<br/>writes the KV cache"] --> DC["Decode<br/>one token per running request<br/>per step · CUDA graph replay"]
+            DC --> SMP["Sampler<br/>next token"]
+        end
+
+        API -- "add request (ZMQ)" --> WQ
+        SCH -- "batch for this step" --> PF
+        SMP -- "new tokens" --> API
     end
 
-    subgraph PROF["On demand, short windows"]
-        direction TB
-        PYS["py-spy · CPU stacks"]
-        TOR["PyTorch profiler → Perfetto"]
-        NSY["Nsight Systems · NVTX steps"]
-    end
+    OUT(["Client receives tokens<br/>TTFT = queue + prefill · TPOT = one decode step"])
 
     U ==> LIS
     HR == "ext-proc: which pod?" ==> ADM
-    PICK == "target pod" ==> HR
-    HR ==> API
-    API ==> U
+    PICK == "route to chosen pod" ==> API
+    API ==> OUT
 
-    KVM -. "KV events (ZMQ)" .-> IDX
-    API -. "/metrics: queue, KV usage" .-> SCO
-    EPP -. "spans llm_d.epp.*" .-> OTC
-    API -. "span llm_request" .-> OTC
-    API -. "/metrics vllm:*" .-> PROM
-    GPU -. "SM / tensor / DRAM counters" .-> DCGM
-    PYS -.-> API
-    PYS -.-> CORE
-    TOR -.-> GPU
-    NSY -.-> GPU
+    KVM -. "KV events: blocks stored / evicted (ZMQ)" .-> IDX
+    API -. "/metrics: waiting requests, KV usage" .-> SCO
 
     classDef hot stroke:#f47230,stroke-width:2px
     classDef gpu stroke:#00b894,stroke-width:2px
-    classDef tel stroke:#257de0,stroke-width:2px
     class SCO,PICK,SCH,KVM hot
-    class PF,DC gpu
-    class OTC,JAE,PROM,GRAF,DCGM,PYS,TOR,NSY tel
+    class PF,DC,SMP gpu
 ```
+
+Orange: where scheduling decisions are made. Green: GPU work.
 
 | # | Component | Where latency hides | Signal |
 |---|---|---|---|
@@ -107,7 +78,55 @@ flowchart LR
 | ④ | EngineCore | Queue time, preemption when KV blocks run out (case 3), CPU work between steps (case 2) | `gen_ai.latency.*` span attributes, `vllm:*` metrics, NVTX step names |
 | ⑤ | GPU worker | Prefill chunks sharing steps with decodes; idle gaps between kernels | DCGM, PyTorch profiler, Nsight Systems |
 
-Orange outlines: where scheduling decisions are made. Green: GPU work. Blue: observability.
+### 2. Where each signal comes from
+
+Always-on signals feed the dashboards. Profilers attach for a few seconds when a trace says where to look.
+
+```mermaid
+flowchart LR
+    subgraph PROF["On demand · seconds"]
+        direction TB
+        PYS["py-spy<br/>Python stacks · ~0.3% cost"]
+        TOR["PyTorch profiler<br/>kernels + gaps → Perfetto<br/>TPOT p99 2x while open"]
+        NSY["Nsight Systems<br/>CUDA API · NVTX step names"]
+    end
+
+    subgraph STACK["Serving stack"]
+        direction TB
+        S1["① Gateway"]
+        S2["② EPP"]
+        S3["③ API server"]
+        S4["④ EngineCore"]
+        S5["⑤ GPU worker"]
+        S1 --> S2 --> S3 --> S4 --> S5
+    end
+
+    subgraph ON["Always on"]
+        direction TB
+        OTC["OTel Collector<br/>tail sampling: slow, errors, 1%"]
+        JAE["Jaeger<br/>one trace per request"]
+        PROM["Prometheus<br/>vllm:* · DCGM_FI_*"]
+        DCGM["dcgm-exporter<br/>SM · tensor · DRAM active"]
+        GRAF["Grafana<br/>request anatomy · GPU truth"]
+        OTC --> JAE --> GRAF
+        DCGM --> PROM --> GRAF
+    end
+
+    PYS -.-> S3
+    PYS -.-> S4
+    TOR -.-> S5
+    NSY -.-> S4
+    NSY -.-> S5
+
+    S1 -. "spans" .-> OTC
+    S2 -. "spans llm_d.epp.*" .-> OTC
+    S3 -. "span llm_request<br/>gen_ai.latency.*" .-> OTC
+    S3 -. "/metrics vllm:*" .-> PROM
+    S5 -. "GPU counters" .-> DCGM
+
+    classDef tel stroke:#257de0,stroke-width:2px
+    class OTC,JAE,PROM,DCGM,GRAF,PYS,TOR,NSY tel
+```
 
 The request lifecycle with real timings from our traces is in [docs/request-anatomy.md](docs/request-anatomy.md).
 
