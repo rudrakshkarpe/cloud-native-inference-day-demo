@@ -1,0 +1,69 @@
+[18:56:20] ===== run start =====
+NVIDIA L40S, 570.211.01, 46068 MiB
+0.32.0+cu129
+[18:56:28] START base wrap='' args: 
+[18:57:21] healthy base ()
+[18:57:53] bench warmup: Output token throughput (tok/s): 337.84 ;Median TTFT (ms): 378.85 ;P99 TTFT (ms): 609.25 ;Median TPOT (ms): 22.26 ;P99 TPOT (ms): 23.25 ;
+[18:59:46] bench base_c1: Output token throughput (tok/s): 49.29 ;Median TTFT (ms): 30.78 ;P99 TTFT (ms): 32.96 ;Median TPOT (ms): 20.25 ;P99 TPOT (ms): 20.27 ;
+[19:00:29] bench base_c8: Output token throughput (tok/s): 358.59 ;Median TTFT (ms): 74.70 ;P99 TTFT (ms): 651.37 ;Median TPOT (ms): 21.32 ;P99 TPOT (ms): 23.39 ;
+[19:01:31] bench base_c32: Output token throughput (tok/s): 936.10 ;Median TTFT (ms): 523.04 ;P99 TTFT (ms): 1522.44 ;Median TPOT (ms): 34.01 ;P99 TPOT (ms): 35.92 ;
+[19:02:45] bench base_c64: Output token throughput (tok/s): 1548.72 ;Median TTFT (ms): 307.53 ;P99 TTFT (ms): 4472.49 ;Median TPOT (ms): 33.39 ;P99 TPOT (ms): 49.56 ;
+[19:03:33] bench prefix_on: Output token throughput (tok/s): 647.04 ;Median TTFT (ms): 158.44 ;P99 TTFT (ms): 845.27 ;Median TPOT (ms): 22.44 ;P99 TPOT (ms): 23.28 ;
+[19:04:14] bench kv_full_s256: Output token throughput (tok/s): 1536.11 ;Median TTFT (ms): 805.30 ;P99 TTFT (ms): 2695.26 ;Median TPOT (ms): 32.56 ;P99 TPOT (ms): 33.18 ;
+[19:04:21] START noprefix wrap='' args: --no-enable-prefix-caching
+[19:04:57] healthy noprefix ()
+[19:05:18] bench warmup_np: Output token throughput (tok/s): 335.77 ;Median TTFT (ms): 433.03 ;P99 TTFT (ms): 636.83 ;Median TPOT (ms): 22.02 ;P99 TPOT (ms): 23.33 ;
+[19:06:39] bench prefix_off: Output token throughput (tok/s): 357.03 ;Median TTFT (ms): 687.87 ;P99 TTFT (ms): 2489.04 ;Median TPOT (ms): 38.95 ;P99 TPOT (ms): 41.76 ;
+[19:06:53] START otel wrap='env OTEL_SERVICE_NAME=vllm' args: --otlp-traces-endpoint http://localhost:4317
+[19:07:29] healthy otel ()
+[19:08:02] bench warmup_otel: Output token throughput (tok/s): 336.41 ;Median TTFT (ms): 395.52 ;P99 TTFT (ms): 638.02 ;Median TPOT (ms): 22.29 ;P99 TPOT (ms): 23.35 ;
+[19:09:05] bench otel_c32: Output token throughput (tok/s): 922.44 ;Median TTFT (ms): 509.42 ;P99 TTFT (ms): 2288.72 ;Median TPOT (ms): 33.79 ;P99 TPOT (ms): 35.51 ;
+[19:09:22] START oteldetail wrap='env OTEL_SERVICE_NAME=vllm' args: --otlp-traces-endpoint http://localhost:4317 --collect-detailed-traces all
+[19:09:58] healthy oteldetail ()
+[19:10:31] bench warmup_od: Output token throughput (tok/s): 336.62 ;Median TTFT (ms): 394.68 ;P99 TTFT (ms): 634.90 ;Median TPOT (ms): 22.29 ;P99 TPOT (ms): 23.34 ;
+[19:11:34] bench oteldetail_c32: Output token throughput (tok/s): 922.38 ;Median TTFT (ms): 512.92 ;P99 TTFT (ms): 2436.94 ;Median TPOT (ms): 33.87 ;P99 TPOT (ms): 35.55 ;
+[19:11:41] START torch_async wrap='' args: --async-scheduling --profiler-config {"profiler":"torch","torch_profiler_dir":"/home/guest/profiles/async","torch_profiler_with_stack":false,"active_iterations":200}
+[19:12:17] healthy torch_async ()
+[19:12:50] bench warmup_async: Output token throughput (tok/s): 336.54 ;Median TTFT (ms): 393.89 ;P99 TTFT (ms): 632.37 ;Median TPOT (ms): 22.30 ;P99 TPOT (ms): 23.36 ;
+[19:13:52] bench sched_async_c32: Output token throughput (tok/s): 924.69 ;Median TTFT (ms): 507.06 ;P99 TTFT (ms): 2420.37 ;Median TPOT (ms): 33.72 ;P99 TPOT (ms): 35.44 ;
+[19:14:07] profile window open (torchcap_async)
+[19:14:24] profile window closed (torchcap_async)
+[19:14:40] bench torchcap_async: Output token throughput (tok/s): 856.04 ;Median TTFT (ms): 92.79 ;P99 TTFT (ms): 182.87 ;Median TPOT (ms): 26.62 ;P99 TPOT (ms): 68.54 ;
+[19:15:07] START torch_noasync wrap='' args: --no-async-scheduling --profiler-config {"profiler":"torch","torch_profiler_dir":"/home/guest/profiles/noasync","torch_profiler_with_stack":false,"active_iterations":200}
+[19:15:59] healthy torch_noasync ()
+[19:16:33] bench warmup_noasync: Output token throughput (tok/s): 321.78 ;Median TTFT (ms): 306.33 ;P99 TTFT (ms): 626.38 ;Median TPOT (ms): 23.69 ;P99 TPOT (ms): 24.46 ;
+[19:17:38] bench sched_noasync_c32: Output token throughput (tok/s): 890.59 ;Median TTFT (ms): 338.36 ;P99 TTFT (ms): 2262.02 ;Median TPOT (ms): 35.66 ;P99 TPOT (ms): 36.88 ;
+[19:17:53] profile window open (torchcap_noasync)
+[19:18:09] profile window closed (torchcap_noasync)
+[19:18:26] bench torchcap_noasync: Output token throughput (tok/s): 838.00 ;Median TTFT (ms): 73.35 ;P99 TTFT (ms): 153.27 ;Median TPOT (ms): 28.33 ;P99 TPOT (ms): 66.97 ;
+[19:18:53] START torch_eager wrap='' args: --no-async-scheduling --enforce-eager --profiler-config {"profiler":"torch","torch_profiler_dir":"/home/guest/profiles/eager","torch_profiler_with_stack":false,"active_iterations":200}
+[19:19:21] healthy torch_eager ()
+[19:19:56] bench warmup_eager: Output token throughput (tok/s): 310.13 ;Median TTFT (ms): 312.46 ;P99 TTFT (ms): 685.72 ;Median TPOT (ms): 24.61 ;P99 TPOT (ms): 25.35 ;
+[19:21:03] bench sched_eager_c32: Output token throughput (tok/s): 862.14 ;Median TTFT (ms): 342.55 ;P99 TTFT (ms): 2445.04 ;Median TPOT (ms): 36.79 ;P99 TPOT (ms): 37.93 ;
+[19:21:18] profile window open (torchcap_eager)
+[19:22:16] profile window closed (torchcap_eager)
+[19:22:34] bench torchcap_eager: Output token throughput (tok/s): 398.88 ;Median TTFT (ms): 83.72 ;P99 TTFT (ms): 162.82 ;Median TPOT (ms): 29.59 ;P99 TPOT (ms): 231.75 ;
+[19:23:02] START pyspy wrap='py-spy record --subprocesses --nonblocking --rate 50 --format raw -o /home/guest/results/pyspy_c32.txt --' args: 
+[19:23:38] healthy pyspy ()
+[19:24:11] bench warmup_ps: Output token throughput (tok/s): 337.20 ;Median TTFT (ms): 386.30 ;P99 TTFT (ms): 621.47 ;Median TPOT (ms): 22.28 ;P99 TPOT (ms): 23.30 ;
+[19:25:13] bench pyspy_c32: Output token throughput (tok/s): 922.28 ;Median TTFT (ms): 511.36 ;P99 TTFT (ms): 2273.94 ;Median TPOT (ms): 33.80 ;P99 TPOT (ms): 35.53 ;
+[19:25:21] START nsys wrap='nsys profile -t cuda,nvtx --capture-range=cudaProfilerApi --capture-range-end=stop -o /home/guest/results/nsys_c32 --force-overwrite true' args: --enable-layerwise-nvtx-tracing --profiler-config {"profiler":"cuda"}
+[19:26:01] healthy nsys ()
+[19:26:34] bench warmup_ns: Output token throughput (tok/s): 336.82 ;Median TTFT (ms): 393.05 ;P99 TTFT (ms): 630.08 ;Median TPOT (ms): 22.28 ;P99 TPOT (ms): 23.32 ;
+[19:26:49] profile window open (nsyscap)
+[19:27:01] profile window closed (nsyscap)
+[19:27:26] bench nsyscap: Output token throughput (tok/s): 771.83 ;Median TTFT (ms): 507.63 ;P99 TTFT (ms): 2460.03 ;Median TPOT (ms): 33.91 ;P99 TPOT (ms): 62.61 ;
+Generating SQLite file /home/guest/results/nsys_c32.sqlite from /home/guest/results/nsys_c32.nsys-rep
+Processing [/home/guest/results/nsys_c32.sqlite] with [/opt/nvidia/nsight-systems/2024.6.2/host-linux-x64/reports/cuda_gpu_kern_sum.py] to [/home/guest/results/nsys_c32_cuda_gpu_kern_sum.csv]... PROCESSED
+
+Processing [/home/guest/results/nsys_c32.sqlite] with [/opt/nvidia/nsight-systems/2024.6.2/host-linux-x64/reports/nvtx_sum.py] to [/home/guest/results/nsys_c32_nvtx_sum.csv]... PROCESSED
+
+Processing [/home/guest/results/nsys_c32.sqlite] with [/opt/nvidia/nsight-systems/2024.6.2/host-linux-x64/reports/cuda_api_sum.py] to [/home/guest/results/nsys_c32_cuda_api_sum.csv]... PROCESSED
+
+[19:28:03] START kvsmall64 wrap='' args: --num-gpu-blocks-override 1024 --max-num-seqs 64
+[19:28:51] healthy kvsmall64 ()
+[19:30:07] bench kv_small_s64: Output token throughput (tok/s): 727.10 ;Median TTFT (ms): 23224.87 ;P99 TTFT (ms): 31932.43 ;Median TPOT (ms): 27.02 ;P99 TPOT (ms): 51.80 ;
+[19:30:15] START kvsmall16 wrap='' args: --num-gpu-blocks-override 1024 --max-num-seqs 16
+[19:30:59] healthy kvsmall16 ()
+[19:32:18] bench kv_small_s16: Output token throughput (tok/s): 692.65 ;Median TTFT (ms): 29881.52 ;P99 TTFT (ms): 35956.24 ;Median TPOT (ms): 22.55 ;P99 TPOT (ms): 22.97 ;
+[19:32:25] ===== run done =====

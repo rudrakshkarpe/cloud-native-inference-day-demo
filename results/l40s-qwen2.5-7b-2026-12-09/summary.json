@@ -1,0 +1,11666 @@
+{
+ "bench": {
+  "base_c1": {
+   "num_prompts": 20,
+   "burstiness": 1.0,
+   "max_concurrency": 1,
+   "duration": 103.8725916819999,
+   "completed": 20,
+   "failed": 0,
+   "total_input_tokens": 20480,
+   "total_output_tokens": 5120,
+   "request_throughput": 0.1925435735851174,
+   "output_throughput": 49.29115483779005,
+   "total_token_throughput": 246.45577418895027,
+   "max_output_tokens_per_s": 50.0,
+   "max_concurrent_requests": 2,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 30.50098175003768,
+   "median_ttft_ms": 30.784476999997423,
+   "std_ttft_ms": 1.1991772884214853,
+   "p50_ttft_ms": 30.784476999997423,
+   "p90_ttft_ms": 31.783800899802372,
+   "p99_ttft_ms": 32.95517385009134,
+   "mean_tpot_ms": 20.24642967156854,
+   "median_tpot_ms": 20.24505150784267,
+   "std_tpot_ms": 0.00847563072195937,
+   "p50_tpot_ms": 20.24505150784267,
+   "p90_tpot_ms": 20.254223485097313,
+   "p99_tpot_ms": 20.267881859685502,
+   "mean_itl_ms": 20.246429671568535,
+   "median_itl_ms": 20.249363500170148,
+   "std_itl_ms": 0.23579859666151368,
+   "p50_itl_ms": 20.249363500170148,
+   "p90_itl_ms": 20.371023699772195,
+   "p99_itl_ms": 20.564864919715546,
+   "mean_e2el_ms": 5193.340548000015,
+   "median_e2el_ms": 5193.1554814998435,
+   "std_e2el_ms": 2.6442482301257337,
+   "p50_e2el_ms": 5193.1554814998435,
+   "p90_e2el_ms": 5196.13081059988,
+   "p99_e2el_ms": 5199.72800367997
+  },
+  "base_c32": {
+   "num_prompts": 192,
+   "burstiness": 1.0,
+   "max_concurrency": 32,
+   "duration": 52.50747145100013,
+   "completed": 192,
+   "failed": 0,
+   "total_input_tokens": 196608,
+   "total_output_tokens": 49152,
+   "request_throughput": 3.656622470940617,
+   "output_throughput": 936.095352560798,
+   "total_token_throughput": 4680.47676280399,
+   "max_output_tokens_per_s": 1216.0,
+   "max_concurrent_requests": 64,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 565.2211777604042,
+   "median_ttft_ms": 523.0419335002807,
+   "std_ttft_ms": 398.7239184866976,
+   "p50_ttft_ms": 523.0419335002807,
+   "p90_ttft_ms": 1329.1182365999703,
+   "p99_ttft_ms": 1522.4372975900678,
+   "mean_tpot_ms": 31.97736917620516,
+   "median_tpot_ms": 34.01375653921587,
+   "std_tpot_ms": 3.051242343624005,
+   "p50_tpot_ms": 34.01375653921587,
+   "p90_tpot_ms": 34.65154527647089,
+   "p99_tpot_ms": 35.92123434717668,
+   "mean_itl_ms": 31.97736917620516,
+   "median_itl_ms": 26.863997999953426,
+   "std_itl_ms": 26.065922113037526,
+   "p50_itl_ms": 26.863997999953426,
+   "p90_itl_ms": 27.24161269970864,
+   "p99_itl_ms": 174.45328092012005,
+   "mean_e2el_ms": 8719.450317692721,
+   "median_e2el_ms": 9235.898739499817,
+   "std_e2el_ms": 1012.3797534071928,
+   "p50_e2el_ms": 9235.898739499817,
+   "p90_e2el_ms": 9856.23962230011,
+   "p99_e2el_ms": 10230.120780400124
+  },
+  "base_c64": {
+   "num_prompts": 384,
+   "burstiness": 1.0,
+   "max_concurrency": 64,
+   "duration": 63.47451323000041,
+   "completed": 384,
+   "failed": 0,
+   "total_input_tokens": 393216,
+   "total_output_tokens": 98304,
+   "request_throughput": 6.049672229995257,
+   "output_throughput": 1548.7160908787857,
+   "total_token_throughput": 7743.580454393928,
+   "max_output_tokens_per_s": 2112.0,
+   "max_concurrent_requests": 122,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 716.1866628281454,
+   "median_ttft_ms": 307.5288150000688,
+   "std_ttft_ms": 991.7340430334315,
+   "p50_ttft_ms": 307.5288150000688,
+   "p90_ttft_ms": 2043.6769268000244,
+   "p99_ttft_ms": 4472.486598149856,
+   "mean_tpot_ms": 38.40419412065971,
+   "median_tpot_ms": 33.38756478431373,
+   "std_tpot_ms": 7.894456928341006,
+   "p50_tpot_ms": 33.38756478431373,
+   "p90_tpot_ms": 48.096411915686595,
+   "p99_tpot_ms": 49.56423130321533,
+   "mean_itl_ms": 38.40419412065971,
+   "median_itl_ms": 30.968929999971806,
+   "std_itl_ms": 32.0212971063786,
+   "p50_itl_ms": 30.968929999971806,
+   "p90_itl_ms": 31.626488899837568,
+   "p99_itl_ms": 182.42834120003863,
+   "mean_e2el_ms": 10509.25616359637,
+   "median_e2el_ms": 8765.801984000063,
+   "std_e2el_ms": 2724.8966779341654,
+   "p50_e2el_ms": 8765.801984000063,
+   "p90_e2el_ms": 14229.898276399988,
+   "p99_e2el_ms": 16720.095774349786
+  },
+  "base_c8": {
+   "num_prompts": 48,
+   "burstiness": 1.0,
+   "max_concurrency": 8,
+   "duration": 34.267961745999855,
+   "completed": 48,
+   "failed": 0,
+   "total_input_tokens": 49152,
+   "total_output_tokens": 12288,
+   "request_throughput": 1.400725270904188,
+   "output_throughput": 358.5856693514721,
+   "total_token_throughput": 1792.9283467573607,
+   "max_output_tokens_per_s": 376.0,
+   "max_concurrent_requests": 16,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 187.79628479167818,
+   "median_ttft_ms": 74.69947449999381,
+   "std_ttft_ms": 193.00545492587688,
+   "p50_ttft_ms": 74.69947449999381,
+   "p90_ttft_ms": 525.3830045000998,
+   "p99_ttft_ms": 651.3719250398071,
+   "mean_tpot_ms": 21.629016113561928,
+   "median_tpot_ms": 21.318951821569286,
+   "std_tpot_ms": 0.5777883256645515,
+   "p50_tpot_ms": 21.318951821569286,
+   "p90_tpot_ms": 22.410762024313883,
+   "p99_tpot_ms": 23.38594266149097,
+   "mean_itl_ms": 21.629016113561928,
+   "median_itl_ms": 21.34066899998288,
+   "std_itl_ms": 5.674787088602073,
+   "p50_itl_ms": 21.34066899998288,
+   "p90_itl_ms": 21.564472600175577,
+   "p99_itl_ms": 22.00541366991277,
+   "mean_e2el_ms": 5703.195393749969,
+   "median_e2el_ms": 5507.067478499948,
+   "std_e2el_ms": 286.491016894975,
+   "p50_e2el_ms": 5507.067478499948,
+   "p90_e2el_ms": 6121.16046659994,
+   "p99_e2el_ms": 6272.581696879879
+  },
+  "kv_full_s256": {
+   "num_prompts": 96,
+   "burstiness": 1.0,
+   "max_concurrency": 64,
+   "duration": 31.997712125999897,
+   "completed": 96,
+   "failed": 0,
+   "total_input_tokens": 49152,
+   "total_output_tokens": 49152,
+   "request_throughput": 3.000214503523667,
+   "output_throughput": 1536.1098258041175,
+   "total_token_throughput": 3072.219651608235,
+   "max_output_tokens_per_s": 2304.0,
+   "max_concurrent_requests": 92,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 1135.5692684166597,
+   "median_ttft_ms": 805.3035044999888,
+   "std_ttft_ms": 760.1589465940782,
+   "p50_ttft_ms": 805.3035044999888,
+   "p90_ttft_ms": 2341.4201834998494,
+   "p99_ttft_ms": 2695.2588407500343,
+   "mean_tpot_ms": 30.745701121840362,
+   "median_tpot_ms": 32.564320215264885,
+   "std_tpot_ms": 2.674896413378225,
+   "p50_tpot_ms": 32.564320215264885,
+   "p90_tpot_ms": 32.81212296673208,
+   "p99_tpot_ms": 33.17562965264228,
+   "mean_itl_ms": 30.74570112184036,
+   "median_itl_ms": 28.614983500119706,
+   "std_itl_ms": 18.998537176651553,
+   "p50_itl_ms": 28.614983500119706,
+   "p90_itl_ms": 30.143385999963357,
+   "p99_itl_ms": 174.7717090501055,
+   "mean_e2el_ms": 16846.622541677083,
+   "median_e2el_ms": 17515.36159000011,
+   "std_e2el_ms": 1858.3491195668753,
+   "p50_e2el_ms": 17515.36159000011,
+   "p90_e2el_ms": 18763.07910999981,
+   "p99_e2el_ms": 18831.192485299653
+  },
+  "kv_small_s16": {
+   "num_prompts": 96,
+   "burstiness": 1.0,
+   "max_concurrency": 64,
+   "duration": 70.96220526300021,
+   "completed": 96,
+   "failed": 0,
+   "total_input_tokens": 49152,
+   "total_output_tokens": 49152,
+   "request_throughput": 1.3528328163450485,
+   "output_throughput": 692.6504019686648,
+   "total_token_throughput": 1385.3008039373296,
+   "max_output_tokens_per_s": 740.0,
+   "max_concurrent_requests": 79,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 23907.689191260448,
+   "median_ttft_ms": 29881.519243000184,
+   "std_ttft_ms": 13531.64354836058,
+   "p50_ttft_ms": 29881.519243000184,
+   "p90_ttft_ms": 35699.25300500017,
+   "p99_ttft_ms": 35956.237683700056,
+   "mean_tpot_ms": 22.556309327319735,
+   "median_tpot_ms": 22.552916896281207,
+   "std_tpot_ms": 0.2275493113664254,
+   "p50_tpot_ms": 22.552916896281207,
+   "p90_tpot_ms": 22.8740521692758,
+   "p99_tpot_ms": 22.96963808043209,
+   "mean_itl_ms": 22.556309327319735,
+   "median_itl_ms": 21.918159500728507,
+   "std_itl_ms": 7.934706558369022,
+   "p50_itl_ms": 21.918159500728507,
+   "p90_itl_ms": 22.19271799958733,
+   "p99_itl_ms": 23.379812399707582,
+   "mean_e2el_ms": 35433.96325752084,
+   "median_e2el_ms": 41358.74954000019,
+   "std_e2el_ms": 13534.031317170098,
+   "p50_e2el_ms": 41358.74954000019,
+   "p90_e2el_ms": 47216.51529300016,
+   "p99_e2el_ms": 47533.756464499944
+  },
+  "kv_small_s64": {
+   "num_prompts": 96,
+   "burstiness": 1.0,
+   "max_concurrency": 64,
+   "duration": 67.59999895500005,
+   "completed": 96,
+   "failed": 0,
+   "total_input_tokens": 49152,
+   "total_output_tokens": 49152,
+   "request_throughput": 1.4201183651482785,
+   "output_throughput": 727.1006029559186,
+   "total_token_throughput": 1454.2012059118372,
+   "max_output_tokens_per_s": 1101.0,
+   "max_concurrent_requests": 72,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 17282.595966208322,
+   "median_ttft_ms": 23224.86810549981,
+   "std_ttft_ms": 12295.75248117329,
+   "p50_ttft_ms": 23224.86810549981,
+   "p90_ttft_ms": 28982.122619000165,
+   "p99_ttft_ms": 31932.434998949248,
+   "mean_tpot_ms": 31.187021387210596,
+   "median_tpot_ms": 27.02165518395285,
+   "std_tpot_ms": 8.420623702264024,
+   "p50_tpot_ms": 27.02165518395285,
+   "p90_tpot_ms": 45.82861424755355,
+   "p99_tpot_ms": 51.797946694227406,
+   "mean_itl_ms": 31.187021387210596,
+   "median_itl_ms": 25.26305100036552,
+   "std_itl_ms": 209.38713874479942,
+   "p50_itl_ms": 25.26305100036552,
+   "p90_itl_ms": 25.63341599989144,
+   "p99_itl_ms": 85.78101440011777,
+   "mean_e2el_ms": 33219.16389507294,
+   "median_e2el_ms": 39642.66675099998,
+   "std_e2el_ms": 11389.42672228806,
+   "p50_e2el_ms": 39642.66675099998,
+   "p90_e2el_ms": 43414.88321899988,
+   "p99_e2el_ms": 50306.431374199696
+  },
+  "nsyscap": {
+   "num_prompts": 128,
+   "burstiness": 1.0,
+   "max_concurrency": 32,
+   "duration": 42.454797619999226,
+   "completed": 128,
+   "failed": 0,
+   "total_input_tokens": 131072,
+   "total_output_tokens": 32768,
+   "request_throughput": 3.014971385464876,
+   "output_throughput": 771.8326746790083,
+   "total_token_throughput": 3859.1633733950416,
+   "max_output_tokens_per_s": 1216.0,
+   "max_concurrent_requests": 64,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 645.5969123203147,
+   "median_ttft_ms": 507.6310519998515,
+   "std_ttft_ms": 580.6025561424874,
+   "p50_ttft_ms": 507.6310519998515,
+   "p90_ttft_ms": 1581.3969081998946,
+   "p99_ttft_ms": 2460.030748160043,
+   "mean_tpot_ms": 38.90512538431383,
+   "median_tpot_ms": 33.911740415686495,
+   "std_tpot_ms": 13.305589022063396,
+   "p50_tpot_ms": 33.911740415686495,
+   "p90_tpot_ms": 61.45153347450819,
+   "p99_tpot_ms": 62.609550367883976,
+   "mean_itl_ms": 38.90512538431383,
+   "median_itl_ms": 26.812070999767457,
+   "std_itl_ms": 225.5575876176432,
+   "p50_itl_ms": 26.812070999767457,
+   "p90_itl_ms": 27.253402799669857,
+   "p99_itl_ms": 169.37809721966914,
+   "mean_e2el_ms": 10566.40388532034,
+   "median_e2el_ms": 9150.175714999932,
+   "std_e2el_ms": 3840.8056934916617,
+   "p50_e2el_ms": 9150.175714999932,
+   "p90_e2el_ms": 17248.722593399634,
+   "p99_e2el_ms": 18132.585270990392
+  },
+  "otel_c32": {
+   "num_prompts": 192,
+   "burstiness": 1.0,
+   "max_concurrency": 32,
+   "duration": 53.28455656999995,
+   "completed": 192,
+   "failed": 0,
+   "total_input_tokens": 196608,
+   "total_output_tokens": 49152,
+   "request_throughput": 3.60329544542178,
+   "output_throughput": 922.4436340279757,
+   "total_token_throughput": 4612.218170139879,
+   "max_output_tokens_per_s": 1216.0,
+   "max_concurrent_requests": 60,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 598.809676979144,
+   "median_ttft_ms": 509.41817150032875,
+   "std_ttft_ms": 471.8391762275286,
+   "p50_ttft_ms": 509.41817150032875,
+   "p90_ttft_ms": 1122.1200099999814,
+   "p99_ttft_ms": 2288.7195938598416,
+   "mean_tpot_ms": 32.358315595976535,
+   "median_tpot_ms": 33.791471817647675,
+   "std_tpot_ms": 2.859905540931985,
+   "p50_tpot_ms": 33.791471817647675,
+   "p90_tpot_ms": 34.45996007647016,
+   "p99_tpot_ms": 35.51013855066523,
+   "mean_itl_ms": 32.358315595976535,
+   "median_itl_ms": 26.912476500001503,
+   "std_itl_ms": 26.120549362635302,
+   "p50_itl_ms": 26.912476500001503,
+   "p90_itl_ms": 27.301151000028767,
+   "p99_itl_ms": 169.50703960002102,
+   "mean_e2el_ms": 8850.18015395316,
+   "median_e2el_ms": 9144.840389500132,
+   "std_e2el_ms": 993.8861014091977,
+   "p50_e2el_ms": 9144.840389500132,
+   "p90_e2el_ms": 9704.776190500617,
+   "p99_e2el_ms": 10907.353127650213
+  },
+  "oteldetail_c32": {
+   "num_prompts": 192,
+   "burstiness": 1.0,
+   "max_concurrency": 32,
+   "duration": 53.28830076399936,
+   "completed": 192,
+   "failed": 0,
+   "total_input_tokens": 196608,
+   "total_output_tokens": 49152,
+   "request_throughput": 3.6030422672008307,
+   "output_throughput": 922.3788204034126,
+   "total_token_throughput": 4611.894102017063,
+   "max_output_tokens_per_s": 1216.0,
+   "max_concurrent_requests": 64,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 606.1972952083229,
+   "median_ttft_ms": 512.9157750002378,
+   "std_ttft_ms": 493.4602906475233,
+   "p50_ttft_ms": 512.9157750002378,
+   "p90_ttft_ms": 1119.8326293997534,
+   "p99_ttft_ms": 2436.9381384005014,
+   "mean_tpot_ms": 32.331941741054024,
+   "median_tpot_ms": 33.866405400002286,
+   "std_tpot_ms": 2.969920313340199,
+   "p50_tpot_ms": 33.866405400002286,
+   "p90_tpot_ms": 34.49840766353066,
+   "p99_tpot_ms": 35.549708384549845,
+   "mean_itl_ms": 32.331941741054024,
+   "median_itl_ms": 26.892832999692473,
+   "std_itl_ms": 26.1977165385254,
+   "p50_itl_ms": 26.892832999692473,
+   "p90_itl_ms": 27.263460099675285,
+   "p99_itl_ms": 169.1289038202467,
+   "mean_e2el_ms": 8850.8424391771,
+   "median_e2el_ms": 9158.422099499603,
+   "std_e2el_ms": 1038.1016357861336,
+   "p50_e2el_ms": 9158.422099499603,
+   "p90_e2el_ms": 9703.941797700283,
+   "p99_e2el_ms": 11066.539350820105
+  },
+  "prefix_off": {
+   "num_prompts": 200,
+   "burstiness": 1.0,
+   "max_concurrency": 16,
+   "duration": 71.70332098999961,
+   "completed": 200,
+   "failed": 0,
+   "total_input_tokens": 435210,
+   "total_output_tokens": 25600,
+   "request_throughput": 2.7892710858942475,
+   "output_throughput": 357.0266989944637,
+   "total_token_throughput": 6426.620045454641,
+   "max_output_tokens_per_s": 688.0,
+   "max_concurrent_requests": 24,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 725.2712136550554,
+   "median_ttft_ms": 687.8715355005625,
+   "std_ttft_ms": 341.0698503806465,
+   "p50_ttft_ms": 687.8715355005625,
+   "p90_ttft_ms": 714.5841313001256,
+   "p99_ttft_ms": 2489.0422423303003,
+   "mean_tpot_ms": 38.52642200948812,
+   "median_tpot_ms": 38.946594263779126,
+   "std_tpot_ms": 2.8182497159994004,
+   "p50_tpot_ms": 38.946594263779126,
+   "p90_tpot_ms": 40.172006454332134,
+   "p99_tpot_ms": 41.75810489590631,
+   "mean_itl_ms": 38.52642200948812,
+   "median_itl_ms": 23.5489355000027,
+   "std_itl_ms": 44.613695192710864,
+   "p50_itl_ms": 23.5489355000027,
+   "p90_itl_ms": 158.94439089970547,
+   "p99_itl_ms": 180.74166704997876,
+   "mean_e2el_ms": 5618.126808860047,
+   "median_e2el_ms": 5630.535214500014,
+   "std_e2el_ms": 478.21330628237547,
+   "p50_e2el_ms": 5630.535214500014,
+   "p90_e2el_ms": 5704.663577599786,
+   "p99_e2el_ms": 7334.607362360314
+  },
+  "prefix_on": {
+   "num_prompts": 200,
+   "burstiness": 1.0,
+   "max_concurrency": 16,
+   "duration": 39.56459833100007,
+   "completed": 200,
+   "failed": 0,
+   "total_input_tokens": 435210,
+   "total_output_tokens": 25600,
+   "request_throughput": 5.055024148780348,
+   "output_throughput": 647.0430910438845,
+   "total_token_throughput": 11647.02838999736,
+   "max_output_tokens_per_s": 736.0,
+   "max_concurrent_requests": 32,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 187.4945557899946,
+   "median_ttft_ms": 158.435292500144,
+   "std_ttft_ms": 177.0320921015402,
+   "p50_ttft_ms": 158.435292500144,
+   "p90_ttft_ms": 211.73967260001515,
+   "p99_ttft_ms": 845.2671180301195,
+   "mean_tpot_ms": 22.548981218110296,
+   "median_tpot_ms": 22.441435984253225,
+   "std_tpot_ms": 0.40389900897797176,
+   "p50_tpot_ms": 22.441435984253225,
+   "p90_tpot_ms": 22.953044231496644,
+   "p99_tpot_ms": 23.28226116913473,
+   "mean_itl_ms": 22.548981218110296,
+   "median_itl_ms": 22.011212000052183,
+   "std_itl_ms": 4.859453044486851,
+   "p50_itl_ms": 22.011212000052183,
+   "p90_itl_ms": 22.20029500003875,
+   "p99_itl_ms": 46.095959800054516,
+   "mean_e2el_ms": 3051.215170490002,
+   "median_e2el_ms": 3006.4372234999155,
+   "std_e2el_ms": 176.92503770122462,
+   "p50_e2el_ms": 3006.4372234999155,
+   "p90_e2el_ms": 3017.050051699789,
+   "p99_e2el_ms": 3656.691373760327
+  },
+  "pyspy_c32": {
+   "num_prompts": 192,
+   "burstiness": 1.0,
+   "max_concurrency": 32,
+   "duration": 53.294157756999994,
+   "completed": 192,
+   "failed": 0,
+   "total_input_tokens": 196608,
+   "total_output_tokens": 49152,
+   "request_throughput": 3.6026462952176312,
+   "output_throughput": 922.2774515757136,
+   "total_token_throughput": 4611.387257878568,
+   "max_output_tokens_per_s": 1216.0,
+   "max_concurrent_requests": 53,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 600.7771118489273,
+   "median_ttft_ms": 511.35720500042225,
+   "std_ttft_ms": 464.68634931201376,
+   "p50_ttft_ms": 511.35720500042225,
+   "p90_ttft_ms": 1109.1580234005964,
+   "p99_ttft_ms": 2273.9399853905256,
+   "mean_tpot_ms": 32.35753888664209,
+   "median_tpot_ms": 33.80128501372454,
+   "std_tpot_ms": 2.897152712487415,
+   "p50_tpot_ms": 33.80128501372454,
+   "p90_tpot_ms": 34.4651206247067,
+   "p99_tpot_ms": 35.531377233763585,
+   "mean_itl_ms": 32.35753888664209,
+   "median_itl_ms": 26.925011500225082,
+   "std_itl_ms": 26.14933982296919,
+   "p50_itl_ms": 26.925011500225082,
+   "p90_itl_ms": 27.38400639991596,
+   "p99_itl_ms": 170.41810079002968,
+   "mean_e2el_ms": 8851.94952794266,
+   "median_e2el_ms": 9177.869921000365,
+   "std_e2el_ms": 1001.0998691913348,
+   "p50_e2el_ms": 9177.869921000365,
+   "p90_e2el_ms": 9685.71140459926,
+   "p99_e2el_ms": 10899.991635370518
+  },
+  "sched_async_c32": {
+   "num_prompts": 192,
+   "burstiness": 1.0,
+   "max_concurrency": 32,
+   "duration": 53.15519402799964,
+   "completed": 192,
+   "failed": 0,
+   "total_input_tokens": 196608,
+   "total_output_tokens": 49152,
+   "request_throughput": 3.6120647005608424,
+   "output_throughput": 924.6885633435757,
+   "total_token_throughput": 4623.4428167178785,
+   "max_output_tokens_per_s": 1216.0,
+   "max_concurrent_requests": 63,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 601.1098167968735,
+   "median_ttft_ms": 507.0552349998252,
+   "std_ttft_ms": 489.33876026277846,
+   "p50_ttft_ms": 507.0552349998252,
+   "p90_ttft_ms": 1113.1666378000782,
+   "p99_ttft_ms": 2420.3739336199033,
+   "mean_tpot_ms": 32.26466304685458,
+   "median_tpot_ms": 33.72127690784099,
+   "std_tpot_ms": 2.9572775838193537,
+   "p50_tpot_ms": 33.72127690784099,
+   "p90_tpot_ms": 34.51096206392178,
+   "p99_tpot_ms": 35.435909479019585,
+   "mean_itl_ms": 32.26466304685458,
+   "median_itl_ms": 26.891861500189407,
+   "std_itl_ms": 25.90439167124003,
+   "p50_itl_ms": 26.891861500189407,
+   "p90_itl_ms": 27.29550710037074,
+   "p99_itl_ms": 167.83356020025167,
+   "mean_e2el_ms": 8828.598893744791,
+   "median_e2el_ms": 9159.297558000162,
+   "std_e2el_ms": 1033.575393861548,
+   "p50_e2el_ms": 9159.297558000162,
+   "p90_e2el_ms": 9689.713481000219,
+   "p99_e2el_ms": 11026.094834339612
+  },
+  "sched_eager_c32": {
+   "num_prompts": 192,
+   "burstiness": 1.0,
+   "max_concurrency": 32,
+   "duration": 57.011459013000604,
+   "completed": 192,
+   "failed": 0,
+   "total_input_tokens": 196608,
+   "total_output_tokens": 49152,
+   "request_throughput": 3.3677440171495574,
+   "output_throughput": 862.1424683902867,
+   "total_token_throughput": 4310.712341951434,
+   "max_output_tokens_per_s": 1120.0,
+   "max_concurrent_requests": 64,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 514.225671578122,
+   "median_ttft_ms": 342.5521375002063,
+   "std_ttft_ms": 503.21936880820897,
+   "p50_ttft_ms": 342.5521375002063,
+   "p90_ttft_ms": 1108.9670873000623,
+   "p99_ttft_ms": 2445.0412131194485,
+   "mean_tpot_ms": 35.114310590257375,
+   "median_tpot_ms": 36.79091108039097,
+   "std_tpot_ms": 3.010694385847897,
+   "p50_tpot_ms": 36.79091108039097,
+   "p90_tpot_ms": 37.13212404901901,
+   "p99_tpot_ms": 37.92595637141241,
+   "mean_itl_ms": 35.114310590257375,
+   "median_itl_ms": 29.47616849996848,
+   "std_itl_ms": 26.336504952588143,
+   "p50_itl_ms": 29.47616849996848,
+   "p90_itl_ms": 29.801059900091786,
+   "p99_itl_ms": 169.47128284989043,
+   "mean_e2el_ms": 9468.374872093753,
+   "median_e2el_ms": 9745.369559499977,
+   "std_e2el_ms": 1035.3427527181436,
+   "p50_e2el_ms": 9745.369559499977,
+   "p90_e2el_ms": 10460.663573700096,
+   "p99_e2el_ms": 11835.101057899648
+  },
+  "sched_noasync_c32": {
+   "num_prompts": 192,
+   "burstiness": 1.0,
+   "max_concurrency": 32,
+   "duration": 55.19020949300011,
+   "completed": 192,
+   "failed": 0,
+   "total_input_tokens": 196608,
+   "total_output_tokens": 49152,
+   "request_throughput": 3.478877898159668,
+   "output_throughput": 890.5927419288751,
+   "total_token_throughput": 4452.963709644376,
+   "max_output_tokens_per_s": 1152.0,
+   "max_concurrent_requests": 64,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 491.12019021355496,
+   "median_ttft_ms": 338.35905750038364,
+   "std_ttft_ms": 473.57539618135945,
+   "p50_ttft_ms": 338.35905750038364,
+   "p90_ttft_ms": 1087.978943100371,
+   "p99_ttft_ms": 2262.0197664697757,
+   "mean_tpot_ms": 34.01958163986926,
+   "median_tpot_ms": 35.66078363725561,
+   "std_tpot_ms": 2.986165934912647,
+   "p50_tpot_ms": 35.66078363725561,
+   "p90_tpot_ms": 36.08385597294246,
+   "p99_tpot_ms": 36.884178259021944,
+   "mean_itl_ms": 34.01958163986926,
+   "median_itl_ms": 28.40862799939714,
+   "std_itl_ms": 26.177140156060194,
+   "p50_itl_ms": 28.40862799939714,
+   "p90_itl_ms": 28.854951000175788,
+   "p99_itl_ms": 166.7681010198612,
+   "mean_e2el_ms": 9166.113508380215,
+   "median_e2el_ms": 9474.017850000564,
+   "std_e2el_ms": 1021.8734319537275,
+   "p50_e2el_ms": 9474.017850000564,
+   "p90_e2el_ms": 10179.765486299675,
+   "p99_e2el_ms": 11366.797603710265
+  },
+  "torchcap_async": {
+   "num_prompts": 128,
+   "burstiness": 1.0,
+   "max_concurrency": 32,
+   "duration": 38.27862884299975,
+   "completed": 128,
+   "failed": 0,
+   "total_input_tokens": 131072,
+   "total_output_tokens": 32768,
+   "request_throughput": 3.343902429864808,
+   "output_throughput": 856.0390220453909,
+   "total_token_throughput": 4280.195110226954,
+   "max_output_tokens_per_s": 1216.0,
+   "max_concurrent_requests": 64,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 107.98430332810938,
+   "median_ttft_ms": 92.79297899956873,
+   "std_ttft_ms": 27.388509354104713,
+   "p50_ttft_ms": 92.79297899956873,
+   "p90_ttft_ms": 156.64233280022017,
+   "p99_ttft_ms": 182.87128196006051,
+   "mean_tpot_ms": 37.041921210876396,
+   "median_tpot_ms": 26.62453930000208,
+   "std_tpot_ms": 18.16292328074542,
+   "p50_tpot_ms": 26.62453930000208,
+   "p90_tpot_ms": 68.520063558038,
+   "p99_tpot_ms": 68.54348323102064,
+   "mean_itl_ms": 37.041921210876396,
+   "median_itl_ms": 26.588713999899483,
+   "std_itl_ms": 331.5490229992631,
+   "p50_itl_ms": 26.588713999899483,
+   "p90_itl_ms": 27.04119999998511,
+   "p99_itl_ms": 29.9012637899432,
+   "mean_e2el_ms": 9553.67421210159,
+   "median_e2el_ms": 6885.375952999766,
+   "std_e2el_ms": 4630.153727076759,
+   "p50_e2el_ms": 6885.375952999766,
+   "p90_e2el_ms": 17583.339213199724,
+   "p99_e2el_ms": 17590.412706390325
+  },
+  "torchcap_eager": {
+   "num_prompts": 128,
+   "burstiness": 1.0,
+   "max_concurrency": 32,
+   "duration": 82.1509392199996,
+   "completed": 128,
+   "failed": 0,
+   "total_input_tokens": 131072,
+   "total_output_tokens": 32768,
+   "request_throughput": 1.5581075665759214,
+   "output_throughput": 398.8755370434359,
+   "total_token_throughput": 1994.3776852171793,
+   "max_output_tokens_per_s": 1094.0,
+   "max_concurrent_requests": 64,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 97.93671228903378,
+   "median_ttft_ms": 83.72201500014853,
+   "std_ttft_ms": 30.26634013158226,
+   "p50_ttft_ms": 83.72201500014853,
+   "p90_ttft_ms": 161.45243289993232,
+   "p99_ttft_ms": 162.82494710006176,
+   "mean_tpot_ms": 80.09959963691823,
+   "median_tpot_ms": 29.5934792039214,
+   "std_tpot_ms": 87.5102411779267,
+   "p50_tpot_ms": 29.5934792039214,
+   "p90_tpot_ms": 231.66204801568585,
+   "p99_tpot_ms": 231.75127924662561,
+   "mean_itl_ms": 80.09959963691823,
+   "median_itl_ms": 29.528533999837236,
+   "std_itl_ms": 1611.3838619100404,
+   "p50_itl_ms": 29.528533999837236,
+   "p90_itl_ms": 29.951349000111804,
+   "p99_itl_ms": 33.73339375000803,
+   "mean_e2el_ms": 20523.334619703186,
+   "median_e2el_ms": 7650.589056000172,
+   "std_e2el_ms": 22316.205308072287,
+   "p50_e2el_ms": 7650.589056000172,
+   "p90_e2el_ms": 59170.92060120022,
+   "p99_e2el_ms": 59202.63558547012
+  },
+  "torchcap_noasync": {
+   "num_prompts": 128,
+   "burstiness": 1.0,
+   "max_concurrency": 32,
+   "duration": 39.10274976100027,
+   "completed": 128,
+   "failed": 0,
+   "total_input_tokens": 131072,
+   "total_output_tokens": 32768,
+   "request_throughput": 3.2734270807640944,
+   "output_throughput": 837.9973326756082,
+   "total_token_throughput": 4189.986663378041,
+   "max_output_tokens_per_s": 1152.0,
+   "max_concurrent_requests": 64,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 90.0735457812658,
+   "median_ttft_ms": 73.3468345001711,
+   "std_ttft_ms": 27.506296007220243,
+   "p50_ttft_ms": 73.3468345001711,
+   "p90_ttft_ms": 126.50345050005843,
+   "p99_ttft_ms": 153.27254988053937,
+   "mean_tpot_ms": 37.92683879666071,
+   "median_tpot_ms": 28.32699415097986,
+   "std_tpot_ms": 16.754299640857397,
+   "p50_tpot_ms": 28.32699415097986,
+   "p90_tpot_ms": 66.94345577921601,
+   "p99_tpot_ms": 66.9720159216852,
+   "mean_itl_ms": 37.92683879666071,
+   "median_itl_ms": 28.255810500013467,
+   "std_itl_ms": 304.0487583898365,
+   "p50_itl_ms": 28.255810500013467,
+   "p90_itl_ms": 28.933652000068832,
+   "p99_itl_ms": 32.31256388024123,
+   "mean_e2el_ms": 9761.417438929748,
+   "median_e2el_ms": 7298.2164289996945,
+   "std_e2el_ms": 4271.681889743872,
+   "p50_e2el_ms": 7298.2164289996945,
+   "p90_e2el_ms": 17176.985236100245,
+   "p99_e2el_ms": 17180.06862899003
+  },
+  "warmup": {
+   "num_prompts": 32,
+   "burstiness": 1.0,
+   "max_concurrency": 8,
+   "duration": 24.24790644299992,
+   "completed": 32,
+   "failed": 0,
+   "total_input_tokens": 32768,
+   "total_output_tokens": 8192,
+   "request_throughput": 1.3197015616677297,
+   "output_throughput": 337.8435997869388,
+   "total_token_throughput": 1689.2179989346942,
+   "max_output_tokens_per_s": 376.0,
+   "max_concurrent_requests": 16,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 349.34130415624054,
+   "median_ttft_ms": 378.8518195001416,
+   "std_ttft_ms": 144.34305735536358,
+   "p50_ttft_ms": 378.8518195001416,
+   "p90_ttft_ms": 526.3483804998486,
+   "p99_ttft_ms": 609.2487839801606,
+   "mean_tpot_ms": 22.344805509558686,
+   "median_tpot_ms": 22.262815882353003,
+   "std_tpot_ms": 0.5150898007520535,
+   "p50_tpot_ms": 22.262815882353003,
+   "p90_tpot_ms": 23.128770689411386,
+   "p99_tpot_ms": 23.25281310000127,
+   "mean_itl_ms": 22.344805509558686,
+   "median_itl_ms": 21.46749749999799,
+   "std_itl_ms": 9.325213482678775,
+   "p50_itl_ms": 21.46749749999799,
+   "p90_itl_ms": 21.637219099829963,
+   "p99_itl_ms": 25.871503279990975,
+   "mean_e2el_ms": 6047.266709093705,
+   "median_e2el_ms": 6054.120290000128,
+   "std_e2el_ms": 82.66140533280993,
+   "p50_e2el_ms": 6054.120290000128,
+   "p90_e2el_ms": 6138.729571400017,
+   "p99_e2el_ms": 6215.777839200273
+  },
+  "warmup_async": {
+   "num_prompts": 32,
+   "burstiness": 1.0,
+   "max_concurrency": 8,
+   "duration": 24.341808010000022,
+   "completed": 32,
+   "failed": 0,
+   "total_input_tokens": 32768,
+   "total_output_tokens": 8192,
+   "request_throughput": 1.3146106479376496,
+   "output_throughput": 336.5403258720383,
+   "total_token_throughput": 1682.7016293601916,
+   "max_output_tokens_per_s": 376.0,
+   "max_concurrent_requests": 16,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 362.4975746873531,
+   "median_ttft_ms": 393.89078399972277,
+   "std_ttft_ms": 151.37406935545536,
+   "p50_ttft_ms": 393.89078399972277,
+   "p90_ttft_ms": 546.3068297001882,
+   "p99_ttft_ms": 632.3724739197951,
+   "mean_tpot_ms": 22.38529466691217,
+   "median_tpot_ms": 22.299884562746197,
+   "std_tpot_ms": 0.5433530097589784,
+   "p50_tpot_ms": 22.299884562746197,
+   "p90_tpot_ms": 23.215376352940904,
+   "p99_tpot_ms": 23.355849279413974,
+   "mean_itl_ms": 22.385294666912166,
+   "median_itl_ms": 21.471851499882177,
+   "std_itl_ms": 9.778149635002727,
+   "p50_itl_ms": 21.471851499882177,
+   "p90_itl_ms": 21.637685000314377,
+   "p99_itl_ms": 26.19072902992229,
+   "mean_e2el_ms": 6070.747714749956,
+   "median_e2el_ms": 6079.172459499659,
+   "std_e2el_ms": 86.66546698187881,
+   "p50_e2el_ms": 6079.172459499659,
+   "p90_e2el_ms": 6169.975652799894,
+   "p99_e2el_ms": 6240.688635329498
+  },
+  "warmup_eager": {
+   "num_prompts": 32,
+   "burstiness": 1.0,
+   "max_concurrency": 8,
+   "duration": 26.414969151999685,
+   "completed": 32,
+   "failed": 0,
+   "total_input_tokens": 32768,
+   "total_output_tokens": 8192,
+   "request_throughput": 1.2114343127134606,
+   "output_throughput": 310.1271840546459,
+   "total_token_throughput": 1550.6359202732294,
+   "max_output_tokens_per_s": 344.0,
+   "max_concurrent_requests": 16,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 320.2689075937144,
+   "median_ttft_ms": 312.4646470000698,
+   "std_ttft_ms": 160.41486005240031,
+   "p50_ttft_ms": 312.4646470000698,
+   "p90_ttft_ms": 585.7175318003104,
+   "p99_ttft_ms": 685.717680699654,
+   "mean_tpot_ms": 24.577983854657322,
+   "median_tpot_ms": 24.613021241174128,
+   "std_tpot_ms": 0.48853767195034264,
+   "p50_tpot_ms": 24.613021241174128,
+   "p90_tpot_ms": 25.24020841725538,
+   "p99_tpot_ms": 25.347719850509357,
+   "mean_itl_ms": 24.577983854657322,
+   "median_itl_ms": 23.44301350058231,
+   "std_itl_ms": 10.401526635423483,
+   "p50_itl_ms": 23.44301350058231,
+   "p90_itl_ms": 23.616553100600868,
+   "p99_itl_ms": 83.6577972095256,
+   "mean_e2el_ms": 6587.654790531332,
+   "median_e2el_ms": 6563.4723015004965,
+   "std_e2el_ms": 153.92228921306307,
+   "p50_e2el_ms": 6563.4723015004965,
+   "p90_e2el_ms": 6798.720915700052,
+   "p99_e2el_ms": 6962.60901292012
+  },
+  "warmup_noasync": {
+   "num_prompts": 32,
+   "burstiness": 1.0,
+   "max_concurrency": 8,
+   "duration": 25.45845586300038,
+   "completed": 32,
+   "failed": 0,
+   "total_input_tokens": 32768,
+   "total_output_tokens": 8192,
+   "request_throughput": 1.2569497605118565,
+   "output_throughput": 321.77913869103526,
+   "total_token_throughput": 1608.8956934551763,
+   "max_output_tokens_per_s": 360.0,
+   "max_concurrent_requests": 16,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 303.01594290628486,
+   "median_ttft_ms": 306.3324824997835,
+   "std_ttft_ms": 145.71796184855697,
+   "p50_ttft_ms": 306.3324824997835,
+   "p90_ttft_ms": 532.5168616998782,
+   "p99_ttft_ms": 626.379324020354,
+   "mean_tpot_ms": 23.709589478308843,
+   "median_tpot_ms": 23.687012423527573,
+   "std_tpot_ms": 0.4827759136682824,
+   "p50_tpot_ms": 23.687012423527573,
+   "p90_tpot_ms": 24.35995527411911,
+   "p99_tpot_ms": 24.459554014194683,
+   "mean_itl_ms": 23.709589478308843,
+   "median_itl_ms": 22.634578000179317,
+   "std_itl_ms": 10.234812397064067,
+   "p50_itl_ms": 22.634578000179317,
+   "p90_itl_ms": 22.811545000422484,
+   "p99_itl_ms": 83.33224487973891,
+   "mean_e2el_ms": 6348.96125987504,
+   "median_e2el_ms": 6343.023072000051,
+   "std_e2el_ms": 129.33661920466082,
+   "p50_e2el_ms": 6343.023072000051,
+   "p90_e2el_ms": 6502.544377400045,
+   "p99_e2el_ms": 6662.255105440017
+  },
+  "warmup_np": {
+   "num_prompts": 16,
+   "burstiness": 1.0,
+   "max_concurrency": 8,
+   "duration": 12.198772951000137,
+   "completed": 16,
+   "failed": 0,
+   "total_input_tokens": 16384,
+   "total_output_tokens": 4096,
+   "request_throughput": 1.3116073283984035,
+   "output_throughput": 335.7714760699913,
+   "total_token_throughput": 1678.8573803499567,
+   "max_output_tokens_per_s": 376.0,
+   "max_concurrent_requests": 16,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 407.83414249995076,
+   "median_ttft_ms": 433.0301554998641,
+   "std_ttft_ms": 167.11504295141978,
+   "p50_ttft_ms": 433.0301554998641,
+   "p90_ttft_ms": 594.9968654999793,
+   "p99_ttft_ms": 636.8315489998622,
+   "mean_tpot_ms": 22.225749661765136,
+   "median_tpot_ms": 22.020981880392608,
+   "std_tpot_ms": 0.5967381029631929,
+   "p50_tpot_ms": 22.020981880392608,
+   "p90_tpot_ms": 23.117098864706488,
+   "p99_tpot_ms": 23.325549851372262,
+   "mean_itl_ms": 22.225749661765136,
+   "median_itl_ms": 21.458482499838283,
+   "std_itl_ms": 9.329968997152376,
+   "p50_itl_ms": 21.458482499838283,
+   "p90_itl_ms": 21.62258200010001,
+   "p99_itl_ms": 24.223604660010096,
+   "mean_e2el_ms": 6075.40030625006,
+   "median_e2el_ms": 6057.358441500128,
+   "std_e2el_ms": 89.98502515327085,
+   "p50_e2el_ms": 6057.358441500128,
+   "p90_e2el_ms": 6207.272162499976,
+   "p99_e2el_ms": 6250.067754949896
+  },
+  "warmup_ns": {
+   "num_prompts": 32,
+   "burstiness": 1.0,
+   "max_concurrency": 8,
+   "duration": 24.3212690929995,
+   "completed": 32,
+   "failed": 0,
+   "total_input_tokens": 32768,
+   "total_output_tokens": 8192,
+   "request_throughput": 1.3157208152929283,
+   "output_throughput": 336.82452871498964,
+   "total_token_throughput": 1684.1226435749481,
+   "max_output_tokens_per_s": 376.0,
+   "max_concurrent_requests": 16,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 361.81271484383615,
+   "median_ttft_ms": 393.04591549944234,
+   "std_ttft_ms": 150.70295204731545,
+   "p50_ttft_ms": 393.04591549944234,
+   "p90_ttft_ms": 543.7831944007485,
+   "p99_ttft_ms": 630.0833551001233,
+   "mean_tpot_ms": 22.36781269411793,
+   "median_tpot_ms": 22.28154186274575,
+   "std_tpot_ms": 0.5403152914039628,
+   "p50_tpot_ms": 22.28154186274575,
+   "p90_tpot_ms": 23.202523039606817,
+   "p99_tpot_ms": 23.323293080550524,
+   "mean_itl_ms": 22.367812694117934,
+   "median_itl_ms": 21.45332000009148,
+   "std_itl_ms": 9.741174084954185,
+   "p50_itl_ms": 21.45332000009148,
+   "p90_itl_ms": 21.622504799597664,
+   "p99_itl_ms": 25.545461149895345,
+   "mean_e2el_ms": 6065.604951843909,
+   "median_e2el_ms": 6072.287509500256,
+   "std_e2el_ms": 86.3847684655185,
+   "p50_e2el_ms": 6072.287509500256,
+   "p90_e2el_ms": 6161.641952400714,
+   "p99_e2el_ms": 6239.093452849647
+  },
+  "warmup_od": {
+   "num_prompts": 32,
+   "burstiness": 1.0,
+   "max_concurrency": 8,
+   "duration": 24.33619455799999,
+   "completed": 32,
+   "failed": 0,
+   "total_input_tokens": 32768,
+   "total_output_tokens": 8192,
+   "request_throughput": 1.3149138795605455,
+   "output_throughput": 336.61795316749965,
+   "total_token_throughput": 1683.0897658374984,
+   "max_output_tokens_per_s": 376.0,
+   "max_concurrent_requests": 16,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 361.9294650624738,
+   "median_ttft_ms": 394.67754300039815,
+   "std_ttft_ms": 150.79584655544673,
+   "p50_ttft_ms": 394.67754300039815,
+   "p90_ttft_ms": 547.8000181001335,
+   "p99_ttft_ms": 634.9030920298355,
+   "mean_tpot_ms": 22.381971779779686,
+   "median_tpot_ms": 22.288546419608167,
+   "std_tpot_ms": 0.536391974299877,
+   "p50_tpot_ms": 22.288546419608167,
+   "p90_tpot_ms": 23.202250033335112,
+   "p99_tpot_ms": 23.33685111799894,
+   "mean_itl_ms": 22.381971779779686,
+   "median_itl_ms": 21.473253999829467,
+   "std_itl_ms": 9.721903660219299,
+   "p50_itl_ms": 21.473253999829467,
+   "p90_itl_ms": 21.63644190013656,
+   "p99_itl_ms": 28.20213959981629,
+   "mean_e2el_ms": 6069.332268906293,
+   "median_e2el_ms": 6077.184402500279,
+   "std_e2el_ms": 88.20649981290192,
+   "p50_e2el_ms": 6077.184402500279,
+   "p90_e2el_ms": 6163.8113934996,
+   "p99_e2el_ms": 6248.877683950122
+  },
+  "warmup_otel": {
+   "num_prompts": 32,
+   "burstiness": 1.0,
+   "max_concurrency": 8,
+   "duration": 24.351168551999763,
+   "completed": 32,
+   "failed": 0,
+   "total_input_tokens": 32768,
+   "total_output_tokens": 8192,
+   "request_throughput": 1.3141053141522483,
+   "output_throughput": 336.41096042297556,
+   "total_token_throughput": 1682.054802114878,
+   "max_output_tokens_per_s": 376.0,
+   "max_concurrent_requests": 16,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 363.3790028124224,
+   "median_ttft_ms": 395.52434600000197,
+   "std_ttft_ms": 152.0683182095855,
+   "p50_ttft_ms": 395.52434600000197,
+   "p90_ttft_ms": 550.2587079999103,
+   "p99_ttft_ms": 638.0229741898529,
+   "mean_tpot_ms": 22.39086439779376,
+   "median_tpot_ms": 22.294961056862427,
+   "std_tpot_ms": 0.5404487746410367,
+   "p50_tpot_ms": 22.294961056862427,
+   "p90_tpot_ms": 23.208929231372455,
+   "p99_tpot_ms": 23.346958286864414,
+   "mean_itl_ms": 22.39086439779376,
+   "median_itl_ms": 21.46957700006169,
+   "std_itl_ms": 9.803780051960315,
+   "p50_itl_ms": 21.46957700006169,
+   "p90_itl_ms": 21.66218209968065,
+   "p99_itl_ms": 25.939337019763112,
+   "mean_e2el_ms": 6073.049424249831,
+   "median_e2el_ms": 6079.737326999748,
+   "std_e2el_ms": 88.65438242688843,
+   "p50_e2el_ms": 6079.737326999748,
+   "p90_e2el_ms": 6166.049360799298,
+   "p99_e2el_ms": 6252.271489939676
+  },
+  "warmup_ps": {
+   "num_prompts": 32,
+   "burstiness": 1.0,
+   "max_concurrency": 8,
+   "duration": 24.293917115999648,
+   "completed": 32,
+   "failed": 0,
+   "total_input_tokens": 32768,
+   "total_output_tokens": 8192,
+   "request_throughput": 1.3172021558814502,
+   "output_throughput": 337.20375190565125,
+   "total_token_throughput": 1686.0187595282564,
+   "max_output_tokens_per_s": 376.0,
+   "max_concurrent_requests": 16,
+   "rtfx": 0.0,
+   "mean_ttft_ms": 355.83961621878757,
+   "median_ttft_ms": 386.3041884997074,
+   "std_ttft_ms": 147.90744042776674,
+   "p50_ttft_ms": 386.3041884997074,
+   "p90_ttft_ms": 537.0267593001699,
+   "p99_ttft_ms": 621.4704035902832,
+   "mean_tpot_ms": 22.36434929276947,
+   "median_tpot_ms": 22.27837703921621,
+   "std_tpot_ms": 0.5288573665381581,
+   "p50_tpot_ms": 22.27837703921621,
+   "p90_tpot_ms": 23.17435353215806,
+   "p99_tpot_ms": 23.2997822224713,
+   "mean_itl_ms": 22.36434929276947,
+   "median_itl_ms": 21.470108500125207,
+   "std_itl_ms": 9.540609450640888,
+   "p50_itl_ms": 21.470108500125207,
+   "p90_itl_ms": 21.66124880004645,
+   "p99_itl_ms": 26.75150404003034,
+   "mean_e2el_ms": 6058.748685875003,
+   "median_e2el_ms": 6067.484957499801,
+   "std_e2el_ms": 84.04107580220348,
+   "p50_e2el_ms": 6067.484957499801,
+   "p90_e2el_ms": 6151.964830999532,
+   "p99_e2el_ms": 6228.751155690006
+  }
+ },
+ "dcgm": {
+  "sched_async_c32": {
+   "gpu_util_pct": 100.0,
+   "sm_active": 0.8781,
+   "sm_occupancy": 0.1351,
+   "tensor_active": 0.3034,
+   "dram_active": 0.7137,
+   "power_w": 333.6627,
+   "samples": 107
+  },
+  "warmup_ns": {
+   "gpu_util_pct": 100.0,
+   "sm_active": 0.9315,
+   "sm_occupancy": 0.0826,
+   "tensor_active": 0.1088,
+   "dram_active": 0.856,
+   "power_w": 299.9151,
+   "samples": 48
+  },
+  "prefix_on": {
+   "gpu_util_pct": 100.0,
+   "sm_active": 0.9146,
+   "sm_occupancy": 0.077,
+   "tensor_active": 0.0948,
+   "dram_active": 0.8539,
+   "power_w": 335.7844,
+   "samples": 79
+  },
+  "warmup": {
+   "gpu_util_pct": 100.0,
+   "sm_active": 0.9229,
+   "sm_occupancy": 0.0822,
+   "tensor_active": 0.1076,
+   "dram_active": 0.8446,
+   "power_w": 284.736,
+   "samples": 48
+  },
+  "warmup_ps": {
+   "gpu_util_pct": 100.0,
+   "sm_active": 0.9317,
+   "sm_occupancy": 0.0809,
+   "tensor_active": 0.0993,
+   "dram_active": 0.844,
+   "power_w": 291.2689,
+   "samples": 48
+  },
+  "warmup_noasync": {
+   "gpu_util_pct": 95.0588,
+   "sm_active": 0.874,
+   "sm_occupancy": 0.0754,
+   "tensor_active": 0.089,
+   "dram_active": 0.8043,
+   "power_w": 282.292,
+   "samples": 51
+  },
+  "torchcap_async": {
+   "gpu_util_pct": 100.0,
+   "sm_active": 0.8357,
+   "sm_occupancy": 0.1131,
+   "tensor_active": 0.1448,
+   "dram_active": 0.8328,
+   "power_w": 325.7992,
+   "samples": 56
+  },
+  "kv_small_s16": {
+   "gpu_util_pct": 99.9716,
+   "sm_active": 0.9307,
+   "sm_occupancy": 0.0771,
+   "tensor_active": 0.0708,
+   "dram_active": 0.8834,
+   "power_w": 320.9227,
+   "samples": 141
+  },
+  "warmup_otel": {
+   "gpu_util_pct": 98.2708,
+   "sm_active": 0.9415,
+   "sm_occupancy": 0.0827,
+   "tensor_active": 0.107,
+   "dram_active": 0.8586,
+   "power_w": 301.1021,
+   "samples": 48
+  },
+  "torchcap_noasync": {
+   "gpu_util_pct": 93.7167,
+   "sm_active": 0.7934,
+   "sm_occupancy": 0.1079,
+   "tensor_active": 0.1418,
+   "dram_active": 0.7753,
+   "power_w": 317.1844,
+   "samples": 60
+  },
+  "oteldetail_c32": {
+   "gpu_util_pct": 99.9352,
+   "sm_active": 0.8788,
+   "sm_occupancy": 0.1358,
+   "tensor_active": 0.3088,
+   "dram_active": 0.7024,
+   "power_w": 336.2341,
+   "samples": 108
+  },
+  "nsyscap": {
+   "gpu_util_pct": 98.8714,
+   "sm_active": 0.8458,
+   "sm_occupancy": 0.1291,
+   "tensor_active": 0.2836,
+   "dram_active": 0.6923,
+   "power_w": 329.9476,
+   "samples": 70
+  },
+  "base_c8": {
+   "gpu_util_pct": 99.9275,
+   "sm_active": 0.9282,
+   "sm_occupancy": 0.0762,
+   "tensor_active": 0.0592,
+   "dram_active": 0.892,
+   "power_w": 307.9809,
+   "samples": 69
+  },
+  "pyspy_c32": {
+   "gpu_util_pct": 99.5093,
+   "sm_active": 0.8738,
+   "sm_occupancy": 0.134,
+   "tensor_active": 0.3004,
+   "dram_active": 0.708,
+   "power_w": 333.0298,
+   "samples": 108
+  },
+  "warmup_async": {
+   "gpu_util_pct": 100.0,
+   "sm_active": 0.9353,
+   "sm_occupancy": 0.0835,
+   "tensor_active": 0.1118,
+   "dram_active": 0.8527,
+   "power_w": 294.3826,
+   "samples": 48
+  },
+  "otel_c32": {
+   "gpu_util_pct": 99.2243,
+   "sm_active": 0.8865,
+   "sm_occupancy": 0.1367,
+   "tensor_active": 0.3165,
+   "dram_active": 0.7122,
+   "power_w": 337.7862,
+   "samples": 107
+  },
+  "base_c64": {
+   "gpu_util_pct": 100.0,
+   "sm_active": 0.8927,
+   "sm_occupancy": 0.1463,
+   "tensor_active": 0.3378,
+   "dram_active": 0.6962,
+   "power_w": 345.9006,
+   "samples": 127
+  },
+  "prefix_off": {
+   "gpu_util_pct": 99.9931,
+   "sm_active": 0.9269,
+   "sm_occupancy": 0.1315,
+   "tensor_active": 0.4188,
+   "dram_active": 0.5845,
+   "power_w": 336.518,
+   "samples": 144
+  },
+  "kv_small_s64": {
+   "gpu_util_pct": 100.0,
+   "sm_active": 0.8694,
+   "sm_occupancy": 0.1158,
+   "tensor_active": 0.1825,
+   "dram_active": 0.8065,
+   "power_w": 324.22,
+   "samples": 135
+  },
+  "sched_noasync_c32": {
+   "gpu_util_pct": 95.5946,
+   "sm_active": 0.8295,
+   "sm_occupancy": 0.1285,
+   "tensor_active": 0.2879,
+   "dram_active": 0.6799,
+   "power_w": 325.7028,
+   "samples": 111
+  },
+  "sched_eager_c32": {
+   "gpu_util_pct": 94.7544,
+   "sm_active": 0.83,
+   "sm_occupancy": 0.1232,
+   "tensor_active": 0.2833,
+   "dram_active": 0.6652,
+   "power_w": 322.0039,
+   "samples": 114
+  },
+  "warmup_np": {
+   "gpu_util_pct": 100.0,
+   "sm_active": 0.9421,
+   "sm_occupancy": 0.0826,
+   "tensor_active": 0.1046,
+   "dram_active": 0.8745,
+   "power_w": 304.2458,
+   "samples": 23
+  },
+  "warmup_od": {
+   "gpu_util_pct": 100.0,
+   "sm_active": 0.9224,
+   "sm_occupancy": 0.0815,
+   "tensor_active": 0.1059,
+   "dram_active": 0.847,
+   "power_w": 298.5847,
+   "samples": 48
+  },
+  "torchcap_eager": {
+   "gpu_util_pct": 93.6129,
+   "sm_active": 0.7869,
+   "sm_occupancy": 0.107,
+   "tensor_active": 0.1322,
+   "dram_active": 0.7623,
+   "power_w": 304.3786,
+   "samples": 62
+  },
+  "kv_full_s256": {
+   "gpu_util_pct": 99.9538,
+   "sm_active": 0.8705,
+   "sm_occupancy": 0.1309,
+   "tensor_active": 0.2279,
+   "dram_active": 0.7706,
+   "power_w": 343.5443,
+   "samples": 65
+  },
+  "base_c32": {
+   "gpu_util_pct": 99.4245,
+   "sm_active": 0.866,
+   "sm_occupancy": 0.1315,
+   "tensor_active": 0.2884,
+   "dram_active": 0.7148,
+   "power_w": 341.4615,
+   "samples": 106
+  },
+  "base_c1": {
+   "gpu_util_pct": 99.8606,
+   "sm_active": 0.9274,
+   "sm_occupancy": 0.2231,
+   "tensor_active": 0.0013,
+   "dram_active": 0.9165,
+   "power_w": 310.095,
+   "samples": 208
+  },
+  "warmup_eager": {
+   "gpu_util_pct": 94.1923,
+   "sm_active": 0.8618,
+   "sm_occupancy": 0.0751,
+   "tensor_active": 0.1022,
+   "dram_active": 0.7826,
+   "power_w": 280.9087,
+   "samples": 52
+  }
+ },
+ "prom_delta": {
+  "kv_small_s16": {
+   "vllm:num_preemptions_total": 1.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 49152.0,
+   "vllm:request_queue_time_seconds_sum": 2258.5856,
+   "vllm:request_queue_time_seconds_count": 96.0,
+   "vllm:request_prefill_time_seconds_sum": 22.3031,
+   "vllm:request_decode_time_seconds_sum": 1106.6119,
+   "vllm:request_inference_time_seconds_sum": 1128.9149,
+   "vllm:time_to_first_token_seconds_sum": 2292.534,
+   "vllm:request_success_total": 96.0
+  },
+  "warmup_otel": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 32768.0,
+   "vllm:request_queue_time_seconds_sum": 0.7361,
+   "vllm:request_queue_time_seconds_count": 32.0,
+   "vllm:request_prefill_time_seconds_sum": 8.6434,
+   "vllm:request_decode_time_seconds_sum": 182.7385,
+   "vllm:request_inference_time_seconds_sum": 191.3819,
+   "vllm:time_to_first_token_seconds_sum": 11.4869,
+   "vllm:request_success_total": 32.0
+  },
+  "warmup": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 32768.0,
+   "vllm:request_queue_time_seconds_sum": 0.641,
+   "vllm:request_queue_time_seconds_count": 32.0,
+   "vllm:request_prefill_time_seconds_sum": 8.2889,
+   "vllm:request_decode_time_seconds_sum": 182.3655,
+   "vllm:request_inference_time_seconds_sum": 190.6545,
+   "vllm:time_to_first_token_seconds_sum": 11.0453,
+   "vllm:request_success_total": 32.0
+  },
+  "warmup_np": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 0.0,
+   "vllm:request_queue_time_seconds_sum": 0.6768,
+   "vllm:request_queue_time_seconds_count": 16.0,
+   "vllm:request_prefill_time_seconds_sum": 4.7193,
+   "vllm:request_decode_time_seconds_sum": 90.7015,
+   "vllm:request_inference_time_seconds_sum": 95.4208,
+   "vllm:time_to_first_token_seconds_sum": 6.4463,
+   "vllm:request_success_total": 16.0
+  },
+  "warmup_eager": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 32768.0,
+   "vllm:request_queue_time_seconds_sum": 1.3348,
+   "vllm:request_queue_time_seconds_count": 32.0,
+   "vllm:request_prefill_time_seconds_sum": 5.3451,
+   "vllm:request_decode_time_seconds_sum": 200.5884,
+   "vllm:request_inference_time_seconds_sum": 205.9335,
+   "vllm:time_to_first_token_seconds_sum": 10.1105,
+   "vllm:request_success_total": 32.0
+  },
+  "nsyscap": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 32144.0,
+   "vllm:prefix_cache_queries_total": 131072.0,
+   "vllm:request_queue_time_seconds_sum": 28.3609,
+   "vllm:request_queue_time_seconds_count": 128.0,
+   "vllm:request_prefill_time_seconds_sum": 38.6155,
+   "vllm:request_decode_time_seconds_sum": 1270.1539,
+   "vllm:request_inference_time_seconds_sum": 1308.7693,
+   "vllm:time_to_first_token_seconds_sum": 81.0081,
+   "vllm:request_success_total": 128.0
+  },
+  "warmup_od": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 32768.0,
+   "vllm:request_queue_time_seconds_sum": 0.6719,
+   "vllm:request_queue_time_seconds_count": 32.0,
+   "vllm:request_prefill_time_seconds_sum": 8.5995,
+   "vllm:request_decode_time_seconds_sum": 182.6644,
+   "vllm:request_inference_time_seconds_sum": 191.2639,
+   "vllm:time_to_first_token_seconds_sum": 11.446,
+   "vllm:request_success_total": 32.0
+  },
+  "warmup_ns": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 32768.0,
+   "vllm:request_queue_time_seconds_sum": 0.6646,
+   "vllm:request_queue_time_seconds_count": 32.0,
+   "vllm:request_prefill_time_seconds_sum": 8.5983,
+   "vllm:request_decode_time_seconds_sum": 182.5543,
+   "vllm:request_inference_time_seconds_sum": 191.1526,
+   "vllm:time_to_first_token_seconds_sum": 11.4385,
+   "vllm:request_success_total": 32.0
+  },
+  "torchcap_eager": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 128544.0,
+   "vllm:prefix_cache_queries_total": 131072.0,
+   "vllm:request_queue_time_seconds_sum": 0.0023,
+   "vllm:request_queue_time_seconds_count": 128.0,
+   "vllm:request_prefill_time_seconds_sum": 5.0423,
+   "vllm:request_decode_time_seconds_sum": 2615.1032,
+   "vllm:request_inference_time_seconds_sum": 2620.1456,
+   "vllm:time_to_first_token_seconds_sum": 10.3959,
+   "vllm:request_success_total": 128.0
+  },
+  "sched_noasync_c32": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 32144.0,
+   "vllm:prefix_cache_queries_total": 196608.0,
+   "vllm:request_queue_time_seconds_sum": 30.2991,
+   "vllm:request_queue_time_seconds_count": 192.0,
+   "vllm:request_prefill_time_seconds_sum": 37.5416,
+   "vllm:request_decode_time_seconds_sum": 1666.0356,
+   "vllm:request_inference_time_seconds_sum": 1703.5772,
+   "vllm:time_to_first_token_seconds_sum": 92.4514,
+   "vllm:request_success_total": 192.0
+  },
+  "pyspy_c32": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 32144.0,
+   "vllm:prefix_cache_queries_total": 196608.0,
+   "vllm:request_queue_time_seconds_sum": 26.7383,
+   "vllm:request_queue_time_seconds_count": 192.0,
+   "vllm:request_prefill_time_seconds_sum": 63.09,
+   "vllm:request_decode_time_seconds_sum": 1584.6864,
+   "vllm:request_inference_time_seconds_sum": 1647.7764,
+   "vllm:time_to_first_token_seconds_sum": 113.312,
+   "vllm:request_success_total": 192.0
+  },
+  "base_c1": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 20096.0,
+   "vllm:prefix_cache_queries_total": 20480.0,
+   "vllm:request_queue_time_seconds_sum": 0.0002,
+   "vllm:request_queue_time_seconds_count": 20.0,
+   "vllm:request_prefill_time_seconds_sum": 0.472,
+   "vllm:request_decode_time_seconds_sum": 103.2728,
+   "vllm:request_inference_time_seconds_sum": 103.7448,
+   "vllm:time_to_first_token_seconds_sum": 0.5673,
+   "vllm:request_success_total": 20.0
+  },
+  "torchcap_noasync": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 128544.0,
+   "vllm:prefix_cache_queries_total": 131072.0,
+   "vllm:request_queue_time_seconds_sum": 0.0022,
+   "vllm:request_queue_time_seconds_count": 128.0,
+   "vllm:request_prefill_time_seconds_sum": 4.6602,
+   "vllm:request_decode_time_seconds_sum": 1238.3813,
+   "vllm:request_inference_time_seconds_sum": 1243.0416,
+   "vllm:time_to_first_token_seconds_sum": 9.7767,
+   "vllm:request_success_total": 128.0
+  },
+  "warmup_ps": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 32768.0,
+   "vllm:request_queue_time_seconds_sum": 0.7179,
+   "vllm:request_queue_time_seconds_count": 32.0,
+   "vllm:request_prefill_time_seconds_sum": 8.4439,
+   "vllm:request_decode_time_seconds_sum": 182.5261,
+   "vllm:request_inference_time_seconds_sum": 190.97,
+   "vllm:time_to_first_token_seconds_sum": 11.255,
+   "vllm:request_success_total": 32.0
+  },
+  "warmup_noasync": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 32768.0,
+   "vllm:request_queue_time_seconds_sum": 1.3484,
+   "vllm:request_queue_time_seconds_count": 32.0,
+   "vllm:request_prefill_time_seconds_sum": 5.2153,
+   "vllm:request_decode_time_seconds_sum": 193.5018,
+   "vllm:request_inference_time_seconds_sum": 198.7171,
+   "vllm:time_to_first_token_seconds_sum": 9.5539,
+   "vllm:request_success_total": 32.0
+  },
+  "warmup_async": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 32768.0,
+   "vllm:request_queue_time_seconds_sum": 0.6681,
+   "vllm:request_queue_time_seconds_count": 32.0,
+   "vllm:request_prefill_time_seconds_sum": 8.6184,
+   "vllm:request_decode_time_seconds_sum": 182.6969,
+   "vllm:request_inference_time_seconds_sum": 191.3153,
+   "vllm:time_to_first_token_seconds_sum": 11.4668,
+   "vllm:request_success_total": 32.0
+  },
+  "base_c32": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 48256.0,
+   "vllm:prefix_cache_queries_total": 196608.0,
+   "vllm:request_queue_time_seconds_sum": 26.1412,
+   "vllm:request_queue_time_seconds_count": 192.0,
+   "vllm:request_prefill_time_seconds_sum": 60.2087,
+   "vllm:request_decode_time_seconds_sum": 1566.0261,
+   "vllm:request_inference_time_seconds_sum": 1626.2348,
+   "vllm:time_to_first_token_seconds_sum": 106.744,
+   "vllm:request_success_total": 192.0
+  },
+  "prefix_off": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 0.0,
+   "vllm:request_queue_time_seconds_sum": 14.948,
+   "vllm:request_queue_time_seconds_count": 200.0,
+   "vllm:request_prefill_time_seconds_sum": 99.641,
+   "vllm:request_decode_time_seconds_sum": 978.8391,
+   "vllm:request_inference_time_seconds_sum": 1078.4801,
+   "vllm:time_to_first_token_seconds_sum": 143.9863,
+   "vllm:request_success_total": 200.0
+  },
+  "oteldetail_c32": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 32144.0,
+   "vllm:prefix_cache_queries_total": 196608.0,
+   "vllm:request_queue_time_seconds_sum": 28.728,
+   "vllm:request_queue_time_seconds_count": 192.0,
+   "vllm:request_prefill_time_seconds_sum": 62.9266,
+   "vllm:request_decode_time_seconds_sum": 1583.3536,
+   "vllm:request_inference_time_seconds_sum": 1646.2802,
+   "vllm:time_to_first_token_seconds_sum": 114.5721,
+   "vllm:request_success_total": 192.0
+  },
+  "base_c8": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 32144.0,
+   "vllm:prefix_cache_queries_total": 49152.0,
+   "vllm:request_queue_time_seconds_sum": 0.7916,
+   "vllm:request_queue_time_seconds_count": 48.0,
+   "vllm:request_prefill_time_seconds_sum": 6.4607,
+   "vllm:request_decode_time_seconds_sum": 264.7949,
+   "vllm:request_inference_time_seconds_sum": 271.2556,
+   "vllm:time_to_first_token_seconds_sum": 8.8049,
+   "vllm:request_success_total": 48.0
+  },
+  "sched_async_c32": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 32144.0,
+   "vllm:prefix_cache_queries_total": 196608.0,
+   "vllm:request_queue_time_seconds_sum": 28.397,
+   "vllm:request_queue_time_seconds_count": 192.0,
+   "vllm:request_prefill_time_seconds_sum": 62.3717,
+   "vllm:request_decode_time_seconds_sum": 1580.0792,
+   "vllm:request_inference_time_seconds_sum": 1642.4509,
+   "vllm:time_to_first_token_seconds_sum": 113.6398,
+   "vllm:request_success_total": 192.0
+  },
+  "torchcap_async": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 128544.0,
+   "vllm:prefix_cache_queries_total": 131072.0,
+   "vllm:request_queue_time_seconds_sum": 0.0019,
+   "vllm:request_queue_time_seconds_count": 128.0,
+   "vllm:request_prefill_time_seconds_sum": 7.6953,
+   "vllm:request_decode_time_seconds_sum": 1209.4714,
+   "vllm:request_inference_time_seconds_sum": 1217.1667,
+   "vllm:time_to_first_token_seconds_sum": 12.1633,
+   "vllm:request_success_total": 128.0
+  },
+  "otel_c32": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 32144.0,
+   "vllm:prefix_cache_queries_total": 196608.0,
+   "vllm:request_queue_time_seconds_sum": 26.9005,
+   "vllm:request_queue_time_seconds_count": 192.0,
+   "vllm:request_prefill_time_seconds_sum": 62.6998,
+   "vllm:request_decode_time_seconds_sum": 1584.6834,
+   "vllm:request_inference_time_seconds_sum": 1647.3832,
+   "vllm:time_to_first_token_seconds_sum": 113.0178,
+   "vllm:request_success_total": 192.0
+  },
+  "prefix_on": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 401360.0,
+   "vllm:prefix_cache_queries_total": 435210.0,
+   "vllm:request_queue_time_seconds_sum": 3.8769,
+   "vllm:request_queue_time_seconds_count": 200.0,
+   "vllm:request_prefill_time_seconds_sum": 23.6409,
+   "vllm:request_decode_time_seconds_sum": 573.3846,
+   "vllm:request_inference_time_seconds_sum": 597.0255,
+   "vllm:time_to_first_token_seconds_sum": 35.7959,
+   "vllm:request_success_total": 200.0
+  },
+  "base_c64": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 194928.0,
+   "vllm:prefix_cache_queries_total": 393216.0,
+   "vllm:request_queue_time_seconds_sum": 130.2236,
+   "vllm:request_queue_time_seconds_count": 384.0,
+   "vllm:request_prefill_time_seconds_sum": 97.7702,
+   "vllm:request_decode_time_seconds_sum": 3761.8307,
+   "vllm:request_inference_time_seconds_sum": 3859.6009,
+   "vllm:time_to_first_token_seconds_sum": 268.9403,
+   "vllm:request_success_total": 384.0
+  },
+  "kv_full_s256": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 992.0,
+   "vllm:prefix_cache_queries_total": 49152.0,
+   "vllm:request_queue_time_seconds_sum": 60.8449,
+   "vllm:request_queue_time_seconds_count": 96.0,
+   "vllm:request_prefill_time_seconds_sum": 34.5622,
+   "vllm:request_decode_time_seconds_sum": 1508.5023,
+   "vllm:request_inference_time_seconds_sum": 1543.0645,
+   "vllm:time_to_first_token_seconds_sum": 106.4548,
+   "vllm:request_success_total": 96.0
+  },
+  "kv_small_s64": {
+   "vllm:num_preemptions_total": 71.0,
+   "vllm:prefix_cache_hits_total": 0.0,
+   "vllm:prefix_cache_queries_total": 49152.0,
+   "vllm:request_queue_time_seconds_sum": 1623.6402,
+   "vllm:request_queue_time_seconds_count": 96.0,
+   "vllm:request_prefill_time_seconds_sum": 23.2441,
+   "vllm:request_decode_time_seconds_sum": 1530.102,
+   "vllm:request_inference_time_seconds_sum": 1553.3461,
+   "vllm:time_to_first_token_seconds_sum": 1656.4069,
+   "vllm:request_success_total": 96.0
+  },
+  "sched_eager_c32": {
+   "vllm:num_preemptions_total": 0.0,
+   "vllm:prefix_cache_hits_total": 32144.0,
+   "vllm:prefix_cache_queries_total": 196608.0,
+   "vllm:request_queue_time_seconds_sum": 32.4828,
+   "vllm:request_queue_time_seconds_count": 192.0,
+   "vllm:request_prefill_time_seconds_sum": 38.6816,
+   "vllm:request_decode_time_seconds_sum": 1719.7191,
+   "vllm:request_inference_time_seconds_sum": 1758.4007,
+   "vllm:time_to_first_token_seconds_sum": 96.6305,
+   "vllm:request_success_total": 192.0
+  }
+ },
+ "prom_metric_count": 379,
+ "traces": {
+  "spans": 239,
+  "attrs": {
+   "gen_ai.latency.e2e": {
+    "n": 224,
+    "p50": 9.12714147567749,
+    "p90": 9.384665250778198,
+    "p99": 10.88573956489563,
+    "mean": 8.445967722151961
+   },
+   "gen_ai.latency.time_in_model_decode": {
+    "n": 224,
+    "p50": 8.609827455000413,
+    "p90": 8.784420588000103,
+    "p99": 9.058440507999876,
+    "mean": 7.89027666954019
+   },
+   "gen_ai.latency.time_in_model_inference": {
+    "n": 224,
+    "p50": 8.95516633599982,
+    "p90": 9.140327496999817,
+    "p99": 9.202699665000182,
+    "mean": 8.208773038834774
+   },
+   "gen_ai.latency.time_in_model_prefill": {
+    "n": 224,
+    "p50": 0.33372279700051877,
+    "p90": 0.503747822999685,
+    "p99": 0.5183646239993323,
+    "mean": 0.3184963692945847
+   },
+   "gen_ai.latency.time_in_queue": {
+    "n": 224,
+    "p50": 1.3500000022759195e-05,
+    "p90": 0.30796211100005166,
+    "p99": 1.800913049999508,
+    "mean": 0.12337757672773364
+   },
+   "gen_ai.latency.time_to_first_token": {
+    "n": 224,
+    "p50": 0.4960489273071289,
+    "p90": 0.8005673885345459,
+    "p99": 2.272282838821411,
+    "mean": 0.555824838578701
+   },
+   "gen_ai.request.max_tokens": {
+    "n": 224,
+    "p50": 256.0,
+    "p90": 256.0,
+    "p99": 256.0,
+    "mean": 256.0
+   },
+   "gen_ai.request.n": {
+    "n": 224,
+    "p50": 1.0,
+    "p90": 1.0,
+    "p99": 1.0,
+    "mean": 1.0
+   },
+   "gen_ai.request.temperature": {
+    "n": 224,
+    "p50": 0.7,
+    "p90": 0.7,
+    "p99": 0.7,
+    "mean": 0.7
+   },
+   "gen_ai.request.top_p": {
+    "n": 224,
+    "p50": 0.8,
+    "p90": 0.8,
+    "p99": 0.8,
+    "mean": 0.8
+   },
+   "gen_ai.usage.completion_tokens": {
+    "n": 224,
+    "p50": 256.0,
+    "p90": 256.0,
+    "p99": 256.0,
+    "mean": 256.0
+   },
+   "gen_ai.usage.prompt_tokens": {
+    "n": 224,
+    "p50": 1024.0,
+    "p90": 1024.0,
+    "p99": 1024.0,
+    "mean": 1024.0
+   }
+  },
+  "example": {
+   "name": "llm_request",
+   "duration_ms": 9126.865533,
+   "attributes": {
+    "gen_ai.latency.e2e": 9.126449346542358,
+    "gen_ai.latency.time_in_model_decode": 8.641228264999882,
+    "gen_ai.latency.time_in_model_inference": 8.96825918400009,
+    "gen_ai.latency.time_in_model_prefill": 0.3270309190002081,
+    "gen_ai.latency.time_in_queue": 1.3951000255474355e-05,
+    "gen_ai.latency.time_to_first_token": 0.485245943069458,
+    "gen_ai.request.id": "cmpl-bench-b962b5bf-80-0",
+    "gen_ai.request.max_tokens": "256",
+    "gen_ai.request.n": "1",
+    "gen_ai.request.temperature": 0.7,
+    "gen_ai.request.top_p": 0.8,
+    "gen_ai.usage.completion_tokens": "256",
+    "gen_ai.usage.prompt_tokens": "1024"
+   }
+  },
+  "span_names": [
+   [
+    "Allocate KV cache",
+    1
+   ],
+   [
+    "AsyncMPClient init",
+    1
+   ],
+   [
+    "CuTeDSL warmup",
+    1
+   ],
+   [
+    "Download weights - HF",
+    1
+   ],
+   [
+    "EngineCoreProc init",
+    1
+   ],
+   [
+    "Executor init",
+    1
+   ],
+   [
+    "Init device",
+    1
+   ],
+   [
+    "Initialize model",
+    1
+   ],
+   [
+    "Load model",
+    1
+   ],
+   [
+    "Load weights",
+    1
+   ],
+   [
+    "MiniMax M3 MSA warmup",
+    1
+   ],
+   [
+    "Overall Loading",
+    1
+   ],
+   [
+    "Prepare model",
+    1
+   ],
+   [
+    "Warmup (GPU)",
+    1
+   ],
+   [
+    "Worker init",
+    1
+   ],
+   [
+    "llm_request",
+    224
+   ]
+  ]
+ },
+ "torch": {
+  "async": {
+   "file": "rank0.1796843655088639302.pt.trace.json.gz",
+   "window_ms": 6065.4,
+   "kernels": 94287,
+   "cuda_runtime_calls": 14862,
+   "gpu_busy_pct": 99.76,
+   "idle_ms": 14.84,
+   "gaps_total": 68619,
+   "gaps_ge_100us": 2,
+   "gap_ms_in_ge_100us": 0.7,
+   "gap_p50_us": 0.0634765625,
+   "gap_p99_us": 3.552734375,
+   "gap_max_us": 536.5185546875,
+   "by_category_pct": {
+    "gemm": 86.07,
+    "attention": 12.18,
+    "memcpy/memset": 0.47,
+    "norm": 0.45,
+    "activation": 0.25,
+    "sampling": 0.22,
+    "other": 0.19,
+    "triton/fused": 0.16
+   },
+   "top_kernels": [
+    [
+     "ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_32x1_tn",
+     48.2,
+     2917.73
+    ],
+    [
+     "void cutlass::Kernel2",
+     29.98,
+     1814.39
+    ],
+    [
+     "void flash::flash_fwd_splitkv_kernel",
+     11.34,
+     686.33
+    ],
+    [
+     "ampere_bf16_s16816gemm_bf16_128x128_ldg8_f2f_stages_64x3_tn",
+     6.39,
+     386.96
+    ],
+    [
+     "ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn",
+     1.03,
+     62.21
+    ],
+    [
+     "void at::native::elementwise_kernel",
+     0.39,
+     23.42
+    ],
+    [
+     "void flash::flash_fwd_splitkv_combine_kernel",
+     0.33,
+     19.94
+    ],
+    [
+     "triton_poi_fused_mul_silu_slice_1",
+     0.25,
+     14.96
+    ],
+    [
+     "triton_red_fused_fused_add_rms_norm_2",
+     0.22,
+     13.4
+    ],
+    [
+     "triton_red_fused_fused_add_rms_norm_0",
+     0.22,
+     13.33
+    ]
+   ],
+   "step_annotations": [],
+   "timeline_40ms": [
+    [
+     301.7,
+     2.2,
+     "activation"
+    ],
+    [
+     303.9,
+     198.1,
+     "gemm"
+    ],
+    [
+     501.9,
+     1.7,
+     "gemm"
+    ],
+    [
+     503.4,
+     2.1,
+     "norm"
+    ],
+    [
+     505.5,
+     49.5,
+     "gemm"
+    ],
+    [
+     555.1,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     556.7,
+     1.8,
+     "attention"
+    ],
+    [
+     558.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     560.5,
+     104.1,
+     "attention"
+    ],
+    [
+     664.7,
+     3.2,
+     "attention"
+    ],
+    [
+     668.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     669.9,
+     38.2,
+     "gemm"
+    ],
+    [
+     708.2,
+     2.0,
+     "norm"
+    ],
+    [
+     710.3,
+     480.6,
+     "gemm"
+    ],
+    [
+     1190.9,
+     2.2,
+     "activation"
+    ],
+    [
+     1193.1,
+     197.8,
+     "gemm"
+    ],
+    [
+     1390.8,
+     1.6,
+     "gemm"
+    ],
+    [
+     1392.3,
+     2.1,
+     "norm"
+    ],
+    [
+     1394.5,
+     49.4,
+     "gemm"
+    ],
+    [
+     1444.0,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     1445.6,
+     1.9,
+     "attention"
+    ],
+    [
+     1447.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     1449.5,
+     104.3,
+     "attention"
+    ],
+    [
+     1553.8,
+     3.3,
+     "attention"
+    ],
+    [
+     1557.1,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     1559.1,
+     38.2,
+     "gemm"
+    ],
+    [
+     1597.3,
+     2.0,
+     "norm"
+    ],
+    [
+     1599.4,
+     481.6,
+     "gemm"
+    ],
+    [
+     2080.9,
+     2.3,
+     "activation"
+    ],
+    [
+     2083.1,
+     197.2,
+     "gemm"
+    ],
+    [
+     2280.2,
+     1.6,
+     "gemm"
+    ],
+    [
+     2281.8,
+     2.1,
+     "norm"
+    ],
+    [
+     2284.0,
+     50.1,
+     "gemm"
+    ],
+    [
+     2334.1,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     2335.7,
+     1.8,
+     "attention"
+    ],
+    [
+     2337.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     2339.5,
+     103.9,
+     "attention"
+    ],
+    [
+     2443.5,
+     3.3,
+     "attention"
+    ],
+    [
+     2446.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     2448.8,
+     37.8,
+     "gemm"
+    ],
+    [
+     2486.7,
+     2.0,
+     "norm"
+    ],
+    [
+     2488.8,
+     484.6,
+     "gemm"
+    ],
+    [
+     2973.3,
+     2.2,
+     "activation"
+    ],
+    [
+     2975.4,
+     198.5,
+     "gemm"
+    ],
+    [
+     3173.7,
+     1.6,
+     "gemm"
+    ],
+    [
+     3175.3,
+     2.0,
+     "norm"
+    ],
+    [
+     3177.4,
+     49.5,
+     "gemm"
+    ],
+    [
+     3227.0,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     3228.6,
+     1.9,
+     "attention"
+    ],
+    [
+     3230.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     3232.4,
+     103.6,
+     "attention"
+    ],
+    [
+     3336.1,
+     3.3,
+     "attention"
+    ],
+    [
+     3339.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     3341.4,
+     38.2,
+     "gemm"
+    ],
+    [
+     3379.6,
+     2.0,
+     "norm"
+    ],
+    [
+     3381.7,
+     483.7,
+     "gemm"
+    ],
+    [
+     3865.3,
+     2.2,
+     "activation"
+    ],
+    [
+     3867.4,
+     199.7,
+     "gemm"
+    ],
+    [
+     4067.0,
+     1.7,
+     "gemm"
+    ],
+    [
+     4068.6,
+     2.1,
+     "norm"
+    ],
+    [
+     4070.7,
+     50.4,
+     "gemm"
+    ],
+    [
+     4121.1,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     4122.7,
+     1.8,
+     "attention"
+    ],
+    [
+     4124.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     4126.6,
+     103.6,
+     "attention"
+    ],
+    [
+     4230.2,
+     3.3,
+     "attention"
+    ],
+    [
+     4233.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     4235.5,
+     39.2,
+     "gemm"
+    ],
+    [
+     4274.8,
+     2.2,
+     "norm"
+    ],
+    [
+     4277.0,
+     445.8,
+     "gemm"
+    ],
+    [
+     4722.8,
+     2.2,
+     "activation"
+    ],
+    [
+     4724.9,
+     198.7,
+     "gemm"
+    ],
+    [
+     4923.5,
+     1.6,
+     "gemm"
+    ],
+    [
+     4925.0,
+     2.1,
+     "norm"
+    ],
+    [
+     4927.2,
+     49.6,
+     "gemm"
+    ],
+    [
+     4976.9,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     4978.5,
+     1.9,
+     "attention"
+    ],
+    [
+     4980.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     4982.3,
+     103.9,
+     "attention"
+    ],
+    [
+     5086.3,
+     3.2,
+     "attention"
+    ],
+    [
+     5089.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     5091.6,
+     38.2,
+     "gemm"
+    ],
+    [
+     5129.9,
+     2.1,
+     "norm"
+    ],
+    [
+     5132.0,
+     482.1,
+     "gemm"
+    ],
+    [
+     5614.1,
+     2.2,
+     "activation"
+    ],
+    [
+     5616.2,
+     198.0,
+     "gemm"
+    ],
+    [
+     5814.1,
+     1.6,
+     "gemm"
+    ],
+    [
+     5815.6,
+     2.0,
+     "norm"
+    ],
+    [
+     5817.7,
+     50.1,
+     "gemm"
+    ],
+    [
+     5867.9,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     5869.6,
+     1.9,
+     "attention"
+    ],
+    [
+     5871.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     5873.4,
+     103.3,
+     "attention"
+    ],
+    [
+     5976.8,
+     3.2,
+     "attention"
+    ],
+    [
+     5980.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     5982.0,
+     38.6,
+     "gemm"
+    ],
+    [
+     6020.6,
+     2.1,
+     "norm"
+    ],
+    [
+     6022.7,
+     446.8,
+     "gemm"
+    ],
+    [
+     6469.5,
+     2.2,
+     "activation"
+    ],
+    [
+     6471.5,
+     198.9,
+     "gemm"
+    ],
+    [
+     6670.4,
+     1.7,
+     "gemm"
+    ],
+    [
+     6671.9,
+     2.1,
+     "norm"
+    ],
+    [
+     6674.0,
+     49.9,
+     "gemm"
+    ],
+    [
+     6724.0,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     6725.6,
+     1.9,
+     "attention"
+    ],
+    [
+     6727.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     6729.5,
+     104.2,
+     "attention"
+    ],
+    [
+     6833.7,
+     3.2,
+     "attention"
+    ],
+    [
+     6837.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     6839.0,
+     38.7,
+     "gemm"
+    ],
+    [
+     6877.7,
+     2.0,
+     "norm"
+    ],
+    [
+     6879.8,
+     481.9,
+     "gemm"
+    ],
+    [
+     7361.6,
+     2.2,
+     "activation"
+    ],
+    [
+     7363.7,
+     198.7,
+     "gemm"
+    ],
+    [
+     7562.3,
+     1.6,
+     "gemm"
+    ],
+    [
+     7563.9,
+     2.0,
+     "norm"
+    ],
+    [
+     7566.0,
+     50.2,
+     "gemm"
+    ],
+    [
+     7616.2,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     7617.8,
+     1.9,
+     "attention"
+    ],
+    [
+     7619.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     7621.7,
+     104.0,
+     "attention"
+    ],
+    [
+     7725.7,
+     3.2,
+     "attention"
+    ],
+    [
+     7729.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     7731.0,
+     38.3,
+     "gemm"
+    ],
+    [
+     7769.4,
+     2.0,
+     "norm"
+    ],
+    [
+     7771.5,
+     483.0,
+     "gemm"
+    ],
+    [
+     8254.4,
+     2.2,
+     "activation"
+    ],
+    [
+     8256.5,
+     198.0,
+     "gemm"
+    ],
+    [
+     8454.4,
+     1.6,
+     "gemm"
+    ],
+    [
+     8455.9,
+     2.0,
+     "norm"
+    ],
+    [
+     8458.0,
+     49.9,
+     "gemm"
+    ],
+    [
+     8508.0,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     8509.7,
+     1.8,
+     "attention"
+    ],
+    [
+     8511.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     8513.5,
+     104.1,
+     "attention"
+    ],
+    [
+     8617.6,
+     3.2,
+     "attention"
+    ],
+    [
+     8620.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     8622.9,
+     38.3,
+     "gemm"
+    ],
+    [
+     8661.2,
+     2.0,
+     "norm"
+    ],
+    [
+     8663.3,
+     481.9,
+     "gemm"
+    ],
+    [
+     9145.1,
+     2.2,
+     "activation"
+    ],
+    [
+     9147.2,
+     199.2,
+     "gemm"
+    ],
+    [
+     9346.3,
+     1.6,
+     "gemm"
+    ],
+    [
+     9347.9,
+     2.1,
+     "norm"
+    ],
+    [
+     9350.0,
+     49.3,
+     "gemm"
+    ],
+    [
+     9399.4,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     9401.0,
+     1.9,
+     "attention"
+    ],
+    [
+     9402.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     9404.8,
+     103.9,
+     "attention"
+    ],
+    [
+     9508.8,
+     3.2,
+     "attention"
+    ],
+    [
+     9512.1,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     9514.0,
+     38.0,
+     "gemm"
+    ],
+    [
+     9552.2,
+     2.1,
+     "norm"
+    ],
+    [
+     9554.3,
+     481.4,
+     "gemm"
+    ],
+    [
+     10035.7,
+     2.2,
+     "activation"
+    ],
+    [
+     10037.8,
+     199.4,
+     "gemm"
+    ],
+    [
+     10237.1,
+     1.6,
+     "gemm"
+    ],
+    [
+     10238.6,
+     2.0,
+     "norm"
+    ],
+    [
+     10240.7,
+     49.7,
+     "gemm"
+    ],
+    [
+     10290.5,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     10292.1,
+     1.8,
+     "attention"
+    ],
+    [
+     10294.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     10295.9,
+     102.9,
+     "attention"
+    ],
+    [
+     10398.9,
+     3.3,
+     "attention"
+    ],
+    [
+     10402.2,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     10404.2,
+     38.7,
+     "gemm"
+    ],
+    [
+     10442.9,
+     2.0,
+     "norm"
+    ],
+    [
+     10445.0,
+     484.8,
+     "gemm"
+    ],
+    [
+     10929.7,
+     2.1,
+     "activation"
+    ],
+    [
+     10931.8,
+     199.4,
+     "gemm"
+    ],
+    [
+     11131.2,
+     1.6,
+     "gemm"
+    ],
+    [
+     11132.7,
+     2.0,
+     "norm"
+    ],
+    [
+     11134.8,
+     50.0,
+     "gemm"
+    ],
+    [
+     11184.9,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     11186.5,
+     1.8,
+     "attention"
+    ],
+    [
+     11188.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     11190.4,
+     103.4,
+     "attention"
+    ],
+    [
+     11293.8,
+     3.3,
+     "attention"
+    ],
+    [
+     11297.1,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     11299.1,
+     38.3,
+     "gemm"
+    ],
+    [
+     11337.4,
+     2.2,
+     "norm"
+    ],
+    [
+     11339.7,
+     446.0,
+     "gemm"
+    ],
+    [
+     11785.6,
+     2.2,
+     "activation"
+    ],
+    [
+     11787.7,
+     199.0,
+     "gemm"
+    ],
+    [
+     11986.5,
+     1.6,
+     "gemm"
+    ],
+    [
+     11988.1,
+     2.2,
+     "norm"
+    ],
+    [
+     11990.3,
+     49.6,
+     "gemm"
+    ],
+    [
+     12040.0,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     12041.6,
+     1.8,
+     "attention"
+    ],
+    [
+     12043.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     12045.4,
+     104.4,
+     "attention"
+    ],
+    [
+     12149.9,
+     3.3,
+     "attention"
+    ],
+    [
+     12153.2,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     12155.2,
+     38.2,
+     "gemm"
+    ],
+    [
+     12193.4,
+     2.0,
+     "norm"
+    ],
+    [
+     12195.5,
+     482.1,
+     "gemm"
+    ],
+    [
+     12677.6,
+     2.2,
+     "activation"
+    ],
+    [
+     12679.7,
+     198.7,
+     "gemm"
+    ],
+    [
+     12878.3,
+     1.6,
+     "gemm"
+    ],
+    [
+     12879.8,
+     2.1,
+     "norm"
+    ],
+    [
+     12881.9,
+     49.7,
+     "gemm"
+    ],
+    [
+     12931.7,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     12933.3,
+     1.8,
+     "attention"
+    ],
+    [
+     12935.2,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     12937.1,
+     104.0,
+     "attention"
+    ],
+    [
+     13041.2,
+     3.2,
+     "attention"
+    ],
+    [
+     13044.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     13046.4,
+     38.2,
+     "gemm"
+    ],
+    [
+     13084.6,
+     2.0,
+     "norm"
+    ],
+    [
+     13086.7,
+     446.1,
+     "gemm"
+    ],
+    [
+     13532.8,
+     2.2,
+     "activation"
+    ],
+    [
+     13534.9,
+     198.0,
+     "gemm"
+    ],
+    [
+     13732.8,
+     1.6,
+     "gemm"
+    ],
+    [
+     13734.3,
+     2.1,
+     "norm"
+    ],
+    [
+     13736.5,
+     50.3,
+     "gemm"
+    ],
+    [
+     13786.8,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     13788.4,
+     1.8,
+     "attention"
+    ],
+    [
+     13790.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     13792.3,
+     104.2,
+     "attention"
+    ],
+    [
+     13896.5,
+     3.2,
+     "attention"
+    ],
+    [
+     13899.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     13901.8,
+     38.6,
+     "gemm"
+    ],
+    [
+     13940.4,
+     2.1,
+     "norm"
+    ],
+    [
+     13942.5,
+     481.3,
+     "gemm"
+    ],
+    [
+     14423.8,
+     2.2,
+     "activation"
+    ],
+    [
+     14425.9,
+     199.8,
+     "gemm"
+    ],
+    [
+     14625.6,
+     1.6,
+     "gemm"
+    ],
+    [
+     14627.1,
+     2.0,
+     "norm"
+    ],
+    [
+     14629.3,
+     49.5,
+     "gemm"
+    ],
+    [
+     14678.8,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     14680.4,
+     1.8,
+     "attention"
+    ],
+    [
+     14682.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     14684.3,
+     104.3,
+     "attention"
+    ],
+    [
+     14788.6,
+     3.2,
+     "attention"
+    ],
+    [
+     14791.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     14793.9,
+     38.5,
+     "gemm"
+    ],
+    [
+     14832.4,
+     2.1,
+     "norm"
+    ],
+    [
+     14834.5,
+     446.1,
+     "gemm"
+    ],
+    [
+     15280.6,
+     2.2,
+     "activation"
+    ],
+    [
+     15282.7,
+     199.7,
+     "gemm"
+    ],
+    [
+     15482.3,
+     1.6,
+     "gemm"
+    ],
+    [
+     15483.8,
+     2.1,
+     "norm"
+    ],
+    [
+     15485.9,
+     50.3,
+     "gemm"
+    ],
+    [
+     15536.3,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     15537.9,
+     1.8,
+     "attention"
+    ],
+    [
+     15539.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     15541.7,
+     104.7,
+     "attention"
+    ],
+    [
+     15646.5,
+     3.2,
+     "attention"
+    ],
+    [
+     15649.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     15651.8,
+     38.1,
+     "gemm"
+    ],
+    [
+     15689.9,
+     2.1,
+     "norm"
+    ],
+    [
+     15692.1,
+     483.9,
+     "gemm"
+    ],
+    [
+     16175.9,
+     2.2,
+     "activation"
+    ],
+    [
+     16178.1,
+     197.3,
+     "gemm"
+    ],
+    [
+     16375.3,
+     1.6,
+     "gemm"
+    ],
+    [
+     16376.9,
+     2.4,
+     "norm"
+    ],
+    [
+     16379.3,
+     1.2,
+     "memcpy/memset"
+    ],
+    [
+     16381.3,
+     1.9,
+     "other"
+    ],
+    [
+     16384.1,
+     1670.5,
+     "gemm"
+    ],
+    [
+     18055.6,
+     3.3,
+     "other"
+    ],
+    [
+     18059.9,
+     2.5,
+     "other"
+    ],
+    [
+     18063.1,
+     14.9,
+     "memcpy/memset"
+    ],
+    [
+     18078.7,
+     18.2,
+     "other"
+    ],
+    [
+     18097.5,
+     3.4,
+     "other"
+    ],
+    [
+     18101.6,
+     3.4,
+     "other"
+    ],
+    [
+     18105.7,
+     43.9,
+     "attention"
+    ],
+    [
+     18151.0,
+     52.4,
+     "sampling"
+    ],
+    [
+     18204.1,
+     38.5,
+     "attention"
+    ],
+    [
+     18243.4,
+     1.4,
+     "memcpy/memset"
+    ],
+    [
+     18245.5,
+     1.0,
+     "other"
+    ],
+    [
+     18247.2,
+     3.3,
+     "sampling"
+    ],
+    [
+     18251.2,
+     3.3,
+     "other"
+    ],
+    [
+     18251.3,
+     1.1,
+     "memcpy/memset"
+    ],
+    [
+     18253.6,
+     1.2,
+     "memcpy/memset"
+    ],
+    [
+     18259.5,
+     1.0,
+     "memcpy/memset"
+    ],
+    [
+     18268.8,
+     3.6,
+     "other"
+    ],
+    [
+     18273.2,
+     1.0,
+     "other"
+    ],
+    [
+     18276.9,
+     1.5,
+     "memcpy/memset"
+    ],
+    [
+     18281.2,
+     0.9,
+     "other"
+    ],
+    [
+     18282.8,
+     0.9,
+     "other"
+    ],
+    [
+     18286.2,
+     1.6,
+     "memcpy/memset"
+    ],
+    [
+     18291.4,
+     1.2,
+     "other"
+    ],
+    [
+     18293.3,
+     3.3,
+     "sampling"
+    ],
+    [
+     18297.3,
+     4.6,
+     "other"
+    ],
+    [
+     18302.6,
+     2.4,
+     "other"
+    ],
+    [
+     18308.0,
+     2.8,
+     "norm"
+    ],
+    [
+     18310.9,
+     49.2,
+     "gemm"
+    ],
+    [
+     18360.3,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     18361.9,
+     1.7,
+     "attention"
+    ],
+    [
+     18363.7,
+     2.0,
+     "memcpy/memset"
+    ],
+    [
+     18365.7,
+     136.3,
+     "attention"
+    ],
+    [
+     18502.0,
+     3.3,
+     "attention"
+    ],
+    [
+     18505.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     18507.3,
+     54.4,
+     "gemm"
+    ],
+    [
+     18561.7,
+     2.2,
+     "norm"
+    ],
+    [
+     18563.9,
+     498.7,
+     "gemm"
+    ],
+    [
+     19062.5,
+     2.2,
+     "activation"
+    ],
+    [
+     19064.6,
+     199.0,
+     "gemm"
+    ],
+    [
+     19263.6,
+     1.6,
+     "gemm"
+    ],
+    [
+     19265.1,
+     2.0,
+     "norm"
+    ],
+    [
+     19267.2,
+     49.6,
+     "gemm"
+    ],
+    [
+     19316.9,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     19318.5,
+     1.9,
+     "attention"
+    ],
+    [
+     19320.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     19322.4,
+     104.5,
+     "attention"
+    ],
+    [
+     19427.0,
+     3.3,
+     "attention"
+    ],
+    [
+     19430.3,
+     2.0,
+     "memcpy/memset"
+    ],
+    [
+     19432.3,
+     38.0,
+     "gemm"
+    ],
+    [
+     19470.3,
+     2.0,
+     "norm"
+    ],
+    [
+     19472.4,
+     481.4,
+     "gemm"
+    ],
+    [
+     19953.7,
+     2.2,
+     "activation"
+    ],
+    [
+     19955.8,
+     199.3,
+     "gemm"
+    ],
+    [
+     20155.0,
+     1.7,
+     "gemm"
+    ],
+    [
+     20156.5,
+     2.1,
+     "norm"
+    ],
+    [
+     20158.7,
+     50.1,
+     "gemm"
+    ],
+    [
+     20208.8,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     20210.5,
+     1.8,
+     "attention"
+    ],
+    [
+     20212.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     20214.3,
+     103.9,
+     "attention"
+    ],
+    [
+     20318.3,
+     3.3,
+     "attention"
+    ],
+    [
+     20321.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     20323.5,
+     38.3,
+     "gemm"
+    ],
+    [
+     20361.9,
+     2.2,
+     "norm"
+    ],
+    [
+     20364.1,
+     480.2,
+     "gemm"
+    ],
+    [
+     20844.3,
+     2.2,
+     "activation"
+    ],
+    [
+     20846.4,
+     197.4,
+     "gemm"
+    ],
+    [
+     21043.8,
+     1.6,
+     "gemm"
+    ],
+    [
+     21045.3,
+     2.1,
+     "norm"
+    ],
+    [
+     21047.4,
+     49.5,
+     "gemm"
+    ],
+    [
+     21097.0,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     21098.6,
+     1.9,
+     "attention"
+    ],
+    [
+     21100.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     21102.5,
+     104.0,
+     "attention"
+    ],
+    [
+     21206.6,
+     3.3,
+     "attention"
+    ],
+    [
+     21209.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     21211.9,
+     38.4,
+     "gemm"
+    ],
+    [
+     21250.3,
+     2.1,
+     "norm"
+    ],
+    [
+     21252.4,
+     443.8,
+     "gemm"
+    ],
+    [
+     21696.2,
+     2.2,
+     "activation"
+    ],
+    [
+     21698.3,
+     199.5,
+     "gemm"
+    ],
+    [
+     21897.7,
+     1.6,
+     "gemm"
+    ],
+    [
+     21899.2,
+     2.1,
+     "norm"
+    ],
+    [
+     21901.4,
+     49.6,
+     "gemm"
+    ],
+    [
+     21951.0,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     21952.6,
+     1.8,
+     "attention"
+    ],
+    [
+     21954.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     21956.5,
+     103.6,
+     "attention"
+    ],
+    [
+     22060.1,
+     3.2,
+     "attention"
+    ],
+    [
+     22063.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     22065.3,
+     39.0,
+     "gemm"
+    ],
+    [
+     22104.4,
+     2.2,
+     "norm"
+    ],
+    [
+     22106.6,
+     481.1,
+     "gemm"
+    ],
+    [
+     22587.6,
+     2.2,
+     "activation"
+    ],
+    [
+     22589.7,
+     199.2,
+     "gemm"
+    ],
+    [
+     22788.8,
+     1.6,
+     "gemm"
+    ],
+    [
+     22790.3,
+     2.1,
+     "norm"
+    ],
+    [
+     22792.5,
+     50.0,
+     "gemm"
+    ],
+    [
+     22842.5,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     22844.1,
+     1.8,
+     "attention"
+    ],
+    [
+     22846.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     22847.9,
+     104.8,
+     "attention"
+    ],
+    [
+     22952.8,
+     3.2,
+     "attention"
+    ],
+    [
+     22956.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     22958.0,
+     38.0,
+     "gemm"
+    ],
+    [
+     22996.1,
+     2.1,
+     "norm"
+    ],
+    [
+     22998.3,
+     485.0,
+     "gemm"
+    ],
+    [
+     23483.2,
+     2.2,
+     "activation"
+    ],
+    [
+     23485.3,
+     199.0,
+     "gemm"
+    ],
+    [
+     23684.2,
+     1.6,
+     "gemm"
+    ],
+    [
+     23685.8,
+     2.1,
+     "norm"
+    ],
+    [
+     23687.9,
+     50.0,
+     "gemm"
+    ],
+    [
+     23737.9,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     23739.5,
+     1.8,
+     "attention"
+    ],
+    [
+     23741.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     23743.4,
+     104.6,
+     "attention"
+    ],
+    [
+     23848.0,
+     3.2,
+     "attention"
+    ],
+    [
+     23851.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     23853.2,
+     38.0,
+     "gemm"
+    ],
+    [
+     23891.3,
+     2.2,
+     "norm"
+    ],
+    [
+     23893.5,
+     443.5,
+     "gemm"
+    ],
+    [
+     24336.9,
+     2.1,
+     "activation"
+    ],
+    [
+     24339.0,
+     198.5,
+     "gemm"
+    ],
+    [
+     24537.4,
+     1.6,
+     "gemm"
+    ],
+    [
+     24538.9,
+     2.1,
+     "norm"
+    ],
+    [
+     24541.1,
+     49.6,
+     "gemm"
+    ],
+    [
+     24590.8,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     24592.4,
+     1.9,
+     "attention"
+    ],
+    [
+     24594.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     24596.3,
+     104.7,
+     "attention"
+    ],
+    [
+     24701.1,
+     3.2,
+     "attention"
+    ],
+    [
+     24704.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     24706.3,
+     37.9,
+     "gemm"
+    ],
+    [
+     24744.2,
+     2.1,
+     "norm"
+    ],
+    [
+     24746.3,
+     482.2,
+     "gemm"
+    ],
+    [
+     25228.5,
+     2.2,
+     "activation"
+    ],
+    [
+     25230.7,
+     199.9,
+     "gemm"
+    ],
+    [
+     25430.5,
+     1.6,
+     "gemm"
+    ],
+    [
+     25432.1,
+     2.1,
+     "norm"
+    ],
+    [
+     25434.3,
+     50.3,
+     "gemm"
+    ],
+    [
+     25484.7,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     25486.3,
+     1.8,
+     "attention"
+    ],
+    [
+     25488.1,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     25490.1,
+     104.3,
+     "attention"
+    ],
+    [
+     25594.5,
+     3.2,
+     "attention"
+    ],
+    [
+     25597.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     25599.7,
+     38.1,
+     "gemm"
+    ],
+    [
+     25637.9,
+     2.0,
+     "norm"
+    ],
+    [
+     25640.0,
+     446.8,
+     "gemm"
+    ],
+    [
+     26086.7,
+     2.2,
+     "activation"
+    ],
+    [
+     26088.9,
+     200.2,
+     "gemm"
+    ],
+    [
+     26288.9,
+     1.6,
+     "gemm"
+    ],
+    [
+     26290.5,
+     2.0,
+     "norm"
+    ],
+    [
+     26292.6,
+     49.8,
+     "gemm"
+    ],
+    [
+     26342.5,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     26344.1,
+     1.9,
+     "attention"
+    ],
+    [
+     26346.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     26347.9,
+     104.4,
+     "attention"
+    ],
+    [
+     26452.4,
+     3.2,
+     "attention"
+    ],
+    [
+     26455.7,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     26457.6,
+     38.2,
+     "gemm"
+    ],
+    [
+     26495.9,
+     2.0,
+     "norm"
+    ],
+    [
+     26498.0,
+     484.6,
+     "gemm"
+    ],
+    [
+     26982.5,
+     2.2,
+     "activation"
+    ],
+    [
+     26984.6,
+     198.3,
+     "gemm"
+    ],
+    [
+     27182.8,
+     1.7,
+     "gemm"
+    ],
+    [
+     27184.3,
+     2.1,
+     "norm"
+    ],
+    [
+     27186.5,
+     49.5,
+     "gemm"
+    ],
+    [
+     27236.0,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     27237.7,
+     1.8,
+     "attention"
+    ],
+    [
+     27239.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     27241.5,
+     103.7,
+     "attention"
+    ],
+    [
+     27345.3,
+     3.3,
+     "attention"
+    ],
+    [
+     27348.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     27350.6,
+     38.0,
+     "gemm"
+    ],
+    [
+     27388.6,
+     2.1,
+     "norm"
+    ],
+    [
+     27390.7,
+     444.1,
+     "gemm"
+    ],
+    [
+     27834.7,
+     2.2,
+     "activation"
+    ],
+    [
+     27836.8,
+     198.0,
+     "gemm"
+    ],
+    [
+     28034.7,
+     1.6,
+     "gemm"
+    ],
+    [
+     28036.3,
+     2.1,
+     "norm"
+    ],
+    [
+     28038.4,
+     49.5,
+     "gemm"
+    ],
+    [
+     28088.0,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     28089.6,
+     1.8,
+     "attention"
+    ],
+    [
+     28091.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     28093.5,
+     104.2,
+     "attention"
+    ],
+    [
+     28197.7,
+     3.3,
+     "attention"
+    ],
+    [
+     28200.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     28202.9,
+     37.9,
+     "gemm"
+    ],
+    [
+     28240.9,
+     2.0,
+     "norm"
+    ],
+    [
+     28242.9,
+     482.1,
+     "gemm"
+    ],
+    [
+     28724.9,
+     2.2,
+     "activation"
+    ],
+    [
+     28727.0,
+     197.6,
+     "gemm"
+    ],
+    [
+     28924.5,
+     1.7,
+     "gemm"
+    ],
+    [
+     28926.1,
+     2.1,
+     "norm"
+    ],
+    [
+     28928.3,
+     49.9,
+     "gemm"
+    ],
+    [
+     28978.2,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     28979.8,
+     1.9,
+     "attention"
+    ],
+    [
+     28981.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     28983.7,
+     104.3,
+     "attention"
+    ],
+    [
+     29088.1,
+     3.3,
+     "attention"
+    ],
+    [
+     29091.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     29093.4,
+     38.1,
+     "gemm"
+    ],
+    [
+     29131.6,
+     2.1,
+     "norm"
+    ],
+    [
+     29133.7,
+     443.5,
+     "gemm"
+    ],
+    [
+     29577.1,
+     2.2,
+     "activation"
+    ],
+    [
+     29579.2,
+     198.3,
+     "gemm"
+    ],
+    [
+     29777.4,
+     1.6,
+     "gemm"
+    ],
+    [
+     29779.0,
+     2.0,
+     "norm"
+    ],
+    [
+     29781.1,
+     49.4,
+     "gemm"
+    ],
+    [
+     29830.6,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     29832.2,
+     1.8,
+     "attention"
+    ],
+    [
+     29834.1,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     29836.0,
+     103.6,
+     "attention"
+    ],
+    [
+     29939.7,
+     3.2,
+     "attention"
+    ],
+    [
+     29943.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     29945.0,
+     38.2,
+     "gemm"
+    ],
+    [
+     29983.2,
+     2.0,
+     "norm"
+    ],
+    [
+     29985.3,
+     479.2,
+     "gemm"
+    ],
+    [
+     30464.5,
+     2.2,
+     "activation"
+    ],
+    [
+     30466.6,
+     200.1,
+     "gemm"
+    ],
+    [
+     30666.6,
+     1.6,
+     "gemm"
+    ],
+    [
+     30668.1,
+     2.1,
+     "norm"
+    ],
+    [
+     30670.3,
+     50.1,
+     "gemm"
+    ],
+    [
+     30720.5,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     30722.1,
+     1.8,
+     "attention"
+    ],
+    [
+     30723.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     30725.9,
+     103.3,
+     "attention"
+    ],
+    [
+     30829.3,
+     3.2,
+     "attention"
+    ],
+    [
+     30832.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     30834.5,
+     39.0,
+     "gemm"
+    ],
+    [
+     30873.6,
+     2.1,
+     "norm"
+    ],
+    [
+     30875.8,
+     483.4,
+     "gemm"
+    ],
+    [
+     31359.2,
+     2.2,
+     "activation"
+    ],
+    [
+     31361.3,
+     198.9,
+     "gemm"
+    ],
+    [
+     31560.1,
+     1.6,
+     "gemm"
+    ],
+    [
+     31561.6,
+     2.1,
+     "norm"
+    ],
+    [
+     31563.8,
+     49.8,
+     "gemm"
+    ],
+    [
+     31613.6,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     31615.2,
+     1.9,
+     "attention"
+    ],
+    [
+     31617.1,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     31619.1,
+     104.4,
+     "attention"
+    ],
+    [
+     31723.5,
+     3.2,
+     "attention"
+    ],
+    [
+     31726.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     31728.8,
+     38.2,
+     "gemm"
+    ],
+    [
+     31767.0,
+     2.0,
+     "norm"
+    ],
+    [
+     31769.1,
+     483.0,
+     "gemm"
+    ],
+    [
+     32252.0,
+     2.2,
+     "activation"
+    ],
+    [
+     32254.2,
+     197.7,
+     "gemm"
+    ],
+    [
+     32451.8,
+     1.6,
+     "gemm"
+    ],
+    [
+     32453.4,
+     2.0,
+     "norm"
+    ],
+    [
+     32455.5,
+     49.8,
+     "gemm"
+    ],
+    [
+     32505.3,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     32506.9,
+     1.8,
+     "attention"
+    ],
+    [
+     32508.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     32510.7,
+     103.7,
+     "attention"
+    ],
+    [
+     32614.5,
+     3.2,
+     "attention"
+    ],
+    [
+     32617.7,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     32619.7,
+     38.8,
+     "gemm"
+    ],
+    [
+     32658.6,
+     2.2,
+     "norm"
+    ],
+    [
+     32660.8,
+     446.1,
+     "gemm"
+    ],
+    [
+     33106.8,
+     2.2,
+     "activation"
+    ],
+    [
+     33108.9,
+     198.9,
+     "gemm"
+    ],
+    [
+     33307.6,
+     1.7,
+     "gemm"
+    ],
+    [
+     33309.1,
+     2.1,
+     "norm"
+    ],
+    [
+     33311.3,
+     49.8,
+     "gemm"
+    ],
+    [
+     33361.1,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     33362.7,
+     1.9,
+     "attention"
+    ],
+    [
+     33364.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     33366.5,
+     104.1,
+     "attention"
+    ],
+    [
+     33470.7,
+     3.2,
+     "attention"
+    ],
+    [
+     33474.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     33476.0,
+     38.5,
+     "gemm"
+    ],
+    [
+     33514.5,
+     2.0,
+     "norm"
+    ],
+    [
+     33516.6,
+     481.7,
+     "gemm"
+    ],
+    [
+     33998.1,
+     2.2,
+     "activation"
+    ],
+    [
+     34000.3,
+     198.2,
+     "gemm"
+    ],
+    [
+     34198.2,
+     1.6,
+     "gemm"
+    ],
+    [
+     34199.8,
+     2.1,
+     "norm"
+    ],
+    [
+     34201.9,
+     49.5,
+     "gemm"
+    ],
+    [
+     34251.5,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     34253.1,
+     1.8,
+     "attention"
+    ],
+    [
+     34254.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     34256.9,
+     104.0,
+     "attention"
+    ],
+    [
+     34361.0,
+     3.2,
+     "attention"
+    ],
+    [
+     34364.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     34366.2,
+     38.4,
+     "gemm"
+    ],
+    [
+     34404.6,
+     2.0,
+     "norm"
+    ],
+    [
+     34406.8,
+     483.3,
+     "gemm"
+    ],
+    [
+     34890.0,
+     2.2,
+     "activation"
+    ],
+    [
+     34892.1,
+     198.4,
+     "gemm"
+    ],
+    [
+     35090.4,
+     1.6,
+     "gemm"
+    ],
+    [
+     35092.0,
+     2.0,
+     "norm"
+    ],
+    [
+     35094.1,
+     50.0,
+     "gemm"
+    ],
+    [
+     35144.1,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     35145.7,
+     1.8,
+     "attention"
+    ],
+    [
+     35147.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     35149.6,
+     104.5,
+     "attention"
+    ],
+    [
+     35254.2,
+     3.2,
+     "attention"
+    ],
+    [
+     35257.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     35259.5,
+     38.0,
+     "gemm"
+    ],
+    [
+     35297.6,
+     2.0,
+     "norm"
+    ],
+    [
+     35299.7,
+     481.4,
+     "gemm"
+    ],
+    [
+     35781.0,
+     2.2,
+     "activation"
+    ],
+    [
+     35783.1,
+     199.4,
+     "gemm"
+    ],
+    [
+     35982.4,
+     1.6,
+     "gemm"
+    ],
+    [
+     35984.0,
+     2.1,
+     "norm"
+    ],
+    [
+     35986.1,
+     49.6,
+     "gemm"
+    ],
+    [
+     36035.8,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     36037.4,
+     1.8,
+     "attention"
+    ],
+    [
+     36039.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     36041.3,
+     104.4,
+     "attention"
+    ],
+    [
+     36145.7,
+     3.2,
+     "attention"
+    ],
+    [
+     36149.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     36151.0,
+     37.8,
+     "gemm"
+    ],
+    [
+     36188.9,
+     2.0,
+     "norm"
+    ],
+    [
+     36191.0,
+     481.2,
+     "gemm"
+    ],
+    [
+     36672.2,
+     2.1,
+     "activation"
+    ],
+    [
+     36674.2,
+     199.6,
+     "gemm"
+    ],
+    [
+     36873.7,
+     1.7,
+     "gemm"
+    ],
+    [
+     36875.3,
+     2.0,
+     "norm"
+    ],
+    [
+     36877.4,
+     50.3,
+     "gemm"
+    ],
+    [
+     36927.7,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     36929.3,
+     1.8,
+     "attention"
+    ],
+    [
+     36931.2,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     36933.2,
+     103.3,
+     "attention"
+    ],
+    [
+     37036.5,
+     3.2,
+     "attention"
+    ],
+    [
+     37039.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     37041.8,
+     38.9,
+     "gemm"
+    ],
+    [
+     37080.8,
+     2.0,
+     "norm"
+    ],
+    [
+     37082.9,
+     480.9,
+     "gemm"
+    ],
+    [
+     37563.7,
+     2.2,
+     "activation"
+    ],
+    [
+     37565.8,
+     199.3,
+     "gemm"
+    ],
+    [
+     37765.0,
+     1.6,
+     "gemm"
+    ],
+    [
+     37766.6,
+     2.0,
+     "norm"
+    ],
+    [
+     37768.7,
+     50.2,
+     "gemm"
+    ],
+    [
+     37819.0,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     37820.6,
+     1.9,
+     "attention"
+    ],
+    [
+     37822.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     37824.5,
+     103.7,
+     "attention"
+    ],
+    [
+     37928.2,
+     3.3,
+     "attention"
+    ],
+    [
+     37931.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     37933.5,
+     38.2,
+     "gemm"
+    ],
+    [
+     37971.7,
+     2.2,
+     "norm"
+    ],
+    [
+     37973.9,
+     443.8,
+     "gemm"
+    ],
+    [
+     38417.7,
+     2.2,
+     "activation"
+    ],
+    [
+     38419.8,
+     198.9,
+     "gemm"
+    ],
+    [
+     38618.6,
+     1.6,
+     "gemm"
+    ],
+    [
+     38620.2,
+     2.1,
+     "norm"
+    ],
+    [
+     38622.4,
+     49.9,
+     "gemm"
+    ],
+    [
+     38672.3,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     38673.9,
+     1.8,
+     "attention"
+    ],
+    [
+     38675.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     38677.8,
+     104.1,
+     "attention"
+    ],
+    [
+     38781.9,
+     3.3,
+     "attention"
+    ],
+    [
+     38785.2,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     38787.2,
+     38.0,
+     "gemm"
+    ],
+    [
+     38825.1,
+     2.0,
+     "norm"
+    ],
+    [
+     38827.3,
+     483.8,
+     "gemm"
+    ],
+    [
+     39311.0,
+     2.3,
+     "activation"
+    ],
+    [
+     39313.2,
+     198.5,
+     "gemm"
+    ],
+    [
+     39511.6,
+     1.6,
+     "gemm"
+    ],
+    [
+     39513.2,
+     2.0,
+     "norm"
+    ],
+    [
+     39515.3,
+     50.0,
+     "gemm"
+    ],
+    [
+     39565.4,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     39567.0,
+     1.9,
+     "attention"
+    ],
+    [
+     39568.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     39570.8,
+     103.8,
+     "attention"
+    ],
+    [
+     39674.6,
+     3.3,
+     "attention"
+    ],
+    [
+     39677.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     39679.9,
+     38.3,
+     "gemm"
+    ],
+    [
+     39718.2,
+     2.0,
+     "norm"
+    ],
+    [
+     39720.3,
+     443.9,
+     "gemm"
+    ]
+   ]
+  },
+  "noasync": {
+   "file": "rank0.1796843880534117588.pt.trace.json.gz",
+   "window_ms": 6071.18,
+   "kernels": 87602,
+   "cuda_runtime_calls": 12710,
+   "gpu_busy_pct": 92.54,
+   "idle_ms": 452.7,
+   "gaps_total": 63028,
+   "gaps_ge_100us": 543,
+   "gap_ms_in_ge_100us": 361.88,
+   "gap_p50_us": 0.0634765625,
+   "gap_p99_us": 86.59375,
+   "gap_max_us": 2791.8115234375,
+   "by_category_pct": {
+    "gemm": 86.03,
+    "attention": 12.22,
+    "memcpy/memset": 0.47,
+    "norm": 0.45,
+    "activation": 0.25,
+    "sampling": 0.22,
+    "other": 0.2,
+    "triton/fused": 0.16
+   },
+   "top_kernels": [
+    [
+     "ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_32x1_tn",
+     48.72,
+     2738.31
+    ],
+    [
+     "void cutlass::Kernel2",
+     29.87,
+     1678.95
+    ],
+    [
+     "void flash::flash_fwd_splitkv_kernel",
+     11.37,
+     638.85
+    ],
+    [
+     "ampere_bf16_s16816gemm_bf16_128x128_ldg8_f2f_stages_64x3_tn",
+     6.33,
+     355.55
+    ],
+    [
+     "ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn",
+     0.74,
+     41.77
+    ],
+    [
+     "void at::native::elementwise_kernel",
+     0.39,
+     21.87
+    ],
+    [
+     "void flash::flash_fwd_splitkv_combine_kernel",
+     0.33,
+     18.46
+    ],
+    [
+     "triton_poi_fused_mul_silu_slice_1",
+     0.25,
+     13.92
+    ],
+    [
+     "triton_red_fused_fused_add_rms_norm_0",
+     0.22,
+     12.52
+    ],
+    [
+     "triton_red_fused_fused_add_rms_norm_2",
+     0.22,
+     12.41
+    ]
+   ],
+   "step_annotations": [],
+   "timeline_40ms": [
+    [
+     25.6,
+     3.3,
+     "sampling"
+    ],
+    [
+     129.1,
+     4.6,
+     "other"
+    ],
+    [
+     171.4,
+     2.3,
+     "other"
+    ],
+    [
+     600.3,
+     2.9,
+     "norm"
+    ],
+    [
+     603.2,
+     49.2,
+     "gemm"
+    ],
+    [
+     652.6,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     654.2,
+     1.7,
+     "attention"
+    ],
+    [
+     655.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     657.9,
+     134.7,
+     "attention"
+    ],
+    [
+     792.7,
+     3.2,
+     "attention"
+    ],
+    [
+     796.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     798.0,
+     53.7,
+     "gemm"
+    ],
+    [
+     851.7,
+     2.2,
+     "norm"
+    ],
+    [
+     853.9,
+     500.7,
+     "gemm"
+    ],
+    [
+     1354.6,
+     2.2,
+     "activation"
+    ],
+    [
+     1356.7,
+     195.4,
+     "gemm"
+    ],
+    [
+     1552.0,
+     1.7,
+     "gemm"
+    ],
+    [
+     1553.6,
+     2.1,
+     "norm"
+    ],
+    [
+     1555.8,
+     49.3,
+     "gemm"
+    ],
+    [
+     1605.1,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     1606.7,
+     1.8,
+     "attention"
+    ],
+    [
+     1608.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     1610.5,
+     102.5,
+     "attention"
+    ],
+    [
+     1713.0,
+     3.2,
+     "attention"
+    ],
+    [
+     1716.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     1718.3,
+     38.5,
+     "gemm"
+    ],
+    [
+     1756.8,
+     2.1,
+     "norm"
+    ],
+    [
+     1759.0,
+     482.1,
+     "gemm"
+    ],
+    [
+     2241.0,
+     2.3,
+     "activation"
+    ],
+    [
+     2243.2,
+     195.7,
+     "gemm"
+    ],
+    [
+     2438.8,
+     1.6,
+     "gemm"
+    ],
+    [
+     2440.3,
+     2.1,
+     "norm"
+    ],
+    [
+     2442.5,
+     50.3,
+     "gemm"
+    ],
+    [
+     2492.9,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     2494.5,
+     1.8,
+     "attention"
+    ],
+    [
+     2496.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     2498.3,
+     103.7,
+     "attention"
+    ],
+    [
+     2602.1,
+     3.2,
+     "attention"
+    ],
+    [
+     2605.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     2607.3,
+     38.8,
+     "gemm"
+    ],
+    [
+     2646.2,
+     2.0,
+     "norm"
+    ],
+    [
+     2648.3,
+     486.0,
+     "gemm"
+    ],
+    [
+     3134.2,
+     2.2,
+     "activation"
+    ],
+    [
+     3136.3,
+     193.7,
+     "gemm"
+    ],
+    [
+     3330.0,
+     1.6,
+     "gemm"
+    ],
+    [
+     3331.6,
+     2.1,
+     "norm"
+    ],
+    [
+     3333.7,
+     49.3,
+     "gemm"
+    ],
+    [
+     3383.1,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     3384.7,
+     1.8,
+     "attention"
+    ],
+    [
+     3386.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     3388.5,
+     102.7,
+     "attention"
+    ],
+    [
+     3491.3,
+     3.2,
+     "attention"
+    ],
+    [
+     3494.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     3496.6,
+     39.0,
+     "gemm"
+    ],
+    [
+     3535.6,
+     2.1,
+     "norm"
+    ],
+    [
+     3537.8,
+     488.5,
+     "gemm"
+    ],
+    [
+     4026.2,
+     2.2,
+     "activation"
+    ],
+    [
+     4028.3,
+     195.5,
+     "gemm"
+    ],
+    [
+     4223.7,
+     1.6,
+     "gemm"
+    ],
+    [
+     4225.3,
+     2.1,
+     "norm"
+    ],
+    [
+     4227.4,
+     49.5,
+     "gemm"
+    ],
+    [
+     4277.0,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     4278.6,
+     1.8,
+     "attention"
+    ],
+    [
+     4280.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     4282.4,
+     102.4,
+     "attention"
+    ],
+    [
+     4384.8,
+     3.2,
+     "attention"
+    ],
+    [
+     4388.1,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     4390.1,
+     39.0,
+     "gemm"
+    ],
+    [
+     4429.2,
+     2.1,
+     "norm"
+    ],
+    [
+     4431.3,
+     485.3,
+     "gemm"
+    ],
+    [
+     4916.4,
+     2.2,
+     "activation"
+    ],
+    [
+     4918.6,
+     194.6,
+     "gemm"
+    ],
+    [
+     5113.1,
+     1.6,
+     "gemm"
+    ],
+    [
+     5114.7,
+     2.1,
+     "norm"
+    ],
+    [
+     5116.8,
+     49.6,
+     "gemm"
+    ],
+    [
+     5166.5,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     5168.0,
+     1.8,
+     "attention"
+    ],
+    [
+     5169.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     5171.9,
+     103.4,
+     "attention"
+    ],
+    [
+     5275.3,
+     3.2,
+     "attention"
+    ],
+    [
+     5278.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     5280.6,
+     38.7,
+     "gemm"
+    ],
+    [
+     5319.3,
+     2.1,
+     "norm"
+    ],
+    [
+     5321.4,
+     481.5,
+     "gemm"
+    ],
+    [
+     5802.8,
+     2.2,
+     "activation"
+    ],
+    [
+     5804.9,
+     195.0,
+     "gemm"
+    ],
+    [
+     5999.8,
+     1.7,
+     "gemm"
+    ],
+    [
+     6001.3,
+     2.1,
+     "norm"
+    ],
+    [
+     6003.5,
+     49.8,
+     "gemm"
+    ],
+    [
+     6053.4,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     6055.0,
+     1.8,
+     "attention"
+    ],
+    [
+     6056.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     6058.8,
+     104.1,
+     "attention"
+    ],
+    [
+     6162.9,
+     3.2,
+     "attention"
+    ],
+    [
+     6166.2,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     6168.2,
+     38.7,
+     "gemm"
+    ],
+    [
+     6206.9,
+     2.2,
+     "norm"
+    ],
+    [
+     6209.1,
+     485.9,
+     "gemm"
+    ],
+    [
+     6695.0,
+     2.2,
+     "activation"
+    ],
+    [
+     6697.1,
+     195.6,
+     "gemm"
+    ],
+    [
+     6892.7,
+     1.6,
+     "gemm"
+    ],
+    [
+     6894.2,
+     2.2,
+     "norm"
+    ],
+    [
+     6896.5,
+     49.2,
+     "gemm"
+    ],
+    [
+     6945.8,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     6947.4,
+     1.8,
+     "attention"
+    ],
+    [
+     6949.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     6951.2,
+     102.5,
+     "attention"
+    ],
+    [
+     7053.7,
+     3.2,
+     "attention"
+    ],
+    [
+     7057.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     7059.0,
+     38.5,
+     "gemm"
+    ],
+    [
+     7097.5,
+     2.1,
+     "norm"
+    ],
+    [
+     7099.6,
+     486.9,
+     "gemm"
+    ],
+    [
+     7586.5,
+     2.2,
+     "activation"
+    ],
+    [
+     7588.6,
+     195.8,
+     "gemm"
+    ],
+    [
+     7784.3,
+     1.6,
+     "gemm"
+    ],
+    [
+     7785.8,
+     2.0,
+     "norm"
+    ],
+    [
+     7788.0,
+     49.8,
+     "gemm"
+    ],
+    [
+     7837.8,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     7839.4,
+     1.8,
+     "attention"
+    ],
+    [
+     7841.2,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     7843.2,
+     102.4,
+     "attention"
+    ],
+    [
+     7945.7,
+     3.2,
+     "attention"
+    ],
+    [
+     7948.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     7950.9,
+     38.8,
+     "gemm"
+    ],
+    [
+     7989.8,
+     2.2,
+     "norm"
+    ],
+    [
+     7992.0,
+     482.7,
+     "gemm"
+    ],
+    [
+     8474.6,
+     2.2,
+     "activation"
+    ],
+    [
+     8476.7,
+     195.6,
+     "gemm"
+    ],
+    [
+     8672.2,
+     1.6,
+     "gemm"
+    ],
+    [
+     8673.7,
+     2.1,
+     "norm"
+    ],
+    [
+     8675.8,
+     49.1,
+     "gemm"
+    ],
+    [
+     8725.0,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     8726.6,
+     1.8,
+     "attention"
+    ],
+    [
+     8728.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     8730.5,
+     102.1,
+     "attention"
+    ],
+    [
+     8832.6,
+     3.2,
+     "attention"
+    ],
+    [
+     8835.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     8837.8,
+     38.9,
+     "gemm"
+    ],
+    [
+     8876.7,
+     2.1,
+     "norm"
+    ],
+    [
+     8878.9,
+     448.1,
+     "gemm"
+    ],
+    [
+     9326.9,
+     2.2,
+     "activation"
+    ],
+    [
+     9329.0,
+     194.0,
+     "gemm"
+    ],
+    [
+     9522.9,
+     1.7,
+     "gemm"
+    ],
+    [
+     9524.4,
+     2.1,
+     "norm"
+    ],
+    [
+     9526.6,
+     50.1,
+     "gemm"
+    ],
+    [
+     9576.7,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     9578.3,
+     1.9,
+     "attention"
+    ],
+    [
+     9580.2,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     9582.1,
+     102.6,
+     "attention"
+    ],
+    [
+     9684.8,
+     3.2,
+     "attention"
+    ],
+    [
+     9688.0,
+     2.0,
+     "memcpy/memset"
+    ],
+    [
+     9690.0,
+     38.9,
+     "gemm"
+    ],
+    [
+     9729.0,
+     2.1,
+     "norm"
+    ],
+    [
+     9731.2,
+     484.7,
+     "gemm"
+    ],
+    [
+     10215.7,
+     2.2,
+     "activation"
+    ],
+    [
+     10217.9,
+     194.1,
+     "gemm"
+    ],
+    [
+     10411.9,
+     1.6,
+     "gemm"
+    ],
+    [
+     10413.4,
+     2.0,
+     "norm"
+    ],
+    [
+     10415.5,
+     49.5,
+     "gemm"
+    ],
+    [
+     10465.1,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     10466.7,
+     1.8,
+     "attention"
+    ],
+    [
+     10468.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     10470.5,
+     101.9,
+     "attention"
+    ],
+    [
+     10572.4,
+     3.2,
+     "attention"
+    ],
+    [
+     10575.7,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     10577.7,
+     38.1,
+     "gemm"
+    ],
+    [
+     10615.9,
+     2.1,
+     "norm"
+    ],
+    [
+     10618.0,
+     484.7,
+     "gemm"
+    ],
+    [
+     11102.6,
+     2.2,
+     "activation"
+    ],
+    [
+     11104.7,
+     193.6,
+     "gemm"
+    ],
+    [
+     11298.2,
+     1.7,
+     "gemm"
+    ],
+    [
+     11299.8,
+     2.1,
+     "norm"
+    ],
+    [
+     11302.0,
+     50.2,
+     "gemm"
+    ],
+    [
+     11352.3,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     11353.9,
+     1.8,
+     "attention"
+    ],
+    [
+     11355.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     11357.7,
+     102.4,
+     "attention"
+    ],
+    [
+     11460.2,
+     3.2,
+     "attention"
+    ],
+    [
+     11463.4,
+     2.0,
+     "memcpy/memset"
+    ],
+    [
+     11465.4,
+     39.1,
+     "gemm"
+    ],
+    [
+     11504.6,
+     2.1,
+     "norm"
+    ],
+    [
+     11506.8,
+     445.0,
+     "gemm"
+    ],
+    [
+     11951.7,
+     2.2,
+     "activation"
+    ],
+    [
+     11953.8,
+     194.0,
+     "gemm"
+    ],
+    [
+     12147.7,
+     1.8,
+     "gemm"
+    ],
+    [
+     12149.2,
+     2.1,
+     "norm"
+    ],
+    [
+     12151.4,
+     49.4,
+     "gemm"
+    ],
+    [
+     12200.8,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     12202.4,
+     1.8,
+     "attention"
+    ],
+    [
+     12204.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     12206.3,
+     102.0,
+     "attention"
+    ],
+    [
+     12308.3,
+     3.2,
+     "attention"
+    ],
+    [
+     12311.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     12313.6,
+     38.8,
+     "gemm"
+    ],
+    [
+     12352.5,
+     2.1,
+     "norm"
+    ],
+    [
+     12354.6,
+     486.2,
+     "gemm"
+    ],
+    [
+     12840.8,
+     2.2,
+     "activation"
+    ],
+    [
+     12842.9,
+     195.4,
+     "gemm"
+    ],
+    [
+     13038.2,
+     1.7,
+     "gemm"
+    ],
+    [
+     13039.8,
+     2.1,
+     "norm"
+    ],
+    [
+     13041.9,
+     50.0,
+     "gemm"
+    ],
+    [
+     13092.0,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     13093.6,
+     1.9,
+     "attention"
+    ],
+    [
+     13095.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     13097.5,
+     102.2,
+     "attention"
+    ],
+    [
+     13199.7,
+     3.2,
+     "attention"
+    ],
+    [
+     13203.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     13205.0,
+     39.0,
+     "gemm"
+    ],
+    [
+     13244.0,
+     2.3,
+     "norm"
+    ],
+    [
+     13246.3,
+     484.0,
+     "gemm"
+    ],
+    [
+     13730.3,
+     2.2,
+     "activation"
+    ],
+    [
+     13732.4,
+     195.4,
+     "gemm"
+    ],
+    [
+     13927.8,
+     1.6,
+     "gemm"
+    ],
+    [
+     13929.3,
+     2.1,
+     "norm"
+    ],
+    [
+     13931.5,
+     49.3,
+     "gemm"
+    ],
+    [
+     13980.8,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     13982.4,
+     1.8,
+     "attention"
+    ],
+    [
+     13984.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     13986.3,
+     102.5,
+     "attention"
+    ],
+    [
+     14088.8,
+     3.2,
+     "attention"
+    ],
+    [
+     14092.0,
+     2.0,
+     "memcpy/memset"
+    ],
+    [
+     14094.1,
+     38.7,
+     "gemm"
+    ],
+    [
+     14132.8,
+     2.1,
+     "norm"
+    ],
+    [
+     14135.0,
+     484.8,
+     "gemm"
+    ],
+    [
+     14619.7,
+     2.2,
+     "activation"
+    ],
+    [
+     14621.8,
+     193.8,
+     "gemm"
+    ],
+    [
+     14815.6,
+     1.6,
+     "gemm"
+    ],
+    [
+     14817.1,
+     2.1,
+     "norm"
+    ],
+    [
+     14819.3,
+     49.4,
+     "gemm"
+    ],
+    [
+     14868.8,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     14870.3,
+     1.9,
+     "attention"
+    ],
+    [
+     14872.2,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     14874.2,
+     101.7,
+     "attention"
+    ],
+    [
+     14976.0,
+     3.2,
+     "attention"
+    ],
+    [
+     14979.2,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     14981.2,
+     38.9,
+     "gemm"
+    ],
+    [
+     15020.1,
+     2.1,
+     "norm"
+    ],
+    [
+     15022.3,
+     484.0,
+     "gemm"
+    ],
+    [
+     15506.2,
+     2.2,
+     "activation"
+    ],
+    [
+     15508.3,
+     195.3,
+     "gemm"
+    ],
+    [
+     15703.6,
+     1.6,
+     "gemm"
+    ],
+    [
+     15705.1,
+     2.1,
+     "norm"
+    ],
+    [
+     15707.2,
+     50.1,
+     "gemm"
+    ],
+    [
+     15757.4,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     15759.0,
+     1.8,
+     "attention"
+    ],
+    [
+     15760.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     15762.8,
+     102.4,
+     "attention"
+    ],
+    [
+     15865.3,
+     3.2,
+     "attention"
+    ],
+    [
+     15868.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     15870.5,
+     38.4,
+     "gemm"
+    ],
+    [
+     15909.0,
+     2.1,
+     "norm"
+    ],
+    [
+     15911.1,
+     484.6,
+     "gemm"
+    ],
+    [
+     16395.7,
+     2.4,
+     "activation"
+    ],
+    [
+     16397.9,
+     194.1,
+     "gemm"
+    ],
+    [
+     16591.9,
+     1.6,
+     "gemm"
+    ],
+    [
+     16593.4,
+     2.0,
+     "norm"
+    ],
+    [
+     16595.5,
+     49.6,
+     "gemm"
+    ],
+    [
+     16645.2,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     16646.7,
+     1.9,
+     "attention"
+    ],
+    [
+     16648.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     16650.6,
+     102.6,
+     "attention"
+    ],
+    [
+     16753.3,
+     3.2,
+     "attention"
+    ],
+    [
+     16756.5,
+     2.0,
+     "memcpy/memset"
+    ],
+    [
+     16758.5,
+     38.8,
+     "gemm"
+    ],
+    [
+     16797.4,
+     2.1,
+     "norm"
+    ],
+    [
+     16799.5,
+     485.9,
+     "gemm"
+    ],
+    [
+     17285.3,
+     2.2,
+     "activation"
+    ],
+    [
+     17287.4,
+     194.1,
+     "gemm"
+    ],
+    [
+     17481.4,
+     1.6,
+     "gemm"
+    ],
+    [
+     17482.9,
+     2.1,
+     "norm"
+    ],
+    [
+     17485.0,
+     49.3,
+     "gemm"
+    ],
+    [
+     17534.5,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     17536.0,
+     1.8,
+     "attention"
+    ],
+    [
+     17537.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     17539.9,
+     102.4,
+     "attention"
+    ],
+    [
+     17642.3,
+     3.2,
+     "attention"
+    ],
+    [
+     17645.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     17647.5,
+     38.8,
+     "gemm"
+    ],
+    [
+     17686.4,
+     2.2,
+     "norm"
+    ],
+    [
+     17688.6,
+     483.9,
+     "gemm"
+    ],
+    [
+     18172.4,
+     2.2,
+     "activation"
+    ],
+    [
+     18174.6,
+     195.1,
+     "gemm"
+    ],
+    [
+     18369.6,
+     1.6,
+     "gemm"
+    ],
+    [
+     18371.1,
+     2.1,
+     "norm"
+    ],
+    [
+     18373.3,
+     50.2,
+     "gemm"
+    ],
+    [
+     18423.5,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     18425.2,
+     1.8,
+     "attention"
+    ],
+    [
+     18427.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     18429.0,
+     102.6,
+     "attention"
+    ],
+    [
+     18531.6,
+     3.2,
+     "attention"
+    ],
+    [
+     18534.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     18536.8,
+     38.8,
+     "gemm"
+    ],
+    [
+     18575.7,
+     2.1,
+     "norm"
+    ],
+    [
+     18577.9,
+     482.8,
+     "gemm"
+    ],
+    [
+     19060.5,
+     2.2,
+     "activation"
+    ],
+    [
+     19062.6,
+     195.4,
+     "gemm"
+    ],
+    [
+     19257.9,
+     1.6,
+     "gemm"
+    ],
+    [
+     19259.5,
+     2.0,
+     "norm"
+    ],
+    [
+     19261.6,
+     49.3,
+     "gemm"
+    ],
+    [
+     19311.0,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     19312.6,
+     1.8,
+     "attention"
+    ],
+    [
+     19314.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     19316.4,
+     102.5,
+     "attention"
+    ],
+    [
+     19419.0,
+     3.2,
+     "attention"
+    ],
+    [
+     19422.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     19424.3,
+     38.9,
+     "gemm"
+    ],
+    [
+     19463.2,
+     2.1,
+     "norm"
+    ],
+    [
+     19465.4,
+     486.9,
+     "gemm"
+    ],
+    [
+     19952.2,
+     2.2,
+     "activation"
+    ],
+    [
+     19954.3,
+     195.6,
+     "gemm"
+    ],
+    [
+     20149.8,
+     1.6,
+     "gemm"
+    ],
+    [
+     20151.3,
+     2.1,
+     "norm"
+    ],
+    [
+     20153.5,
+     49.7,
+     "gemm"
+    ],
+    [
+     20203.2,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     20204.8,
+     1.9,
+     "attention"
+    ],
+    [
+     20206.7,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     20208.6,
+     103.0,
+     "attention"
+    ],
+    [
+     20311.7,
+     3.2,
+     "attention"
+    ],
+    [
+     20315.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     20317.0,
+     38.7,
+     "gemm"
+    ],
+    [
+     20355.7,
+     2.2,
+     "norm"
+    ],
+    [
+     20357.9,
+     447.6,
+     "gemm"
+    ],
+    [
+     20805.4,
+     2.1,
+     "activation"
+    ],
+    [
+     20807.5,
+     194.6,
+     "gemm"
+    ],
+    [
+     21002.1,
+     1.6,
+     "gemm"
+    ],
+    [
+     21003.6,
+     2.2,
+     "norm"
+    ],
+    [
+     21005.8,
+     49.7,
+     "gemm"
+    ],
+    [
+     21055.6,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     21057.2,
+     1.8,
+     "attention"
+    ],
+    [
+     21059.1,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     21061.0,
+     103.4,
+     "attention"
+    ],
+    [
+     21164.4,
+     3.2,
+     "attention"
+    ],
+    [
+     21167.7,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     21169.6,
+     38.2,
+     "gemm"
+    ],
+    [
+     21207.9,
+     2.1,
+     "norm"
+    ],
+    [
+     21210.1,
+     485.9,
+     "gemm"
+    ],
+    [
+     21695.9,
+     2.2,
+     "activation"
+    ],
+    [
+     21698.0,
+     195.3,
+     "gemm"
+    ],
+    [
+     21893.1,
+     1.7,
+     "gemm"
+    ],
+    [
+     21894.7,
+     2.1,
+     "norm"
+    ],
+    [
+     21896.8,
+     49.3,
+     "gemm"
+    ],
+    [
+     21946.2,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     21947.8,
+     1.8,
+     "attention"
+    ],
+    [
+     21949.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     21951.6,
+     102.8,
+     "attention"
+    ],
+    [
+     22054.4,
+     3.3,
+     "attention"
+    ],
+    [
+     22057.7,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     22059.7,
+     39.1,
+     "gemm"
+    ],
+    [
+     22098.9,
+     2.1,
+     "norm"
+    ],
+    [
+     22101.0,
+     486.6,
+     "gemm"
+    ],
+    [
+     22587.6,
+     2.2,
+     "activation"
+    ],
+    [
+     22589.7,
+     195.5,
+     "gemm"
+    ],
+    [
+     22785.1,
+     1.6,
+     "gemm"
+    ],
+    [
+     22786.7,
+     2.1,
+     "norm"
+    ],
+    [
+     22788.8,
+     49.6,
+     "gemm"
+    ],
+    [
+     22838.5,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     22840.1,
+     1.8,
+     "attention"
+    ],
+    [
+     22841.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     22843.9,
+     101.7,
+     "attention"
+    ],
+    [
+     22945.7,
+     3.2,
+     "attention"
+    ],
+    [
+     22949.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     22950.9,
+     38.7,
+     "gemm"
+    ],
+    [
+     22989.6,
+     2.1,
+     "norm"
+    ],
+    [
+     22991.8,
+     485.6,
+     "gemm"
+    ],
+    [
+     23477.4,
+     2.2,
+     "activation"
+    ],
+    [
+     23479.5,
+     194.8,
+     "gemm"
+    ],
+    [
+     23674.2,
+     1.6,
+     "gemm"
+    ],
+    [
+     23675.8,
+     2.0,
+     "norm"
+    ],
+    [
+     23677.9,
+     49.8,
+     "gemm"
+    ],
+    [
+     23727.8,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     23729.4,
+     1.8,
+     "attention"
+    ],
+    [
+     23731.3,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     23733.2,
+     102.7,
+     "attention"
+    ],
+    [
+     23835.9,
+     3.2,
+     "attention"
+    ],
+    [
+     23839.2,
+     2.0,
+     "memcpy/memset"
+    ],
+    [
+     23841.2,
+     38.7,
+     "gemm"
+    ],
+    [
+     23879.9,
+     2.1,
+     "norm"
+    ],
+    [
+     23882.1,
+     487.8,
+     "gemm"
+    ],
+    [
+     24369.7,
+     2.2,
+     "activation"
+    ],
+    [
+     24371.9,
+     195.7,
+     "gemm"
+    ],
+    [
+     24567.5,
+     1.7,
+     "gemm"
+    ],
+    [
+     24569.0,
+     2.1,
+     "norm"
+    ],
+    [
+     24571.2,
+     49.8,
+     "gemm"
+    ],
+    [
+     24621.1,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     24622.7,
+     1.8,
+     "attention"
+    ],
+    [
+     24624.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     24626.5,
+     102.3,
+     "attention"
+    ],
+    [
+     24728.9,
+     3.2,
+     "attention"
+    ],
+    [
+     24732.1,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     24734.1,
+     39.1,
+     "gemm"
+    ],
+    [
+     24773.3,
+     2.1,
+     "norm"
+    ],
+    [
+     24775.4,
+     483.3,
+     "gemm"
+    ],
+    [
+     25258.7,
+     2.2,
+     "activation"
+    ],
+    [
+     25260.8,
+     194.1,
+     "gemm"
+    ],
+    [
+     25454.7,
+     1.6,
+     "gemm"
+    ],
+    [
+     25456.3,
+     2.1,
+     "norm"
+    ],
+    [
+     25458.5,
+     1.1,
+     "memcpy/memset"
+    ],
+    [
+     25460.5,
+     2.0,
+     "other"
+    ],
+    [
+     25463.4,
+     1674.2,
+     "gemm"
+    ],
+    [
+     27138.6,
+     3.1,
+     "other"
+    ],
+    [
+     27142.6,
+     2.4,
+     "other"
+    ],
+    [
+     27145.7,
+     14.8,
+     "memcpy/memset"
+    ],
+    [
+     27161.2,
+     25.2,
+     "other"
+    ],
+    [
+     27187.2,
+     3.3,
+     "other"
+    ],
+    [
+     27191.3,
+     3.2,
+     "other"
+    ],
+    [
+     27195.2,
+     44.2,
+     "attention"
+    ],
+    [
+     27240.1,
+     52.5,
+     "sampling"
+    ],
+    [
+     27293.2,
+     38.5,
+     "attention"
+    ],
+    [
+     27332.5,
+     1.4,
+     "memcpy/memset"
+    ],
+    [
+     27334.7,
+     0.9,
+     "other"
+    ],
+    [
+     27336.3,
+     3.2,
+     "sampling"
+    ],
+    [
+     27340.2,
+     3.4,
+     "other"
+    ],
+    [
+     27345.5,
+     1.1,
+     "memcpy/memset"
+    ],
+    [
+     27347.7,
+     1.0,
+     "memcpy/memset"
+    ],
+    [
+     28524.3,
+     0.4,
+     "memcpy/memset"
+    ],
+    [
+     28598.2,
+     3.5,
+     "other"
+    ],
+    [
+     28692.5,
+     1.0,
+     "other"
+    ],
+    [
+     28750.2,
+     0.4,
+     "memcpy/memset"
+    ],
+    [
+     28781.4,
+     0.9,
+     "other"
+    ],
+    [
+     28798.6,
+     0.9,
+     "other"
+    ],
+    [
+     28847.0,
+     0.4,
+     "memcpy/memset"
+    ],
+    [
+     28893.4,
+     1.2,
+     "other"
+    ],
+    [
+     28942.6,
+     3.4,
+     "sampling"
+    ],
+    [
+     28997.9,
+     4.7,
+     "other"
+    ],
+    [
+     29030.3,
+     2.3,
+     "other"
+    ],
+    [
+     29494.2,
+     2.9,
+     "norm"
+    ],
+    [
+     29497.1,
+     49.8,
+     "gemm"
+    ],
+    [
+     29547.2,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     29548.8,
+     1.7,
+     "attention"
+    ],
+    [
+     29550.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     29552.5,
+     134.6,
+     "attention"
+    ],
+    [
+     29687.2,
+     3.2,
+     "attention"
+    ],
+    [
+     29690.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     29692.4,
+     54.2,
+     "gemm"
+    ],
+    [
+     29746.7,
+     2.2,
+     "norm"
+    ],
+    [
+     29748.9,
+     500.6,
+     "gemm"
+    ],
+    [
+     30249.4,
+     2.2,
+     "activation"
+    ],
+    [
+     30251.5,
+     194.3,
+     "gemm"
+    ],
+    [
+     30445.7,
+     1.7,
+     "gemm"
+    ],
+    [
+     30447.3,
+     2.1,
+     "norm"
+    ],
+    [
+     30449.4,
+     49.5,
+     "gemm"
+    ],
+    [
+     30499.0,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     30500.6,
+     1.8,
+     "attention"
+    ],
+    [
+     30502.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     30504.4,
+     102.4,
+     "attention"
+    ],
+    [
+     30606.9,
+     3.2,
+     "attention"
+    ],
+    [
+     30610.2,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     30612.2,
+     38.6,
+     "gemm"
+    ],
+    [
+     30650.8,
+     2.1,
+     "norm"
+    ],
+    [
+     30652.9,
+     484.6,
+     "gemm"
+    ],
+    [
+     31137.4,
+     2.2,
+     "activation"
+    ],
+    [
+     31139.5,
+     195.3,
+     "gemm"
+    ],
+    [
+     31334.7,
+     1.6,
+     "gemm"
+    ],
+    [
+     31336.2,
+     2.1,
+     "norm"
+    ],
+    [
+     31338.3,
+     50.0,
+     "gemm"
+    ],
+    [
+     31388.4,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     31390.0,
+     1.8,
+     "attention"
+    ],
+    [
+     31391.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     31393.8,
+     103.5,
+     "attention"
+    ],
+    [
+     31497.4,
+     3.2,
+     "attention"
+    ],
+    [
+     31500.7,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     31502.6,
+     38.8,
+     "gemm"
+    ],
+    [
+     31541.5,
+     2.1,
+     "norm"
+    ],
+    [
+     31543.6,
+     480.9,
+     "gemm"
+    ],
+    [
+     32024.5,
+     2.2,
+     "activation"
+    ],
+    [
+     32026.6,
+     193.2,
+     "gemm"
+    ],
+    [
+     32219.7,
+     1.6,
+     "gemm"
+    ],
+    [
+     32221.3,
+     2.1,
+     "norm"
+    ],
+    [
+     32223.4,
+     49.7,
+     "gemm"
+    ],
+    [
+     32273.2,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     32274.8,
+     1.8,
+     "attention"
+    ],
+    [
+     32276.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     32278.6,
+     103.4,
+     "attention"
+    ],
+    [
+     32382.1,
+     3.2,
+     "attention"
+    ],
+    [
+     32385.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     32387.3,
+     38.9,
+     "gemm"
+    ],
+    [
+     32426.3,
+     2.1,
+     "norm"
+    ],
+    [
+     32428.4,
+     483.7,
+     "gemm"
+    ],
+    [
+     32912.0,
+     2.2,
+     "activation"
+    ],
+    [
+     32914.1,
+     195.3,
+     "gemm"
+    ],
+    [
+     33109.3,
+     1.6,
+     "gemm"
+    ],
+    [
+     33110.9,
+     2.1,
+     "norm"
+    ],
+    [
+     33113.0,
+     49.5,
+     "gemm"
+    ],
+    [
+     33162.5,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     33164.1,
+     1.8,
+     "attention"
+    ],
+    [
+     33166.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     33167.9,
+     102.2,
+     "attention"
+    ],
+    [
+     33270.1,
+     3.2,
+     "attention"
+    ],
+    [
+     33273.4,
+     2.0,
+     "memcpy/memset"
+    ],
+    [
+     33275.4,
+     39.0,
+     "gemm"
+    ],
+    [
+     33314.4,
+     2.2,
+     "norm"
+    ],
+    [
+     33316.6,
+     484.3,
+     "gemm"
+    ],
+    [
+     33800.9,
+     2.2,
+     "activation"
+    ],
+    [
+     33803.0,
+     195.2,
+     "gemm"
+    ],
+    [
+     33998.2,
+     1.6,
+     "gemm"
+    ],
+    [
+     33999.7,
+     2.1,
+     "norm"
+    ],
+    [
+     34001.8,
+     49.8,
+     "gemm"
+    ],
+    [
+     34051.7,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     34053.3,
+     1.8,
+     "attention"
+    ],
+    [
+     34055.1,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     34057.1,
+     104.1,
+     "attention"
+    ],
+    [
+     34161.2,
+     3.2,
+     "attention"
+    ],
+    [
+     34164.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     34166.5,
+     38.4,
+     "gemm"
+    ],
+    [
+     34204.9,
+     2.3,
+     "norm"
+    ],
+    [
+     34207.2,
+     484.3,
+     "gemm"
+    ],
+    [
+     34691.5,
+     2.2,
+     "activation"
+    ],
+    [
+     34693.6,
+     195.2,
+     "gemm"
+    ],
+    [
+     34888.7,
+     1.7,
+     "gemm"
+    ],
+    [
+     34890.3,
+     2.1,
+     "norm"
+    ],
+    [
+     34892.4,
+     49.8,
+     "gemm"
+    ],
+    [
+     34942.3,
+     1.6,
+     "triton/fused"
+    ],
+    [
+     34943.9,
+     1.8,
+     "attention"
+    ],
+    [
+     34945.7,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     34947.7,
+     103.4,
+     "attention"
+    ],
+    [
+     35051.1,
+     3.2,
+     "attention"
+    ],
+    [
+     35054.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     35056.4,
+     39.1,
+     "gemm"
+    ],
+    [
+     35095.5,
+     2.2,
+     "norm"
+    ],
+    [
+     35097.8,
+     485.8,
+     "gemm"
+    ],
+    [
+     35583.5,
+     2.2,
+     "activation"
+    ],
+    [
+     35585.6,
+     195.4,
+     "gemm"
+    ],
+    [
+     35780.9,
+     1.6,
+     "gemm"
+    ],
+    [
+     35782.4,
+     2.2,
+     "norm"
+    ],
+    [
+     35784.6,
+     49.6,
+     "gemm"
+    ],
+    [
+     35834.3,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     35835.9,
+     1.8,
+     "attention"
+    ],
+    [
+     35837.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     35839.7,
+     102.1,
+     "attention"
+    ],
+    [
+     35941.9,
+     3.2,
+     "attention"
+    ],
+    [
+     35945.1,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     35947.1,
+     38.5,
+     "gemm"
+    ],
+    [
+     35985.7,
+     2.1,
+     "norm"
+    ],
+    [
+     35987.9,
+     486.1,
+     "gemm"
+    ],
+    [
+     36473.9,
+     2.2,
+     "activation"
+    ],
+    [
+     36476.0,
+     195.8,
+     "gemm"
+    ],
+    [
+     36671.8,
+     1.6,
+     "gemm"
+    ],
+    [
+     36673.3,
+     2.0,
+     "norm"
+    ],
+    [
+     36675.4,
+     49.5,
+     "gemm"
+    ],
+    [
+     36725.0,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     36726.5,
+     1.9,
+     "attention"
+    ],
+    [
+     36728.4,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     36730.4,
+     103.0,
+     "attention"
+    ],
+    [
+     36833.5,
+     3.2,
+     "attention"
+    ],
+    [
+     36836.8,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     36838.7,
+     38.7,
+     "gemm"
+    ],
+    [
+     36877.5,
+     2.1,
+     "norm"
+    ],
+    [
+     36879.6,
+     486.0,
+     "gemm"
+    ],
+    [
+     37365.5,
+     2.2,
+     "activation"
+    ],
+    [
+     37367.6,
+     195.9,
+     "gemm"
+    ],
+    [
+     37563.5,
+     1.6,
+     "gemm"
+    ],
+    [
+     37565.0,
+     2.0,
+     "norm"
+    ],
+    [
+     37567.2,
+     49.0,
+     "gemm"
+    ],
+    [
+     37616.2,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     37617.8,
+     1.8,
+     "attention"
+    ],
+    [
+     37619.7,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     37621.7,
+     102.6,
+     "attention"
+    ],
+    [
+     37724.3,
+     3.2,
+     "attention"
+    ],
+    [
+     37727.6,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     37729.6,
+     39.1,
+     "gemm"
+    ],
+    [
+     37768.8,
+     2.1,
+     "norm"
+    ],
+    [
+     37770.9,
+     447.6,
+     "gemm"
+    ],
+    [
+     38218.4,
+     2.2,
+     "activation"
+    ],
+    [
+     38220.5,
+     194.0,
+     "gemm"
+    ],
+    [
+     38414.5,
+     1.6,
+     "gemm"
+    ],
+    [
+     38416.0,
+     2.1,
+     "norm"
+    ],
+    [
+     38418.1,
+     49.3,
+     "gemm"
+    ],
+    [
+     38467.5,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     38469.1,
+     1.8,
+     "attention"
+    ],
+    [
+     38470.9,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     38472.9,
+     101.8,
+     "attention"
+    ],
+    [
+     38574.7,
+     3.2,
+     "attention"
+    ],
+    [
+     38578.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     38580.0,
+     39.2,
+     "gemm"
+    ],
+    [
+     38619.3,
+     2.2,
+     "norm"
+    ],
+    [
+     38621.5,
+     483.7,
+     "gemm"
+    ],
+    [
+     39105.1,
+     2.2,
+     "activation"
+    ],
+    [
+     39107.2,
+     193.9,
+     "gemm"
+    ],
+    [
+     39301.1,
+     1.6,
+     "gemm"
+    ],
+    [
+     39302.6,
+     2.1,
+     "norm"
+    ],
+    [
+     39304.8,
+     49.7,
+     "gemm"
+    ],
+    [
+     39354.5,
+     1.5,
+     "triton/fused"
+    ],
+    [
+     39356.1,
+     1.8,
+     "attention"
+    ],
+    [
+     39358.0,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     39360.0,
+     102.2,
+     "attention"
+    ],
+    [
+     39462.3,
+     3.2,
+     "attention"
+    ],
+    [
+     39465.5,
+     1.9,
+     "memcpy/memset"
+    ],
+    [
+     39467.5,
+     38.1,
+     "gemm"
+    ],
+    [
+     39505.7,
+     2.0,
+     "norm"
+    ],
+    [
+     39507.8,
+     483.3,
+     "gemm"
+    ],
+    [
+     39991.1,
+     2.2,
+     "activation"
+    ],
+    [
+     39993.2,
+     193.5,
+     "gemm"
+    ]
+   ]
+  },
+  "eager": {
+   "file": "rank0.1796844087368399468.pt.trace.json.gz",
+   "window_ms": 6040.48,
+   "kernels": 84431,
+   "cuda_runtime_calls": 118407,
+   "gpu_busy_pct": 91.64,
+   "idle_ms": 504.91,
+   "gaps_total": 84314,
+   "gaps_ge_100us": 728,
+   "gap_ms_in_ge_100us": 312.5,
+   "gap_p50_us": 0.7353515625,
+   "gap_p99_us": 84.9287109375,
+   "gap_max_us": 12830.2099609375,
+   "by_category_pct": {
+    "gemm": 85.61,
+    "attention": 12.26,
+    "norm": 0.51,
+    "memcpy/memset": 0.5,
+    "activation": 0.45,
+    "rope": 0.26,
+    "sampling": 0.22,
+    "other": 0.2
+   },
+   "top_kernels": [
+    [
+     "ampere_bf16_s1688gemm_bf16_128x128_ldg8_f2f_stages_32x1_tn",
+     48.2,
+     2667.99
+    ],
+    [
+     "void cutlass::Kernel2",
+     29.91,
+     1655.84
+    ],
+    [
+     "void flash::flash_fwd_splitkv_kernel",
+     11.38,
+     630.02
+    ],
+    [
+     "ampere_bf16_s16816gemm_bf16_128x128_ldg8_f2f_stages_64x3_tn",
+     6.2,
+     343.08
+    ],
+    [
+     "ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn",
+     0.76,
+     42.06
+    ],
+    [
+     "std::enable_if",
+     0.5,
+     27.91
+    ],
+    [
+     "void vllm::act_and_mul_kernel",
+     0.45,
+     24.72
+    ],
+    [
+     "void at::native::elementwise_kernel",
+     0.43,
+     23.6
+    ],
+    [
+     "void flash::flash_fwd_splitkv_combine_kernel",
+     0.35,
+     19.46
+    ],
+    [
+     "void vllm::rotary_embedding_kernel",
+     0.26,
+     14.56
+    ]
+   ],
+   "step_annotations": [],
+   "timeline_40ms": [
+    [
+     238.8,
+     4.2,
+     "activation"
+    ],
+    [
+     243.7,
+     199.0,
+     "gemm"
+    ],
+    [
+     443.5,
+     2.0,
+     "gemm"
+    ],
+    [
+     446.1,
+     2.6,
+     "norm"
+    ],
+    [
+     449.4,
+     50.2,
+     "gemm"
+    ],
+    [
+     500.4,
+     2.6,
+     "rope"
+    ],
+    [
+     503.7,
+     2.0,
+     "attention"
+    ],
+    [
+     506.5,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     509.3,
+     102.3,
+     "attention"
+    ],
+    [
+     612.3,
+     3.5,
+     "attention"
+    ],
+    [
+     616.6,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     619.4,
+     40.3,
+     "gemm"
+    ],
+    [
+     660.5,
+     2.3,
+     "norm"
+    ],
+    [
+     663.5,
+     487.2,
+     "gemm"
+    ],
+    [
+     1151.4,
+     4.2,
+     "activation"
+    ],
+    [
+     1156.4,
+     198.3,
+     "gemm"
+    ],
+    [
+     1355.4,
+     2.0,
+     "gemm"
+    ],
+    [
+     1358.1,
+     2.6,
+     "norm"
+    ],
+    [
+     1361.4,
+     50.7,
+     "gemm"
+    ],
+    [
+     1412.8,
+     2.5,
+     "rope"
+    ],
+    [
+     1416.1,
+     2.0,
+     "attention"
+    ],
+    [
+     1418.9,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     1421.9,
+     102.3,
+     "attention"
+    ],
+    [
+     1524.8,
+     3.6,
+     "attention"
+    ],
+    [
+     1529.1,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     1531.9,
+     39.9,
+     "gemm"
+    ],
+    [
+     1572.5,
+     2.2,
+     "norm"
+    ],
+    [
+     1575.4,
+     491.9,
+     "gemm"
+    ],
+    [
+     2068.0,
+     4.2,
+     "activation"
+    ],
+    [
+     2072.9,
+     199.0,
+     "gemm"
+    ],
+    [
+     2272.6,
+     2.0,
+     "gemm"
+    ],
+    [
+     2275.4,
+     2.5,
+     "norm"
+    ],
+    [
+     2278.7,
+     50.5,
+     "gemm"
+    ],
+    [
+     2329.9,
+     2.5,
+     "rope"
+    ],
+    [
+     2333.1,
+     2.0,
+     "attention"
+    ],
+    [
+     2336.0,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     2338.8,
+     103.0,
+     "attention"
+    ],
+    [
+     2442.5,
+     3.5,
+     "attention"
+    ],
+    [
+     2446.8,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     2449.6,
+     39.6,
+     "gemm"
+    ],
+    [
+     2489.9,
+     2.2,
+     "norm"
+    ],
+    [
+     2492.8,
+     489.2,
+     "gemm"
+    ],
+    [
+     2982.7,
+     4.2,
+     "activation"
+    ],
+    [
+     2987.5,
+     200.2,
+     "gemm"
+    ],
+    [
+     3188.5,
+     2.0,
+     "gemm"
+    ],
+    [
+     3191.1,
+     2.7,
+     "norm"
+    ],
+    [
+     3194.5,
+     51.2,
+     "gemm"
+    ],
+    [
+     3246.5,
+     2.5,
+     "rope"
+    ],
+    [
+     3249.8,
+     2.0,
+     "attention"
+    ],
+    [
+     3252.6,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     3255.5,
+     103.0,
+     "attention"
+    ],
+    [
+     3359.4,
+     3.5,
+     "attention"
+    ],
+    [
+     3363.6,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     3366.3,
+     40.3,
+     "gemm"
+    ],
+    [
+     3407.2,
+     2.3,
+     "norm"
+    ],
+    [
+     3410.3,
+     453.7,
+     "gemm"
+    ],
+    [
+     3864.8,
+     4.1,
+     "activation"
+    ],
+    [
+     3869.7,
+     200.5,
+     "gemm"
+    ],
+    [
+     4071.0,
+     2.0,
+     "gemm"
+    ],
+    [
+     4073.5,
+     2.6,
+     "norm"
+    ],
+    [
+     4076.8,
+     50.5,
+     "gemm"
+    ],
+    [
+     4127.9,
+     2.6,
+     "rope"
+    ],
+    [
+     4131.2,
+     2.0,
+     "attention"
+    ],
+    [
+     4133.8,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     4136.6,
+     102.5,
+     "attention"
+    ],
+    [
+     4239.9,
+     3.5,
+     "attention"
+    ],
+    [
+     4244.2,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     4247.0,
+     40.0,
+     "gemm"
+    ],
+    [
+     4287.8,
+     2.3,
+     "norm"
+    ],
+    [
+     4290.8,
+     490.9,
+     "gemm"
+    ],
+    [
+     4782.4,
+     4.2,
+     "activation"
+    ],
+    [
+     4787.3,
+     198.6,
+     "gemm"
+    ],
+    [
+     4986.6,
+     2.0,
+     "gemm"
+    ],
+    [
+     4989.2,
+     2.6,
+     "norm"
+    ],
+    [
+     4992.4,
+     49.9,
+     "gemm"
+    ],
+    [
+     5043.1,
+     2.5,
+     "rope"
+    ],
+    [
+     5046.4,
+     2.0,
+     "attention"
+    ],
+    [
+     5049.2,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     5052.1,
+     102.7,
+     "attention"
+    ],
+    [
+     5155.6,
+     3.6,
+     "attention"
+    ],
+    [
+     5159.8,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     5162.7,
+     40.0,
+     "gemm"
+    ],
+    [
+     5203.4,
+     2.3,
+     "norm"
+    ],
+    [
+     5206.5,
+     453.6,
+     "gemm"
+    ],
+    [
+     5660.9,
+     4.1,
+     "activation"
+    ],
+    [
+     5665.7,
+     199.3,
+     "gemm"
+    ],
+    [
+     5865.6,
+     2.0,
+     "gemm"
+    ],
+    [
+     5868.2,
+     2.6,
+     "norm"
+    ],
+    [
+     5871.6,
+     50.3,
+     "gemm"
+    ],
+    [
+     5922.7,
+     2.7,
+     "rope"
+    ],
+    [
+     5926.1,
+     2.0,
+     "attention"
+    ],
+    [
+     5928.9,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     5931.7,
+     102.8,
+     "attention"
+    ],
+    [
+     6035.2,
+     3.6,
+     "attention"
+    ],
+    [
+     6039.5,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     6042.3,
+     40.0,
+     "gemm"
+    ],
+    [
+     6082.9,
+     2.3,
+     "norm"
+    ],
+    [
+     6085.9,
+     490.9,
+     "gemm"
+    ],
+    [
+     6577.5,
+     4.2,
+     "activation"
+    ],
+    [
+     6582.5,
+     198.3,
+     "gemm"
+    ],
+    [
+     6781.5,
+     2.0,
+     "gemm"
+    ],
+    [
+     6784.0,
+     2.5,
+     "norm"
+    ],
+    [
+     6787.3,
+     50.2,
+     "gemm"
+    ],
+    [
+     6838.3,
+     2.5,
+     "rope"
+    ],
+    [
+     6841.5,
+     2.0,
+     "attention"
+    ],
+    [
+     6844.3,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     6847.2,
+     101.8,
+     "attention"
+    ],
+    [
+     6949.7,
+     3.6,
+     "attention"
+    ],
+    [
+     6953.9,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     6956.7,
+     40.2,
+     "gemm"
+    ],
+    [
+     6997.8,
+     2.2,
+     "norm"
+    ],
+    [
+     7000.7,
+     489.8,
+     "gemm"
+    ],
+    [
+     7491.3,
+     4.3,
+     "activation"
+    ],
+    [
+     7496.2,
+     199.1,
+     "gemm"
+    ],
+    [
+     7696.0,
+     2.0,
+     "gemm"
+    ],
+    [
+     7698.7,
+     2.6,
+     "norm"
+    ],
+    [
+     7702.0,
+     50.8,
+     "gemm"
+    ],
+    [
+     7753.5,
+     2.7,
+     "rope"
+    ],
+    [
+     7756.9,
+     2.0,
+     "attention"
+    ],
+    [
+     7759.6,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     7762.6,
+     102.4,
+     "attention"
+    ],
+    [
+     7865.6,
+     3.6,
+     "attention"
+    ],
+    [
+     7869.9,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     7872.7,
+     39.2,
+     "gemm"
+    ],
+    [
+     7913.1,
+     2.3,
+     "norm"
+    ],
+    [
+     7916.1,
+     490.7,
+     "gemm"
+    ],
+    [
+     8407.4,
+     4.2,
+     "activation"
+    ],
+    [
+     8412.4,
+     199.7,
+     "gemm"
+    ],
+    [
+     8612.8,
+     2.1,
+     "gemm"
+    ],
+    [
+     8615.6,
+     2.5,
+     "norm"
+    ],
+    [
+     8618.8,
+     50.1,
+     "gemm"
+    ],
+    [
+     8669.8,
+     2.6,
+     "rope"
+    ],
+    [
+     8673.1,
+     2.0,
+     "attention"
+    ],
+    [
+     8675.8,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     8678.8,
+     102.0,
+     "attention"
+    ],
+    [
+     8781.4,
+     3.5,
+     "attention"
+    ],
+    [
+     8785.7,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     8788.5,
+     39.6,
+     "gemm"
+    ],
+    [
+     8828.9,
+     2.3,
+     "norm"
+    ],
+    [
+     8831.9,
+     491.2,
+     "gemm"
+    ],
+    [
+     9323.9,
+     4.2,
+     "activation"
+    ],
+    [
+     9328.7,
+     200.5,
+     "gemm"
+    ],
+    [
+     9530.0,
+     2.0,
+     "gemm"
+    ],
+    [
+     9532.6,
+     2.6,
+     "norm"
+    ],
+    [
+     9535.9,
+     50.4,
+     "gemm"
+    ],
+    [
+     9587.0,
+     2.7,
+     "rope"
+    ],
+    [
+     9590.4,
+     2.0,
+     "attention"
+    ],
+    [
+     9593.2,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     9596.0,
+     102.2,
+     "attention"
+    ],
+    [
+     9699.1,
+     3.6,
+     "attention"
+    ],
+    [
+     9703.4,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     9706.1,
+     40.0,
+     "gemm"
+    ],
+    [
+     9746.9,
+     2.2,
+     "norm"
+    ],
+    [
+     9749.8,
+     490.9,
+     "gemm"
+    ],
+    [
+     10241.5,
+     4.3,
+     "activation"
+    ],
+    [
+     10246.5,
+     199.9,
+     "gemm"
+    ],
+    [
+     10447.2,
+     2.0,
+     "gemm"
+    ],
+    [
+     10449.9,
+     2.6,
+     "norm"
+    ],
+    [
+     10453.1,
+     50.3,
+     "gemm"
+    ],
+    [
+     10504.2,
+     2.5,
+     "rope"
+    ],
+    [
+     10507.5,
+     2.0,
+     "attention"
+    ],
+    [
+     10510.2,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     10513.2,
+     101.5,
+     "attention"
+    ],
+    [
+     10615.4,
+     3.5,
+     "attention"
+    ],
+    [
+     10619.6,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     10622.4,
+     39.6,
+     "gemm"
+    ],
+    [
+     10662.7,
+     2.3,
+     "norm"
+    ],
+    [
+     10665.8,
+     491.8,
+     "gemm"
+    ],
+    [
+     11158.3,
+     4.2,
+     "activation"
+    ],
+    [
+     11163.2,
+     199.1,
+     "gemm"
+    ],
+    [
+     11363.1,
+     2.1,
+     "gemm"
+    ],
+    [
+     11365.8,
+     2.6,
+     "norm"
+    ],
+    [
+     11369.2,
+     49.9,
+     "gemm"
+    ],
+    [
+     11419.8,
+     2.6,
+     "rope"
+    ],
+    [
+     11423.1,
+     2.1,
+     "attention"
+    ],
+    [
+     11425.9,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     11428.8,
+     103.0,
+     "attention"
+    ],
+    [
+     11532.6,
+     3.5,
+     "attention"
+    ],
+    [
+     11536.9,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     11539.7,
+     40.0,
+     "gemm"
+    ],
+    [
+     11580.5,
+     2.2,
+     "norm"
+    ],
+    [
+     11583.4,
+     488.9,
+     "gemm"
+    ],
+    [
+     12073.0,
+     4.2,
+     "activation"
+    ],
+    [
+     12077.9,
+     199.8,
+     "gemm"
+    ],
+    [
+     12278.4,
+     2.0,
+     "gemm"
+    ],
+    [
+     12281.0,
+     2.6,
+     "norm"
+    ],
+    [
+     12284.4,
+     50.6,
+     "gemm"
+    ],
+    [
+     12335.7,
+     2.5,
+     "rope"
+    ],
+    [
+     12339.0,
+     2.0,
+     "attention"
+    ],
+    [
+     12341.8,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     12344.7,
+     101.9,
+     "attention"
+    ],
+    [
+     12447.3,
+     3.6,
+     "attention"
+    ],
+    [
+     12451.7,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     12454.5,
+     40.0,
+     "gemm"
+    ],
+    [
+     12495.2,
+     2.3,
+     "norm"
+    ],
+    [
+     12498.2,
+     491.0,
+     "gemm"
+    ],
+    [
+     12989.8,
+     4.2,
+     "activation"
+    ],
+    [
+     12994.8,
+     199.5,
+     "gemm"
+    ],
+    [
+     13195.1,
+     2.0,
+     "gemm"
+    ],
+    [
+     13197.7,
+     2.6,
+     "norm"
+    ],
+    [
+     13201.1,
+     50.0,
+     "gemm"
+    ],
+    [
+     13251.8,
+     2.6,
+     "rope"
+    ],
+    [
+     13255.1,
+     2.0,
+     "attention"
+    ],
+    [
+     13257.9,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     13260.7,
+     102.6,
+     "attention"
+    ],
+    [
+     13364.0,
+     3.5,
+     "attention"
+    ],
+    [
+     13368.3,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     13371.1,
+     40.0,
+     "gemm"
+    ],
+    [
+     13411.8,
+     2.3,
+     "norm"
+    ],
+    [
+     13414.9,
+     492.4,
+     "gemm"
+    ],
+    [
+     13908.1,
+     4.1,
+     "activation"
+    ],
+    [
+     13913.0,
+     200.0,
+     "gemm"
+    ],
+    [
+     14113.7,
+     2.0,
+     "gemm"
+    ],
+    [
+     14116.3,
+     2.6,
+     "norm"
+    ],
+    [
+     14119.6,
+     50.8,
+     "gemm"
+    ],
+    [
+     14171.0,
+     2.5,
+     "rope"
+    ],
+    [
+     14174.3,
+     2.0,
+     "attention"
+    ],
+    [
+     14177.1,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     14180.1,
+     102.1,
+     "attention"
+    ],
+    [
+     14282.9,
+     3.5,
+     "attention"
+    ],
+    [
+     14287.1,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     14289.9,
+     40.1,
+     "gemm"
+    ],
+    [
+     14330.7,
+     2.2,
+     "norm"
+    ],
+    [
+     14333.6,
+     491.8,
+     "gemm"
+    ],
+    [
+     14826.2,
+     4.2,
+     "activation"
+    ],
+    [
+     14831.2,
+     200.4,
+     "gemm"
+    ],
+    [
+     15032.2,
+     2.0,
+     "gemm"
+    ],
+    [
+     15034.9,
+     2.6,
+     "norm"
+    ],
+    [
+     15038.2,
+     50.4,
+     "gemm"
+    ],
+    [
+     15089.2,
+     2.5,
+     "rope"
+    ],
+    [
+     15092.4,
+     2.0,
+     "attention"
+    ],
+    [
+     15095.1,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     15098.0,
+     103.1,
+     "attention"
+    ],
+    [
+     15201.8,
+     3.5,
+     "attention"
+    ],
+    [
+     15206.1,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     15208.9,
+     39.6,
+     "gemm"
+    ],
+    [
+     15249.2,
+     2.3,
+     "norm"
+    ],
+    [
+     15252.3,
+     491.8,
+     "gemm"
+    ],
+    [
+     15744.8,
+     4.2,
+     "activation"
+    ],
+    [
+     15749.7,
+     198.5,
+     "gemm"
+    ],
+    [
+     15948.9,
+     2.0,
+     "gemm"
+    ],
+    [
+     15951.5,
+     2.6,
+     "norm"
+    ],
+    [
+     15954.8,
+     1.4,
+     "other"
+    ],
+    [
+     15956.9,
+     1672.5,
+     "gemm"
+    ],
+    [
+     17630.2,
+     3.5,
+     "other"
+    ],
+    [
+     17634.3,
+     2.5,
+     "other"
+    ],
+    [
+     17637.6,
+     14.8,
+     "memcpy/memset"
+    ],
+    [
+     17653.1,
+     24.2,
+     "other"
+    ],
+    [
+     17678.0,
+     3.3,
+     "other"
+    ],
+    [
+     17682.0,
+     3.3,
+     "other"
+    ],
+    [
+     17686.0,
+     44.0,
+     "attention"
+    ],
+    [
+     17730.7,
+     52.4,
+     "sampling"
+    ],
+    [
+     17783.8,
+     69.0,
+     "attention"
+    ],
+    [
+     17853.5,
+     1.4,
+     "memcpy/memset"
+    ],
+    [
+     17855.7,
+     0.9,
+     "other"
+    ],
+    [
+     17857.4,
+     3.4,
+     "sampling"
+    ],
+    [
+     17861.5,
+     3.4,
+     "other"
+    ],
+    [
+     17862.8,
+     1.1,
+     "memcpy/memset"
+    ],
+    [
+     17865.1,
+     1.0,
+     "memcpy/memset"
+    ],
+    [
+     18900.5,
+     1.0,
+     "other"
+    ],
+    [
+     19004.5,
+     0.4,
+     "memcpy/memset"
+    ],
+    [
+     19039.7,
+     0.9,
+     "other"
+    ],
+    [
+     19056.7,
+     0.9,
+     "other"
+    ],
+    [
+     19104.1,
+     0.4,
+     "memcpy/memset"
+    ],
+    [
+     19156.0,
+     1.2,
+     "other"
+    ],
+    [
+     19205.4,
+     3.2,
+     "sampling"
+    ],
+    [
+     19263.5,
+     4.7,
+     "other"
+    ],
+    [
+     19297.2,
+     2.3,
+     "other"
+    ],
+    [
+     19447.1,
+     1.2,
+     "memcpy/memset"
+    ],
+    [
+     19488.3,
+     1.6,
+     "other"
+    ],
+    [
+     19545.0,
+     2.0,
+     "norm"
+    ],
+    [
+     19605.8,
+     49.6,
+     "gemm"
+    ],
+    [
+     19656.1,
+     2.4,
+     "rope"
+    ],
+    [
+     19717.5,
+     1.9,
+     "attention"
+    ],
+    [
+     19843.1,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     19910.1,
+     131.7,
+     "attention"
+    ],
+    [
+     20042.5,
+     3.6,
+     "attention"
+    ],
+    [
+     20046.9,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     20049.7,
+     54.1,
+     "gemm"
+    ],
+    [
+     20104.5,
+     2.2,
+     "norm"
+    ],
+    [
+     20107.4,
+     508.7,
+     "gemm"
+    ],
+    [
+     20616.9,
+     4.2,
+     "activation"
+    ],
+    [
+     20621.7,
+     200.2,
+     "gemm"
+    ],
+    [
+     20822.5,
+     1.9,
+     "gemm"
+    ],
+    [
+     20825.2,
+     2.6,
+     "norm"
+    ],
+    [
+     20828.4,
+     50.4,
+     "gemm"
+    ],
+    [
+     20879.6,
+     2.7,
+     "rope"
+    ],
+    [
+     20883.1,
+     2.0,
+     "attention"
+    ],
+    [
+     20885.9,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     20888.8,
+     103.5,
+     "attention"
+    ],
+    [
+     20992.9,
+     3.5,
+     "attention"
+    ],
+    [
+     20997.2,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     21000.0,
+     39.1,
+     "gemm"
+    ],
+    [
+     21039.8,
+     2.3,
+     "norm"
+    ],
+    [
+     21042.8,
+     488.8,
+     "gemm"
+    ],
+    [
+     21532.2,
+     4.2,
+     "activation"
+    ],
+    [
+     21537.0,
+     200.0,
+     "gemm"
+    ],
+    [
+     21737.9,
+     2.0,
+     "gemm"
+    ],
+    [
+     21740.5,
+     2.5,
+     "norm"
+    ],
+    [
+     21743.7,
+     50.7,
+     "gemm"
+    ],
+    [
+     21795.1,
+     2.5,
+     "rope"
+    ],
+    [
+     21798.3,
+     2.0,
+     "attention"
+    ],
+    [
+     21801.1,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     21804.0,
+     102.3,
+     "attention"
+    ],
+    [
+     21907.1,
+     3.5,
+     "attention"
+    ],
+    [
+     21911.4,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     21914.2,
+     40.0,
+     "gemm"
+    ],
+    [
+     21954.9,
+     2.2,
+     "norm"
+    ],
+    [
+     21957.8,
+     490.5,
+     "gemm"
+    ],
+    [
+     22449.1,
+     4.1,
+     "activation"
+    ],
+    [
+     22454.0,
+     198.1,
+     "gemm"
+    ],
+    [
+     22652.9,
+     2.0,
+     "gemm"
+    ],
+    [
+     22655.5,
+     2.5,
+     "norm"
+    ],
+    [
+     22658.7,
+     50.5,
+     "gemm"
+    ],
+    [
+     22709.9,
+     2.5,
+     "rope"
+    ],
+    [
+     22713.1,
+     2.0,
+     "attention"
+    ],
+    [
+     22716.0,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     22718.9,
+     102.7,
+     "attention"
+    ],
+    [
+     22822.2,
+     3.5,
+     "attention"
+    ],
+    [
+     22826.5,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     22829.4,
+     40.0,
+     "gemm"
+    ],
+    [
+     22870.0,
+     2.3,
+     "norm"
+    ],
+    [
+     22873.1,
+     490.6,
+     "gemm"
+    ],
+    [
+     23364.4,
+     4.1,
+     "activation"
+    ],
+    [
+     23369.2,
+     200.0,
+     "gemm"
+    ],
+    [
+     23570.0,
+     2.0,
+     "gemm"
+    ],
+    [
+     23572.6,
+     2.7,
+     "norm"
+    ],
+    [
+     23576.0,
+     50.1,
+     "gemm"
+    ],
+    [
+     23626.9,
+     2.5,
+     "rope"
+    ],
+    [
+     23630.1,
+     2.0,
+     "attention"
+    ],
+    [
+     23632.9,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     23635.8,
+     102.0,
+     "attention"
+    ],
+    [
+     23738.5,
+     3.6,
+     "attention"
+    ],
+    [
+     23742.8,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     23745.6,
+     39.8,
+     "gemm"
+    ],
+    [
+     23786.2,
+     2.2,
+     "norm"
+    ],
+    [
+     23789.2,
+     490.0,
+     "gemm"
+    ],
+    [
+     24279.9,
+     4.1,
+     "activation"
+    ],
+    [
+     24284.6,
+     199.4,
+     "gemm"
+    ],
+    [
+     24484.8,
+     1.9,
+     "gemm"
+    ],
+    [
+     24487.3,
+     2.7,
+     "norm"
+    ],
+    [
+     24490.6,
+     50.2,
+     "gemm"
+    ],
+    [
+     24541.6,
+     2.6,
+     "rope"
+    ],
+    [
+     24544.8,
+     2.0,
+     "attention"
+    ],
+    [
+     24547.5,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     24550.5,
+     102.9,
+     "attention"
+    ],
+    [
+     24654.1,
+     3.5,
+     "attention"
+    ],
+    [
+     24658.4,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     24661.3,
+     40.2,
+     "gemm"
+    ],
+    [
+     24702.2,
+     2.2,
+     "norm"
+    ],
+    [
+     24705.1,
+     452.3,
+     "gemm"
+    ],
+    [
+     25158.2,
+     4.2,
+     "activation"
+    ],
+    [
+     25163.1,
+     199.8,
+     "gemm"
+    ],
+    [
+     25363.6,
+     1.9,
+     "gemm"
+    ],
+    [
+     25366.2,
+     2.6,
+     "norm"
+    ],
+    [
+     25369.4,
+     50.0,
+     "gemm"
+    ],
+    [
+     25420.2,
+     2.5,
+     "rope"
+    ],
+    [
+     25423.4,
+     2.0,
+     "attention"
+    ],
+    [
+     25426.2,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     25429.1,
+     102.2,
+     "attention"
+    ],
+    [
+     25532.1,
+     3.6,
+     "attention"
+    ],
+    [
+     25536.4,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     25539.2,
+     40.0,
+     "gemm"
+    ],
+    [
+     25579.9,
+     2.3,
+     "norm"
+    ],
+    [
+     25582.9,
+     490.9,
+     "gemm"
+    ],
+    [
+     26074.5,
+     4.1,
+     "activation"
+    ],
+    [
+     26079.4,
+     199.4,
+     "gemm"
+    ],
+    [
+     26279.6,
+     2.0,
+     "gemm"
+    ],
+    [
+     26282.3,
+     2.7,
+     "norm"
+    ],
+    [
+     26285.7,
+     50.8,
+     "gemm"
+    ],
+    [
+     26337.2,
+     2.5,
+     "rope"
+    ],
+    [
+     26340.5,
+     2.0,
+     "attention"
+    ],
+    [
+     26343.1,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     26346.1,
+     102.4,
+     "attention"
+    ],
+    [
+     26449.2,
+     3.5,
+     "attention"
+    ],
+    [
+     26453.5,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     26456.3,
+     39.7,
+     "gemm"
+    ],
+    [
+     26496.8,
+     2.3,
+     "norm"
+    ],
+    [
+     26499.7,
+     490.0,
+     "gemm"
+    ],
+    [
+     26990.3,
+     4.2,
+     "activation"
+    ],
+    [
+     26995.2,
+     200.2,
+     "gemm"
+    ],
+    [
+     27196.2,
+     2.0,
+     "gemm"
+    ],
+    [
+     27198.8,
+     2.6,
+     "norm"
+    ],
+    [
+     27202.0,
+     51.1,
+     "gemm"
+    ],
+    [
+     27253.9,
+     2.6,
+     "rope"
+    ],
+    [
+     27257.1,
+     2.0,
+     "attention"
+    ],
+    [
+     27259.9,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     27262.8,
+     102.4,
+     "attention"
+    ],
+    [
+     27365.9,
+     3.5,
+     "attention"
+    ],
+    [
+     27370.2,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     27373.0,
+     40.3,
+     "gemm"
+    ],
+    [
+     27414.1,
+     2.2,
+     "norm"
+    ],
+    [
+     27417.0,
+     450.7,
+     "gemm"
+    ],
+    [
+     27868.4,
+     4.1,
+     "activation"
+    ],
+    [
+     27873.2,
+     200.1,
+     "gemm"
+    ],
+    [
+     28074.0,
+     2.0,
+     "gemm"
+    ],
+    [
+     28076.6,
+     2.5,
+     "norm"
+    ],
+    [
+     28079.8,
+     50.0,
+     "gemm"
+    ],
+    [
+     28130.6,
+     2.6,
+     "rope"
+    ],
+    [
+     28133.9,
+     2.0,
+     "attention"
+    ],
+    [
+     28136.6,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     28139.5,
+     102.8,
+     "attention"
+    ],
+    [
+     28243.1,
+     3.5,
+     "attention"
+    ],
+    [
+     28247.4,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     28250.3,
+     40.2,
+     "gemm"
+    ],
+    [
+     28291.1,
+     2.2,
+     "norm"
+    ],
+    [
+     28294.0,
+     491.2,
+     "gemm"
+    ],
+    [
+     28786.0,
+     4.1,
+     "activation"
+    ],
+    [
+     28790.9,
+     198.4,
+     "gemm"
+    ],
+    [
+     28990.0,
+     2.0,
+     "gemm"
+    ],
+    [
+     28992.7,
+     2.6,
+     "norm"
+    ],
+    [
+     28995.9,
+     50.8,
+     "gemm"
+    ],
+    [
+     29047.5,
+     2.6,
+     "rope"
+    ],
+    [
+     29050.7,
+     2.0,
+     "attention"
+    ],
+    [
+     29053.5,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     29056.4,
+     102.9,
+     "attention"
+    ],
+    [
+     29160.1,
+     3.5,
+     "attention"
+    ],
+    [
+     29164.4,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     29167.2,
+     39.5,
+     "gemm"
+    ],
+    [
+     29207.3,
+     2.3,
+     "norm"
+    ],
+    [
+     29210.3,
+     491.6,
+     "gemm"
+    ],
+    [
+     29702.7,
+     4.1,
+     "activation"
+    ],
+    [
+     29707.5,
+     198.5,
+     "gemm"
+    ],
+    [
+     29906.6,
+     2.0,
+     "gemm"
+    ],
+    [
+     29909.3,
+     2.6,
+     "norm"
+    ],
+    [
+     29912.6,
+     50.4,
+     "gemm"
+    ],
+    [
+     29963.7,
+     2.6,
+     "rope"
+    ],
+    [
+     29967.1,
+     2.0,
+     "attention"
+    ],
+    [
+     29969.7,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     29972.7,
+     102.9,
+     "attention"
+    ],
+    [
+     30076.3,
+     3.5,
+     "attention"
+    ],
+    [
+     30080.7,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     30083.5,
+     40.2,
+     "gemm"
+    ],
+    [
+     30124.4,
+     2.3,
+     "norm"
+    ],
+    [
+     30127.5,
+     489.3,
+     "gemm"
+    ],
+    [
+     30617.4,
+     4.1,
+     "activation"
+    ],
+    [
+     30622.3,
+     198.5,
+     "gemm"
+    ],
+    [
+     30821.6,
+     1.9,
+     "gemm"
+    ],
+    [
+     30824.2,
+     2.7,
+     "norm"
+    ],
+    [
+     30827.6,
+     50.1,
+     "gemm"
+    ],
+    [
+     30878.4,
+     2.6,
+     "rope"
+    ],
+    [
+     30881.8,
+     2.0,
+     "attention"
+    ],
+    [
+     30884.6,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     30887.5,
+     102.3,
+     "attention"
+    ],
+    [
+     30990.5,
+     3.5,
+     "attention"
+    ],
+    [
+     30994.8,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     30997.6,
+     40.1,
+     "gemm"
+    ],
+    [
+     31038.3,
+     2.2,
+     "norm"
+    ],
+    [
+     31041.3,
+     491.7,
+     "gemm"
+    ],
+    [
+     31533.7,
+     4.2,
+     "activation"
+    ],
+    [
+     31538.5,
+     199.0,
+     "gemm"
+    ],
+    [
+     31738.2,
+     2.0,
+     "gemm"
+    ],
+    [
+     31740.9,
+     2.5,
+     "norm"
+    ],
+    [
+     31744.2,
+     50.0,
+     "gemm"
+    ],
+    [
+     31794.8,
+     2.6,
+     "rope"
+    ],
+    [
+     31798.0,
+     2.0,
+     "attention"
+    ],
+    [
+     31800.7,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     31803.7,
+     101.9,
+     "attention"
+    ],
+    [
+     31906.2,
+     3.6,
+     "attention"
+    ],
+    [
+     31910.6,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     31913.4,
+     39.5,
+     "gemm"
+    ],
+    [
+     31953.6,
+     2.2,
+     "norm"
+    ],
+    [
+     31956.5,
+     489.7,
+     "gemm"
+    ],
+    [
+     32447.0,
+     4.2,
+     "activation"
+    ],
+    [
+     32451.8,
+     200.5,
+     "gemm"
+    ],
+    [
+     32653.1,
+     1.9,
+     "gemm"
+    ],
+    [
+     32655.7,
+     2.5,
+     "norm"
+    ],
+    [
+     32659.0,
+     50.9,
+     "gemm"
+    ],
+    [
+     32710.7,
+     2.5,
+     "rope"
+    ],
+    [
+     32713.9,
+     2.0,
+     "attention"
+    ],
+    [
+     32716.7,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     32719.6,
+     102.2,
+     "attention"
+    ],
+    [
+     32822.5,
+     3.5,
+     "attention"
+    ],
+    [
+     32826.8,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     32829.6,
+     40.3,
+     "gemm"
+    ],
+    [
+     32870.6,
+     2.3,
+     "norm"
+    ],
+    [
+     32873.6,
+     454.1,
+     "gemm"
+    ],
+    [
+     33328.3,
+     4.2,
+     "activation"
+    ],
+    [
+     33333.3,
+     200.7,
+     "gemm"
+    ],
+    [
+     33534.7,
+     2.0,
+     "gemm"
+    ],
+    [
+     33537.3,
+     2.6,
+     "norm"
+    ],
+    [
+     33540.6,
+     50.5,
+     "gemm"
+    ],
+    [
+     33591.8,
+     2.6,
+     "rope"
+    ],
+    [
+     33595.0,
+     2.0,
+     "attention"
+    ],
+    [
+     33597.7,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     33600.6,
+     102.3,
+     "attention"
+    ],
+    [
+     33703.6,
+     3.5,
+     "attention"
+    ],
+    [
+     33707.9,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     33710.8,
+     40.3,
+     "gemm"
+    ],
+    [
+     33751.9,
+     2.3,
+     "norm"
+    ],
+    [
+     33754.9,
+     490.2,
+     "gemm"
+    ],
+    [
+     34245.8,
+     4.2,
+     "activation"
+    ],
+    [
+     34250.6,
+     198.3,
+     "gemm"
+    ],
+    [
+     34449.7,
+     2.0,
+     "gemm"
+    ],
+    [
+     34452.3,
+     2.6,
+     "norm"
+    ],
+    [
+     34455.7,
+     50.1,
+     "gemm"
+    ],
+    [
+     34506.6,
+     2.5,
+     "rope"
+    ],
+    [
+     34509.8,
+     2.0,
+     "attention"
+    ],
+    [
+     34512.6,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     34515.5,
+     102.0,
+     "attention"
+    ],
+    [
+     34618.3,
+     3.5,
+     "attention"
+    ],
+    [
+     34622.6,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     34625.3,
+     40.0,
+     "gemm"
+    ],
+    [
+     34666.1,
+     2.3,
+     "norm"
+    ],
+    [
+     34669.1,
+     450.4,
+     "gemm"
+    ],
+    [
+     35120.2,
+     4.1,
+     "activation"
+    ],
+    [
+     35125.0,
+     199.2,
+     "gemm"
+    ],
+    [
+     35324.8,
+     2.0,
+     "gemm"
+    ],
+    [
+     35327.5,
+     2.5,
+     "norm"
+    ],
+    [
+     35330.8,
+     50.2,
+     "gemm"
+    ],
+    [
+     35381.7,
+     2.6,
+     "rope"
+    ],
+    [
+     35384.9,
+     2.0,
+     "attention"
+    ],
+    [
+     35387.6,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     35390.5,
+     102.2,
+     "attention"
+    ],
+    [
+     35493.4,
+     3.5,
+     "attention"
+    ],
+    [
+     35497.7,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     35500.5,
+     39.9,
+     "gemm"
+    ],
+    [
+     35541.0,
+     2.3,
+     "norm"
+    ],
+    [
+     35544.1,
+     489.5,
+     "gemm"
+    ],
+    [
+     36034.3,
+     4.2,
+     "activation"
+    ],
+    [
+     36039.2,
+     198.0,
+     "gemm"
+    ],
+    [
+     36237.9,
+     2.0,
+     "gemm"
+    ],
+    [
+     36240.5,
+     2.6,
+     "norm"
+    ],
+    [
+     36243.7,
+     50.1,
+     "gemm"
+    ],
+    [
+     36294.5,
+     2.5,
+     "rope"
+    ],
+    [
+     36297.7,
+     2.0,
+     "attention"
+    ],
+    [
+     36300.5,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     36303.5,
+     101.8,
+     "attention"
+    ],
+    [
+     36406.0,
+     3.5,
+     "attention"
+    ],
+    [
+     36410.3,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     36413.1,
+     39.9,
+     "gemm"
+    ],
+    [
+     36454.4,
+     2.2,
+     "norm"
+    ],
+    [
+     36457.3,
+     488.5,
+     "gemm"
+    ],
+    [
+     36946.5,
+     4.1,
+     "activation"
+    ],
+    [
+     36951.2,
+     198.5,
+     "gemm"
+    ],
+    [
+     37150.5,
+     2.0,
+     "gemm"
+    ],
+    [
+     37153.2,
+     2.6,
+     "norm"
+    ],
+    [
+     37156.4,
+     50.0,
+     "gemm"
+    ],
+    [
+     37207.1,
+     2.6,
+     "rope"
+    ],
+    [
+     37210.5,
+     2.0,
+     "attention"
+    ],
+    [
+     37213.3,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     37216.3,
+     102.8,
+     "attention"
+    ],
+    [
+     37319.9,
+     3.5,
+     "attention"
+    ],
+    [
+     37324.1,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     37327.0,
+     39.2,
+     "gemm"
+    ],
+    [
+     37366.8,
+     2.5,
+     "norm"
+    ],
+    [
+     37370.1,
+     487.9,
+     "gemm"
+    ],
+    [
+     37858.7,
+     4.2,
+     "activation"
+    ],
+    [
+     37863.5,
+     200.6,
+     "gemm"
+    ],
+    [
+     38064.8,
+     2.0,
+     "gemm"
+    ],
+    [
+     38067.4,
+     2.5,
+     "norm"
+    ],
+    [
+     38070.6,
+     50.4,
+     "gemm"
+    ],
+    [
+     38121.8,
+     2.5,
+     "rope"
+    ],
+    [
+     38125.0,
+     2.0,
+     "attention"
+    ],
+    [
+     38127.8,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     38130.7,
+     101.8,
+     "attention"
+    ],
+    [
+     38233.1,
+     3.5,
+     "attention"
+    ],
+    [
+     38237.4,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     38240.2,
+     39.8,
+     "gemm"
+    ],
+    [
+     38280.7,
+     2.3,
+     "norm"
+    ],
+    [
+     38283.7,
+     492.1,
+     "gemm"
+    ],
+    [
+     38776.4,
+     4.2,
+     "activation"
+    ],
+    [
+     38781.3,
+     200.2,
+     "gemm"
+    ],
+    [
+     38982.2,
+     1.9,
+     "gemm"
+    ],
+    [
+     38984.8,
+     2.6,
+     "norm"
+    ],
+    [
+     38988.1,
+     50.1,
+     "gemm"
+    ],
+    [
+     39038.9,
+     2.6,
+     "rope"
+    ],
+    [
+     39042.2,
+     2.0,
+     "attention"
+    ],
+    [
+     39044.9,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     39047.8,
+     101.7,
+     "attention"
+    ],
+    [
+     39150.2,
+     3.5,
+     "attention"
+    ],
+    [
+     39154.5,
+     2.1,
+     "memcpy/memset"
+    ],
+    [
+     39157.3,
+     40.0,
+     "gemm"
+    ],
+    [
+     39198.0,
+     2.2,
+     "norm"
+    ],
+    [
+     39200.9,
+     489.9,
+     "gemm"
+    ],
+    [
+     39691.5,
+     4.2,
+     "activation"
+    ],
+    [
+     39696.3,
+     200.1,
+     "gemm"
+    ],
+    [
+     39897.2,
+     2.0,
+     "gemm"
+    ],
+    [
+     39899.8,
+     2.6,
+     "norm"
+    ],
+    [
+     39903.0,
+     50.2,
+     "gemm"
+    ],
+    [
+     39953.9,
+     2.6,
+     "rope"
+    ],
+    [
+     39957.1,
+     2.0,
+     "attention"
+    ],
+    [
+     39959.9,
+     2.2,
+     "memcpy/memset"
+    ],
+    [
+     39962.9,
+     101.9,
+     "attention"
+    ]
+   ]
+  }
+ },
+ "pyspy": {
+  "samples": 2243,
+  "processes": [
+   [
+    "process N:\"\"",
+    2243
+   ]
+  ],
+  "top_leaf": [
+   [
+    "synchronize  [__init__.py]",
+    158
+   ],
+   [
+    "Event.synchronize  [streams.py]",
+    144
+   ],
+   [
+    "Runner.run  [runners.py]",
+    114
+   ],
+   [
+    "_compile_bytecode  [<frozen importlib._bootstrap_external>]",
+    91
+   ],
+   [
+    "_call_with_frames_removed  [<frozen importlib._bootstrap>]",
+    85
+   ],
+   [
+    "_create_fn  [dataclasses.py]",
+    65
+   ],
+   [
+    "freeze_gc_for_cudagraph_capture  [gc_utils.py]",
+    60
+   ],
+   [
+    "_ColumnvLLMParameter.load_merged_column_weight  [parameter.py]",
+    42
+   ],
+   [
+    "TokenizersBackend._encode_plus  [tokenization_utils_tokenizers.py]",
+    42
+   ],
+   [
+    "memory_profiling  [mem_utils.py]",
+    37
+   ],
+   [
+    "BaseModelLoader.load_model  [base_loader.py]",
+    34
+   ],
+   [
+    "<module> (<string>)  [<string>]",
+    30
+   ],
+   [
+    "humming.utils.nvrtc.may_build_nvrtc_compile_binary()\"  []",
+    29
+   ],
+   [
+    "DeviceMemoryProfiler.current_memory_usage  [mem_utils.py]",
+    28
+   ],
+   [
+    "humming.ops.utils.init_humming_launcher()\"  []",
+    27
+   ]
+  ],
+  "inclusive_pct": {
+   "torch compile / cudagraph replay": 17.21,
+   "http / asyncio": 12.35,
+   "tokenize / input processing": 5.22,
+   "execute_model": 3.97,
+   "sampling": 3.03,
+   "serialization (msgspec/zmq)": 0.89,
+   "detokenize / output processing": 0.27
+  }
+ },
+ "nsys": {
+  "cuda_gpu_kern_sum": [
+   {
+    "Time (%)": "49.6",
+    "Total Time (ns)": "1394241878",
+    "Instances": "896",
+    "Avg (ns)": "1556073.5",
+    "Med (ns)": "1523075.0",
+    "Min (ns)": "300260",
+    "Max (ns)": "2979237",
+    "StdDev (ns)": "1187815.5",
+    "Name": "void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(T1::Params)"
+   },
+   {
+    "Time (%)": "23.8",
+    "Total Time (ns)": "667670112",
+    "Instances": "532",
+    "Avg (ns)": "1255019.0",
+    "Med (ns)": "1439985.5",
+    "Min (ns)": "119202",
+    "Max (ns)": "1561235",
+    "StdDev (ns)": "433903.4",
+    "Name": "ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn"
+   },
+   {
+    "Time (%)": "6.6",
+    "Total Time (ns)": "186617553",
+    "Instances": "420",
+    "Avg (ns)": "444327.5",
+    "Med (ns)": "443509.5",
+    "Min (ns)": "425541",
+    "Max (ns)": "467206",
+    "StdDev (ns)": "7478.1",
+    "Name": "ampere_bf16_s1688gemm_bf16_128x128_ldg8_relu_f2f_stages_32x1_tn"
+   },
+   {
+    "Time (%)": "5.9",
+    "Total Time (ns)": "165468640",
+    "Instances": "99",
+    "Avg (ns)": "1671400.4",
+    "Med (ns)": "1669204.0",
+    "Min (ns)": "1652181",
+    "Max (ns)": "1700341",
+    "StdDev (ns)": "8280.5",
+    "Name": "ampere_bf16_s16816gemm_bf16_128x128_ldg8_f2f_stages_64x3_tn"
+   },
+   {
+    "Time (%)": "5.5",
+    "Total Time (ns)": "155029177",
+    "Instances": "504",
+    "Avg (ns)": "307597.6",
+    "Med (ns)": "299028.0",
+    "Min (ns)": "162658",
+    "Max (ns)": "456294",
+    "StdDev (ns)": "77529.6",
+    "Name": "void flash::flash_fwd_splitkv_kernel<Flash_fwd_kernel_traits<(int)128, (int)64, (int)128, (int)4, (bool)0, (bool)0, cutlass::bfloat16_t, Flash_kernel_traits<(int)128, (int)64, (int)128, (int)4, cutlass::bfloat16_t>>, (bool)1, (bool)0, (bool)0, (bool)0, (bool)1, (bool)0, (bool)0, (bool)0>(flash::Flash_fwd_params)"
+   },
+   {
+    "Time (%)": "5.0",
+    "Total Time (ns)": "140014417",
+    "Instances": "476",
+    "Avg (ns)": "294147.9",
+    "Med (ns)": "315459.5",
+    "Min (ns)": "129153",
+    "Max (ns)": "322180",
+    "StdDev (ns)": "59623.1",
+    "Name": "triton_poi_fused_mul_silu_slice_1"
+   },
+   {
+    "Time (%)": "0.8",
+    "Total Time (ns)": "23754391",
+    "Instances": "476",
+    "Avg (ns)": "49904.2",
+    "Med (ns)": "54736.0",
+    "Min (ns)": "10944",
+    "Max (ns)": "57120",
+    "StdDev (ns)": "13155.5",
+    "Name": "triton_red_fused_fused_add_rms_norm_2"
+   },
+   {
+    "Time (%)": "0.5",
+    "Total Time (ns)": "14882137",
+    "Instances": "476",
+    "Avg (ns)": "31265.0",
+    "Med (ns)": "32032.5",
+    "Min (ns)": "13536",
+    "Max (ns)": "44897",
+    "StdDev (ns)": "5996.2",
+    "Name": "triton_red_fused_fused_add_rms_norm_0"
+   },
+   {
+    "Time (%)": "0.5",
+    "Total Time (ns)": "13343427",
+    "Instances": "56",
+    "Avg (ns)": "238275.5",
+    "Med (ns)": "247171.0",
+    "Min (ns)": "195459",
+    "Max (ns)": "260196",
+    "StdDev (ns)": "18888.3",
+    "Name": "ampere_bf16_s16816gemm_bf16_128x128_ldg8_relu_f2f_stages_64x3_tn"
+   },
+   {
+    "Time (%)": "0.4",
+    "Total Time (ns)": "12256087",
+    "Instances": "8",
+    "Avg (ns)": "1532010.9",
+    "Med (ns)": "1533330.5",
+    "Min (ns)": "1515283",
+    "Max (ns)": "1544915",
+    "StdDev (ns)": "10074.8",
+    "Name": "void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(T1::Params)"
+   },
+   {
+    "Time (%)": "0.2",
+    "Total Time (ns)": "6720122",
+    "Instances": "459",
+    "Avg (ns)": "14640.8",
+    "Med (ns)": "15424.0",
+    "Min (ns)": "6848",
+    "Max (ns)": "16672",
+    "StdDev (ns)": "2500.3",
+    "Name": "triton_poi_fused_3"
+   },
+   {
+    "Time (%)": "0.2",
+    "Total Time (ns)": "6295857",
+    "Instances": "107",
+    "Avg (ns)": "58839.8",
+    "Med (ns)": "52481.0",
+    "Min (ns)": "52032",
+    "Max (ns)": "104545",
+    "StdDev (ns)": "13828.2",
+    "Name": "void at::native::<unnamed>::cunn_SoftMaxForward<(int)4, float, float, float, at::native::<unnamed>::SoftMaxForwardEpilogue>(T4 *, const T2 *, int)"
+   }
+  ],
+  "nvtx_sum": [
+   {
+    "Time (%)": "31.1",
+    "Total Time (ns)": "99614585",
+    "Instances": "87",
+    "Avg (ns)": "1144995.2",
+    "Med (ns)": "1132408.0",
+    "Min (ns)": "929398",
+    "Max (ns)": "2626517",
+    "StdDev (ns)": "198965.2",
+    "Style": "PushPop",
+    "Range": ":execute_context_0(0)_generation_32(32)"
+   },
+   {
+    "Time (%)": "4.2",
+    "Total Time (ns)": "13600489",
+    "Instances": "1",
+    "Avg (ns)": "13600489.0",
+    "Med (ns)": "13600489.0",
+    "Min (ns)": "13600489",
+    "Max (ns)": "13600489",
+    "StdDev (ns)": "0.0",
+    "Style": "PushPop",
+    "Range": ":execute_context_1(1024)_generation_13(13)"
+   },
+   {
+    "Time (%)": "4.0",
+    "Total Time (ns)": "12691523",
+    "Instances": "1",
+    "Avg (ns)": "12691523.0",
+    "Med (ns)": "12691523.0",
+    "Min (ns)": "12691523",
+    "Max (ns)": "12691523",
+    "StdDev (ns)": "0.0",
+    "Style": "PushPop",
+    "Range": ":execute_context_3(2019)_generation_29(29)"
+   },
+   {
+    "Time (%)": "3.9",
+    "Total Time (ns)": "12579422",
+    "Instances": "1",
+    "Avg (ns)": "12579422.0",
+    "Med (ns)": "12579422.0",
+    "Min (ns)": "12579422",
+    "Max (ns)": "12579422",
+    "StdDev (ns)": "0.0",
+    "Style": "PushPop",
+    "Range": ":execute_context_2(2046)_generation_2(2)"
+   },
+   {
+    "Time (%)": "3.9",
+    "Total Time (ns)": "12497997",
+    "Instances": "1",
+    "Avg (ns)": "12497997.0",
+    "Med (ns)": "12497997.0",
+    "Min (ns)": "12497997",
+    "Max (ns)": "12497997",
+    "StdDev (ns)": "0.0",
+    "Style": "PushPop",
+    "Range": ":execute_context_3(2035)_generation_13(13)"
+   },
+   {
+    "Time (%)": "3.9",
+    "Total Time (ns)": "12442883",
+    "Instances": "1",
+    "Avg (ns)": "12442883.0",
+    "Med (ns)": "12442883.0",
+    "Min (ns)": "12442883",
+    "Max (ns)": "12442883",
+    "StdDev (ns)": "0.0",
+    "Style": "PushPop",
+    "Range": ":execute_context_3(2045)_generation_3(3)"
+   },
+   {
+    "Time (%)": "3.9",
+    "Total Time (ns)": "12419186",
+    "Instances": "1",
+    "Avg (ns)": "12419186.0",
+    "Med (ns)": "12419186.0",
+    "Min (ns)": "12419186",
+    "Max (ns)": "12419186",
+    "StdDev (ns)": "0.0",
+    "Style": "PushPop",
+    "Range": ":execute_context_3(2029)_generation_19(19)"
+   },
+   {
+    "Time (%)": "3.9",
+    "Total Time (ns)": "12415972",
+    "Instances": "1",
+    "Avg (ns)": "12415972.0",
+    "Med (ns)": "12415972.0",
+    "Min (ns)": "12415972",
+    "Max (ns)": "12415972",
+    "StdDev (ns)": "0.0",
+    "Style": "PushPop",
+    "Range": ":execute_context_3(2025)_generation_23(23)"
+   },
+   {
+    "Time (%)": "3.9",
+    "Total Time (ns)": "12387970",
+    "Instances": "1",
+    "Avg (ns)": "12387970.0",
+    "Med (ns)": "12387970.0",
+    "Min (ns)": "12387970",
+    "Max (ns)": "12387970",
+    "StdDev (ns)": "0.0",
+    "Style": "PushPop",
+    "Range": ":execute_context_3(2023)_generation_25(25)"
+   },
+   {
+    "Time (%)": "3.9",
+    "Total Time (ns)": "12374489",
+    "Instances": "1",
+    "Avg (ns)": "12374489.0",
+    "Med (ns)": "12374489.0",
+    "Min (ns)": "12374489",
+    "Max (ns)": "12374489",
+    "StdDev (ns)": "0.0",
+    "Style": "PushPop",
+    "Range": ":execute_context_3(2027)_generation_21(21)"
+   },
+   {
+    "Time (%)": "3.9",
+    "Total Time (ns)": "12356040",
+    "Instances": "1",
+    "Avg (ns)": "12356040.0",
+    "Med (ns)": "12356040.0",
+    "Min (ns)": "12356040",
+    "Max (ns)": "12356040",
+    "StdDev (ns)": "0.0",
+    "Style": "PushPop",
+    "Range": ":execute_context_3(2033)_generation_15(15)"
+   },
+   {
+    "Time (%)": "3.9",
+    "Total Time (ns)": "12355620",
+    "Instances": "1",
+    "Avg (ns)": "12355620.0",
+    "Med (ns)": "12355620.0",
+    "Min (ns)": "12355620",
+    "Max (ns)": "12355620",
+    "StdDev (ns)": "0.0",
+    "Style": "PushPop",
+    "Range": ":execute_context_3(2037)_generation_11(11)"
+   }
+  ],
+  "cuda_api_sum": [
+   {
+    "Time (%)": "98.5",
+    "Total Time (ns)": "4525618909",
+    "Num Calls": "107",
+    "Avg (ns)": "42295503.8",
+    "Med (ns)": "24038083.0",
+    "Min (ns)": "5157",
+    "Max (ns)": "156557005",
+    "StdDev (ns)": "44327664.4",
+    "Name": "cudaEventSynchronize"
+   },
+   {
+    "Time (%)": "0.5",
+    "Total Time (ns)": "23049507",
+    "Num Calls": "3616",
+    "Avg (ns)": "6374.3",
+    "Med (ns)": "5182.5",
+    "Min (ns)": "2694",
+    "Max (ns)": "64128",
+    "StdDev (ns)": "4807.5",
+    "Name": "cudaLaunchKernel"
+   },
+   {
+    "Time (%)": "0.2",
+    "Total Time (ns)": "11319961",
+    "Num Calls": "2825",
+    "Avg (ns)": "4007.1",
+    "Med (ns)": "3045.0",
+    "Min (ns)": "2384",
+    "Max (ns)": "63146",
+    "StdDev (ns)": "3209.5",
+    "Name": "cuLaunchKernel"
+   },
+   {
+    "Time (%)": "0.2",
+    "Total Time (ns)": "7974719",
+    "Num Calls": "118",
+    "Avg (ns)": "67582.4",
+    "Med (ns)": "60547.5",
+    "Min (ns)": "13981",
+    "Max (ns)": "1673133",
+    "StdDev (ns)": "150675.2",
+    "Name": "cudaGraphLaunch_v10000"
+   },
+   {
+    "Time (%)": "0.2",
+    "Total Time (ns)": "7211965",
+    "Num Calls": "891",
+    "Avg (ns)": "8094.2",
+    "Med (ns)": "6149.0",
+    "Min (ns)": "3355",
+    "Max (ns)": "69506",
+    "StdDev (ns)": "6132.0",
+    "Name": "cuLaunchKernelEx"
+   },
+   {
+    "Time (%)": "0.1",
+    "Total Time (ns)": "6246972",
+    "Num Calls": "535",
+    "Avg (ns)": "11676.6",
+    "Med (ns)": "7641.0",
+    "Min (ns)": "2855",
+    "Max (ns)": "1498416",
+    "StdDev (ns)": "64689.5",
+    "Name": "cudaMemcpyAsync"
+   },
+   {
+    "Time (%)": "0.1",
+    "Total Time (ns)": "3322569",
+    "Num Calls": "749",
+    "Avg (ns)": "4436.0",
+    "Med (ns)": "3245.0",
+    "Min (ns)": "1473",
+    "Max (ns)": "42464",
+    "StdDev (ns)": "4009.1",
+    "Name": "cudaEventRecordWithFlags_v11010"
+   },
+   {
+    "Time (%)": "0.1",
+    "Total Time (ns)": "2547288",
+    "Num Calls": "1391",
+    "Avg (ns)": "1831.3",
+    "Med (ns)": "330.0",
+    "Min (ns)": "210",
+    "Max (ns)": "1626912",
+    "StdDev (ns)": "43620.4",
+    "Name": "cudaStreamIsCapturing_v10000"
+   },
+   {
+    "Time (%)": "0.1",
+    "Total Time (ns)": "2351095",
+    "Num Calls": "476",
+    "Avg (ns)": "4939.3",
+    "Med (ns)": "4637.0",
+    "Min (ns)": "4117",
+    "Max (ns)": "32249",
+    "StdDev (ns)": "1632.2",
+    "Name": "cudaMemsetAsync"
+   },
+   {
+    "Time (%)": "0.0",
+    "Total Time (ns)": "2191629",
+    "Num Calls": "1065",
+    "Avg (ns)": "2057.9",
+    "Med (ns)": "1703.0",
+    "Min (ns)": "551",
+    "Max (ns)": "30676",
+    "StdDev (ns)": "2269.2",
+    "Name": "cudaEventQuery"
+   },
+   {
+    "Time (%)": "0.0",
+    "Total Time (ns)": "566976",
+    "Num Calls": "904",
+    "Avg (ns)": "627.2",
+    "Med (ns)": "621.0",
+    "Min (ns)": "260",
+    "Max (ns)": "20932",
+    "StdDev (ns)": "924.8",
+    "Name": "cuKernelGetFunction"
+   },
+   {
+    "Time (%)": "0.0",
+    "Total Time (ns)": "485765",
+    "Num Calls": "214",
+    "Avg (ns)": "2269.9",
+    "Med (ns)": "1773.0",
+    "Min (ns)": "631",
+    "Max (ns)": "7021",
+    "StdDev (ns)": "1695.9",
+    "Name": "cudaEventDestroy"
+   }
+  ]
+ }
+}
