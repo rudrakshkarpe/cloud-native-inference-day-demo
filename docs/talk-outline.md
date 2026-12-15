@@ -1,6 +1,6 @@
 # Talk outline
 
-**Where Did My Token Go? Profiling One Inference Request from Gateway to GPU Kernel**
+**Dissecting an Inference Request: From Cloud-Native Infrastructure to GPU Execution**
 Cloud Native Inference Day, New Delhi. About 40 minutes.
 
 | # | Section | Time | Repo material |

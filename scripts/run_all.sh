@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Layer-by-layer profiling experiments for "Where Did My Token Go?"
+# Layer-by-layer profiling experiments for "Dissecting an Inference Request"
 # Runs on the l40s box as guest. Results land in ~/results.
 # This is the exact script that produced results/l40s-qwen2.5-7b-2026-12-09.
 # Each experiment restarts vLLM with one config change. Every benchmark records

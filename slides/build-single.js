@@ -1,5 +1,5 @@
 // Build one self-contained HTML file for presenting offline: styles, scripts, fonts and images inlined.
-// usage: node build-single.js   (writes Where_Did_My_Token_Go.html next to this file)
+// usage: node build-single.js   (writes Dissecting_An_Inference_Request.html next to this file)
 // Open Runde is inlined. IBM Plex Mono still loads from Google Fonts when online; offline it falls back to the system monospace font.
 const fs = require('fs');
 const path = require('path');
@@ -21,6 +21,6 @@ for (const f of ['data.js', 'slides.js', 'deck.js']) {
 if (/(src|href)="(?!https?:|data:|#)[^"]+"/.test(html.replace(/<script>[\s\S]*?<\/script>/g, ''))) {
   throw new Error('a local reference was not inlined');
 }
-const out = path.join(dir, 'Where_Did_My_Token_Go.html');
+const out = path.join(dir, 'Dissecting_An_Inference_Request.html');
 fs.writeFileSync(out, html);
 console.log(`${path.basename(out)}: ${(fs.statSync(out).size / 1e6).toFixed(1)} MB`);

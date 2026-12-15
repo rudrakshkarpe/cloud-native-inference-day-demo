@@ -1,4 +1,4 @@
-// Where Did My Token Go? — slide content, scenes and speaker notes.
+// Dissecting an Inference Request — slide content, scenes and speaker notes.
 // Numbers come from data.js (generated from the demo repo's summary.json). Do not type numbers by hand
 // unless the source is named next to them.
 // Content slides: kicker (eyebrow), title, lede (one mono line), tool (pill), scene (the visual, 1408 × 560).
@@ -136,13 +136,13 @@
         <div style="flex:1;min-width:0">
           <img class="logo" src="assets/cncg-new-delhi.png" alt="Cloud Native Community Groups New Delhi"/>
           <div class="event">Cloud Native Inference Day · New Delhi</div>
-          <h1>Where did my <em>token</em> go?</h1>
-          <p class="sub">Profiling one inference request from gateway to GPU kernel</p>
+          <h1>Dissecting an <em>inference</em> request</h1>
+          <p class="sub">From Cloud-Native Infrastructure to GPU Execution</p>
           <p class="byline">Rudraksh Karpe <span>· AI Inference Engineer, Simplismart</span></p>
         </div>
         <div class="hero">${heroArch()}</div>`,
       notes: [
-        'Good morning. When a user says "the model is slow", what they mean is: I waited for my token. Today we follow one token through the stack and ask where its time went.',
+        'Good morning. When a user says "the model is slow", what they mean is: I waited for my token. Today we dissect one request, from the cloud-native layers down to the GPU, and ask where its time went.',
         'Everything in this talk is measured on one NVIDIA L40S, running Qwen 2.5 7B on vLLM 0.32. The raw data, scripts and dashboards are public, and I will share the link at the end.',
       ],
     },
@@ -740,7 +740,7 @@
         </div>
         <div style="flex:1;display:grid;gap:22px">
           <a class="card qr" href="https://${REPO}"><img src="assets/qr-repo.svg" alt="QR code for the repository"/><span><span class="label accent">Repo · data · dashboards</span><b>${REPO}</b></span></a>
-          <a class="card qr" href="https://rudrakshkarpe.com/presentations/where-did-my-token-go/"><img src="assets/qr-slides.svg" alt="QR code for these slides"/><span><span class="label accent">These slides</span><b>rudrakshkarpe.com/presentations</b></span></a>
+          <a class="card qr" href="https://rudrakshkarpe.com/presentations/dissecting-an-inference-request/"><img src="assets/qr-slides.svg" alt="QR code for these slides"/><span><span class="label accent">These slides</span><b>rudrakshkarpe.com/presentations</b></span></a>
         </div>`,
       notes: [
         'That is it. Tracing finds the slow stage, profiling explains it. The data, scripts, dashboards and these slides are on the QR codes. Thank you, happy to take questions.',

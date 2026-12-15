@@ -8,7 +8,7 @@ const secs = (t) => { const [m, s] = (t || '0:00').split(':').map(Number); retur
 const fmt = (x) => `${Math.floor(x / 60)}:${String(x % 60).padStart(2, '0')}`;
 let at = 0;
 const out = [
-  '# Where Did My Token Go? Speaker notes',
+  '# Dissecting an Inference Request: speaker notes',
   '',
   'Cloud Native Inference Day, New Delhi. 25 minute slot: about 20 minutes of talk, 5 minutes of questions.',
   `Planned talk time: ${fmt(S.reduce((a, s) => a + secs(s.time), 0))}, which leaves slack for the room.`,

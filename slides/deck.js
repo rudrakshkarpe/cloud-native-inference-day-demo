@@ -1,14 +1,14 @@
-// Where Did My Token Go? — deck engine.
+// Dissecting an Inference Request — deck engine.
 // Slides come from slides.js (window.SLIDES). Elements with data-s="n" appear at step n.
 // Keys: → / Space next, ← back, N notes, S presenter window, C slide list, T theme, F fullscreen, R replay, ? help.
 (() => {
   const SLIDES = window.SLIDES;
   const CHAPTERS = window.CHAPTERS;
-  const THEME_KEY = 'wdmtg-theme-v2';
+  const THEME_KEY = 'diir-theme-v1';
   const $ = (s, el = document) => el.querySelector(s);
   const pad = (n) => String(n).padStart(2, '0');
   const presenter = new URLSearchParams(location.search).has('presenter');
-  const bus = 'BroadcastChannel' in window ? new BroadcastChannel('where-did-my-token-go') : null;
+  const bus = 'BroadcastChannel' in window ? new BroadcastChannel('dissecting-an-inference-request') : null;
   const state = { i: 0, step: 0, max: 0, t0: null };
 
   try { const t = localStorage.getItem(THEME_KEY); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -161,7 +161,7 @@
     else if (k === 'r' || k === 'R') replay();
     else if (k === 't' || k === 'T') setTheme(isDark() ? 'light' : 'dark');
     else if (k === 'f' || k === 'F') { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {}); }
-    else if (k === 's' || k === 'S') window.open(`${location.pathname}?presenter${location.hash}`, 'wdmtg-presenter', 'width=1200,height=800');
+    else if (k === 's' || k === 'S') window.open(`${location.pathname}?presenter${location.hash}`, 'diir-presenter', 'width=1200,height=800');
   }
 
   // ---------- presenter view ----------

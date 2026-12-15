@@ -1,6 +1,6 @@
 {
   "uid": "token-request-anatomy",
-  "title": "Where Did My Token Go: request anatomy",
+  "title": "Dissecting an Inference Request: request anatomy",
   "description": "vLLM request lifecycle: TTFT, TPOT, stage breakdown and capacity signals. Works with vLLM and llm-d-inference-sim.",
   "tags": [
     "llm",

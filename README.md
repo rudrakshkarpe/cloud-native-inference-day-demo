@@ -1,6 +1,6 @@
-# Where Did My Token Go?
+# Dissecting an Inference Request
 
-**Profiling one LLM inference request from gateway to GPU kernel.**
+**From Cloud-Native Infrastructure to GPU Execution.** We follow one LLM request from the gateway to the GPU kernel.
 Demo repository for the talk at Cloud Native Inference Day, New Delhi.
 
 When one request is slow and every dashboard is green, which tool tells you why?
@@ -135,7 +135,7 @@ python3 -m http.server 8080 -d slides
 # http://localhost:8080/   arrow keys to move, S for the presenter window, N for notes
 ```
 
-Or open [slides/Where_Did_My_Token_Go.html](slides/Where_Did_My_Token_Go.html) directly; it works offline.
+Or open [slides/Dissecting_An_Inference_Request.html](slides/Dissecting_An_Inference_Request.html) directly; it works offline.
 
 ## Stack
 

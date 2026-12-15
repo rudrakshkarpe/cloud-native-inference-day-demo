@@ -1,4 +1,4 @@
-# Where Did My Token Go? Speaker notes
+# Dissecting an Inference Request: speaker notes
 
 Cloud Native Inference Day, New Delhi. 25 minute slot: about 20 minutes of talk, 5 minutes of questions.
 Planned talk time: 18:25, which leaves slack for the room.
@@ -7,7 +7,7 @@ Planned talk time: 18:25, which leaves slack for the room.
 
 ## 1. Title (0:30, starts at 0:00)
 
-Good morning. When a user says "the model is slow", what they mean is: I waited for my token. Today we follow one token through the stack and ask where its time went.
+Good morning. When a user says "the model is slow", what they mean is: I waited for my token. Today we dissect one request, from the cloud-native layers down to the GPU, and ask where its time went.
 
 Everything in this talk is measured on one NVIDIA L40S, running Qwen 2.5 7B on vLLM 0.32. The raw data, scripts and dashboards are public, and I will share the link at the end.
 

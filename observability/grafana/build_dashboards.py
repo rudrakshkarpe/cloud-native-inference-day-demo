@@ -94,7 +94,7 @@ p.append(ts(14, "Prompt vs generated tokens / s", [
     (f'sum(rate(vllm:prompt_tokens_total{{{M}}}[$__rate_interval]))', "prompt"),
     (f'sum(rate(vllm:generation_tokens_total{{{M}}}[$__rate_interval]))', "generated"),
 ], 16, 23, w=8, unit="short"))
-anatomy = dashboard("token-request-anatomy", "Where Did My Token Go: request anatomy",
+anatomy = dashboard("token-request-anatomy", "Dissecting an Inference Request: request anatomy",
                     "vLLM request lifecycle: TTFT, TPOT, stage breakdown and capacity signals. Works with vLLM and llm-d-inference-sim.",
                     p, [model_var])
 
@@ -123,7 +123,7 @@ host_var = {
     "includeAll": True, "multi": True, "allValue": ".*", "refresh": 2,
     "current": {"text": "All", "value": "$__all"},
 }
-gpu = dashboard("token-gpu-truth", "Where Did My Token Go: GPU truth",
+gpu = dashboard("token-gpu-truth", "Dissecting an Inference Request: GPU truth",
                 "DCGM profiling counters next to the classic GPU util number. Needs dcgm-exporter with dcp-metrics-included.csv.",
                 g, [host_var])
 

@@ -1,6 +1,6 @@
 {
   "uid": "token-gpu-truth",
-  "title": "Where Did My Token Go: GPU truth",
+  "title": "Dissecting an Inference Request: GPU truth",
   "description": "DCGM profiling counters next to the classic GPU util number. Needs dcgm-exporter with dcp-metrics-included.csv.",
   "tags": [
     "llm",
