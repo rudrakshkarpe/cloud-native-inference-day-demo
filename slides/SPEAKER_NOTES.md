@@ -75,7 +75,7 @@ Layer one is the client. vllm bench serve, sweeping concurrency from 1 to 64. It
 
 **On screen:** Which stage, on average?
 
-Layer two, engine metrics. vLLM exposes 379 Prometheus series. This is our request-anatomy dashboard in the repo, here driven by the llm-d inference simulator calibrated to our L40S numbers. Watch TTFT p99 jump when concurrency passes the 32 running slots and requests start waiting, while TPOT moves much less. The same story as the client.
+Layer two, engine metrics. vLLM exposes 379 Prometheus series. This is the request-anatomy panel from our dashboard, with the real L40S numbers: the average time a request spends in each stage, from vLLM's own histograms. From 1 to 64 concurrent requests, queue time goes from zero to 339 milliseconds and prefill from 24 to 255. That is what the user feels before the first token. Decode grows from 5.2 to 9.8 seconds, shared across more requests. The same story as the client.
 
 [→ reveal] And here metrics paid for themselves. Our concurrency sweep used random prompts. Random prompts should never hit the prefix cache. We had 98 percent hits.
 
@@ -101,7 +101,7 @@ Layer three, traces. vLLM 0.32 emits one span per request, called llm_request. T
 
 **On screen:** "GPU util" is not work.
 
-Layer four. Remember the green GPU utilization tile? This is real DCGM data from the L40S, replayed into Prometheus: concurrency 1, 8, 32, 64 one after another.
+Layer four. Remember the green GPU utilization tile? This is real DCGM data from the L40S, sampled every 500 milliseconds: concurrency 1, 8, 32 and 64, one after another.
 
 [→ reveal] The green line, GPU util, sits at 100 percent the whole time. The blue line, tensor cores active: at one request, 0.1 percent. At 64, 34 percent.
 

@@ -74,10 +74,11 @@
     $('#toc-list').onclick = (e) => { const b = e.target.closest('button'); if (b) { go(+b.dataset.i, 0); toggle('#toc', false); } };
     [$('#toc'), $('#help')].forEach((o) => { o.onclick = (e) => { if (e.target === o) o.classList.remove('open'); }; });
     fit(); addEventListener('resize', fit);
+    addEventListener('hashchange', () => { const i = state.i, st = state.step; readHash(); if (state.i !== i || state.step !== st) { const n = state.i, k = state.step; state.i = i; go(n, k); } });
   }
   function fit() {
     const s = Math.min(innerWidth / 1600, innerHeight / 900);
-    $('#stage').style.transform = `scale(${s})`;
+    $('#stage').style.transform = `translate(-50%, -50%) scale(${s})`;
   }
 
   function slideHTML(s) {
@@ -97,6 +98,7 @@
     if (fresh) {
       host.innerHTML = slideHTML(s);
       state.max = stepsOf(host);
+      state.step = Math.min(state.step, state.max);
       if (s.mount) s.mount(host);
       // let the browser paint the hidden state before revealing
       requestAnimationFrame(() => requestAnimationFrame(() => apply()));

@@ -36,7 +36,34 @@ with open(R / "profiles/nsys/nvtx_steps.csv") as f:
         steps.append([round(int(row["start_ns"]) / 1e6, 3), round(int(row["dur_ns"]) / 1e6, 3),
                       int(m.group(2)), int(m.group(3))])  # start ms, dur ms, prefill tokens, decode reqs
 
+def stages(run):
+    """Average seconds per request in each stage, from the vLLM histogram sums before and after the run."""
+    p = S["prom_delta"][run]
+    n = p["vllm:request_queue_time_seconds_count"]
+    return {s: round(p[f"vllm:request_{s}_time_seconds_sum"] / n, 4) for s in ("queue", "prefill", "decode")} | {"n": int(n)}
+
+
+def dcgm_series(run, buckets=90):
+    """DCGM samples (500 ms apart) for one run: [gpu util %, tensor active %, dram active %], idle edges trimmed,
+    averaged into at most `buckets` points so the deck stays small."""
+    rows = []
+    for line in (R / "dcgm" / f"{run}.dcgm.txt").read_text().splitlines():
+        f = line.split()
+        if len(f) >= 7 and f[0] == "GPU":
+            rows.append([float(f[2]), 100 * float(f[5]), 100 * float(f[6])])
+    busy = [i for i, r in enumerate(rows) if r[0] > 0]
+    rows = rows[busy[0]:busy[-1] + 1]
+    k = max(1, -(-len(rows) // buckets))
+    out = []
+    for i in range(0, len(rows), k):
+        chunk = rows[i:i + k]
+        out.append([round(sum(r[j] for r in chunk) / len(chunk), 1) for j in range(3)])
+    return {"step_s": 0.5 * k, "points": out}
+
+
 data = {
+    "stages": {c: stages(f"base_c{c}") for c in (1, 8, 32, 64)},
+    "dcgm_series": {c: dcgm_series(f"base_c{c}") for c in (1, 8, 32, 64)},
     "sweep": {c: bench(f"base_c{c}", *KEYS) | {"hit": hit_rate(f"base_c{c}")} for c in (1, 8, 32, 64)},
     "dcgm": {c: S["dcgm"][f"base_c{c}"] for c in (1, 8, 32, 64)},
     "prefix": {k: bench(f"prefix_{k}", *KEYS) | {"hit": hit_rate(f"prefix_{k}")} for k in ("on", "off")},

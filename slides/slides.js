@@ -120,6 +120,63 @@
     </svg>`;
   }
 
+  const ST = D.stages;
+
+  // Slide 8 panel: two small multiples, because decode (seconds) would hide queue and prefill (milliseconds).
+  function anatomyPanel() {
+    const C = [1, 8, 32, 64];
+    const w = 988, h = 420, pad = 56, mid = 520;
+    const ttft = C.map((c) => (ST[c].queue + ST[c].prefill) * 1000);
+    const maxA = Math.ceil(Math.max(...ttft) / 100) * 100;
+    const maxB = Math.ceil(Math.max(...C.map((c) => ST[c].decode)) / 2) * 2;
+    const plot = (x0, x1, max, fmt, bars, title) => {
+      const top = 58, bot = h - 54, ph = bot - top, gap = (x1 - x0) / C.length, bw = Math.min(70, gap * 0.52);
+      const grid = [0, 0.5, 1].map((f) => `<line x1="${x0}" x2="${x1}" y1="${bot - f * ph}" y2="${bot - f * ph}" class="grid"/><text x="${x0 - 10}" y="${bot - f * ph + 5}" font-size="13" text-anchor="end" class="t-muted">${fmt(f * max)}</text>`).join('');
+      const body = C.map((c, k) => {
+        const bx = x0 + gap * k + (gap - bw) / 2;
+        let y = bot;
+        const segs = bars(c).map(([v, cls, op], j) => {
+          const bh = Math.max(v > 0 ? 3 : 0, (v / max) * ph); y -= bh;
+          return `<rect x="${bx}" y="${y}" width="${bw}" height="${bh}" rx="3" class="${cls} rise" style="opacity:${op};animation-delay:${0.15 + k * 0.18 + j * 0.25}s"/>`;
+        }).join('');
+        const tot = bars(c).reduce((a, [v]) => a + v, 0);
+        return `${segs}<text x="${bx + bw / 2}" y="${y - 12}" font-size="17" font-weight="600" text-anchor="middle" class="late" style="animation-delay:${0.7 + k * 0.18}s">${fmt(tot, true)}</text>
+          <text x="${bx + bw / 2}" y="${bot + 26}" font-size="15" text-anchor="middle" class="t-muted">c=${c}</text>`;
+      }).join('');
+      return `${label(x0, 30, title)}${grid}${body}`;
+    };
+    const msf = (v, exact) => (exact ? `${Math.round(v)} ms` : `${Math.round(v)}`);
+    const sf = (v, exact) => (exact ? `${v.toFixed(1)} s` : `${Math.round(v)} s`);
+    return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="100%">
+      ${plot(pad + 20, mid - 40, maxA, msf, (c) => [[ST[c].queue * 1000, 'f-warn', 1], [ST[c].prefill * 1000, 'f-accent', 1]], 'BEFORE THE FIRST TOKEN · MS')}
+      <rect x="${pad + 20}" y="${h - 22}" width="12" height="12" rx="2" class="f-warn"/><text x="${pad + 38}" y="${h - 12}" font-size="13">queue</text>
+      <rect x="${pad + 104}" y="${h - 22}" width="12" height="12" rx="2" class="f-accent"/><text x="${pad + 122}" y="${h - 12}" font-size="13">prefill</text>
+      <line x1="${mid}" x2="${mid}" y1="20" y2="${h - 20}" class="grid"/>
+      ${plot(mid + 70, w - 30, maxB, sf, (c) => [[ST[c].decode, 'f-accent', 0.45]], 'DECODE · SECONDS')}
+    </svg>`;
+  }
+
+  // Slide 10 panel: the four DCGM runs back to back, drawn left to right like a dashboard replay.
+  function dcgmPanel() {
+    const C = [1, 8, 32, 64];
+    const w = 898, h = 262, x0 = 58, x1 = w - 18, top = 34, bot = h - 18;
+    const n = C.reduce((a, c) => a + D.dcgm_series[c].points.length, 0);
+    const sx = (x1 - x0) / (n - 1), sy = (v) => bot - (v / 100) * (bot - top);
+    let i = 0;
+    const pts = [[], [], []], seps = [];
+    C.forEach((c, k) => {
+      const P = D.dcgm_series[c].points;
+      seps.push([x0 + i * sx, c, P.length]);
+      P.forEach((r) => { r.forEach((v, j) => pts[j].push(`${(x0 + i * sx).toFixed(1)},${sy(v).toFixed(1)}`)); i++; });
+    });
+    const grid = [0, 25, 50, 75, 100].map((v) => `<line x1="${x0}" x2="${x1}" y1="${sy(v)}" y2="${sy(v)}" class="grid"/><text x="${x0 - 10}" y="${sy(v) + 4}" font-size="12" text-anchor="end" class="t-muted">${v}%</text>`).join('');
+    const sep = seps.map(([x, c, len], k) => `${k ? `<line x1="${x}" x2="${x}" y1="${top - 8}" y2="${bot}" style="stroke:var(--border)" stroke-dasharray="4 4"/>` : ''}<text x="${x + (len * sx) / 2}" y="${top - 14}" font-size="14" font-weight="600" text-anchor="middle" class="t-muted">c=${c}</text>`).join('');
+    const line = (j, color, wdt) => `<polyline points="${pts[j].join(' ')}" fill="none" style="stroke:${color}" stroke-width="${wdt}" stroke-linejoin="round"/>`;
+    return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="100%" preserveAspectRatio="none">
+      <defs><clipPath id="dcgm-wipe"><rect x="0" y="0" width="${w}" height="${h}" class="wipe"/></clipPath></defs>${grid}${sep}
+      <g clip-path="url(#dcgm-wipe)">${line(2, 'var(--warn-fill)', 2)}${line(0, 'var(--good)', 2.2)}${line(1, 'var(--accent-fill)', 3)}</g></svg>`;
+  }
+
   window.CHAPTERS = ['The map', 'Seven layers', 'Three cases', 'Take home'];
 
   const sweep = D.sweep;
@@ -363,8 +420,11 @@
       lede: 'vLLM exports 379 Prometheus series: queue, prefill, decode, KV usage, preemptions, cache hits.',
       tool: 'Prometheus + Grafana · always on',
       scene: () => `
-        <div class="media" style="left:0;top:0;width:990px;height:520px"><img src="assets/grafana-request-anatomy.gif" alt="Grafana request anatomy dashboard as load rises from 1 to 64 concurrent requests"/></div>
-        <p class="src">Dashboard: llm-d-inference-sim calibrated to the L40S results, so <b>simulated</b>. Hit rates on the right: real L40S /metrics.</p>
+        <div class="panel" style="left:0;top:0;width:990px;height:520px">
+          <div class="panel-head"><b>Where a request spends its time</b><code>rate(vllm:request_{queue,prefill,decode}_time_seconds_sum[1m]) / rate(…_count[1m])</code><span class="chip">REAL L40S</span></div>
+          <div class="panel-body">${anatomyPanel()}</div>
+        </div>
+        <p class="src" style="bottom:-26px">Average per request from vLLM's own histograms, /metrics scraped before and after each run (n = ${ST[1].n} to ${ST[64].n} requests).</p>
         <div style="position:absolute;left:1018px;right:0;top:0;display:grid;gap:16px">
           <div data-s="1" class="card" style="padding:18px 20px">
             <span class="label warn">Prefix-cache hit rate · real L40S</span>
@@ -381,7 +441,7 @@
           </div>
         </div>`,
       notes: [
-        'Layer two, engine metrics. vLLM exposes 379 Prometheus series. This is our request-anatomy dashboard in the repo, here driven by the llm-d inference simulator calibrated to our L40S numbers. Watch TTFT p99 jump when concurrency passes the 32 running slots and requests start waiting, while TPOT moves much less. The same story as the client.',
+        `Layer two, engine metrics. vLLM exposes 379 Prometheus series. This is the request-anatomy panel from our dashboard, with the real L40S numbers: the average time a request spends in each stage, from vLLM's own histograms. From 1 to 64 concurrent requests, queue time goes from zero to ${Math.round(ST[64].queue * 1000)} milliseconds and prefill from ${Math.round(ST[1].prefill * 1000)} to ${Math.round(ST[64].prefill * 1000)}. That is what the user feels before the first token. Decode grows from ${ST[1].decode.toFixed(1)} to ${ST[64].decode.toFixed(1)} seconds, shared across more requests. The same story as the client.`,
         '[→ reveal] And here metrics paid for themselves. Our concurrency sweep used random prompts. Random prompts should never hit the prefix cache. We had 98 percent hits.',
         '[→ reveal] The random dataset uses a fixed seed. Later runs repeated prompts that earlier runs had already cached. The c=1 numbers are flattered. We kept them, and we marked them, because that is what really happened.',
         '[→ reveal] But metrics are averages. They tell you prefill got slower. They cannot tell you which request, or why. For that, we need traces.',
@@ -443,13 +503,17 @@
       lede: 'GPU util only means a kernel was running. DCGM profiling fields show how much of the chip did anything.',
       tool: 'DCGM · always on',
       scene: () => `
-        <div class="media" style="left:0;top:0;width:900px;height:388px"><img src="assets/grafana-gpu-truth.gif" alt="Grafana GPU dashboard replaying real L40S DCGM samples: GPU util at 100% while tensor activity stays low"/></div>
+        <div class="panel" style="left:0;top:0;width:900px;height:388px">
+          <div class="panel-head"><b>Is the GPU doing useful work?</b><code>DCGM_FI_DEV_GPU_UTIL · DCGM_FI_PROF_PIPE_TENSOR_ACTIVE · DCGM_FI_PROF_DRAM_ACTIVE</code><span class="chip">REAL L40S</span></div>
+          <div class="panel-body">${dcgmPanel()}</div>
+          <div class="legend"><span><i style="background:var(--good)"></i>GPU util · 203</span><span><i style="background:var(--accent-fill)"></i>Tensor active · 1004</span><span><i style="background:var(--warn-fill)"></i>DRAM active · 1005</span></div>
+        </div>
         <div style="position:absolute;left:0;top:404px;width:900px;height:120px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
           <div data-s="1" class="card" style="padding:16px 20px"><span class="label">GPU util · c=1</span><div class="num" style="font-size:50px;margin-top:12px">${Math.round(D.dcgm[1].gpu_util_pct)}%</div></div>
           <div data-s="1" class="card alarm" style="padding:16px 20px;transition-delay:.15s"><span class="label">Tensor active · c=1</span><div class="num bad" style="font-size:50px;margin-top:12px">${pct(D.dcgm[1].tensor_active * 100)}</div></div>
           <div data-s="1" class="card hot" style="padding:16px 20px;transition-delay:.3s"><span class="label">Tensor active · c=64</span><div class="num accent" style="font-size:50px;margin-top:12px">${pct(D.dcgm[64].tensor_active * 100, 0)}</div></div>
         </div>
-        <p class="src">Real L40S DCGM samples, 500 ms apart, runs c=1 → 8 → 32 → 64, replayed into Prometheus with promtool.</p>
+        <p class="src" style="bottom:-26px">Real L40S DCGM samples, 500 ms apart, runs c=1 → 8 → 32 → 64 back to back. Idle time between runs removed.</p>
         <div style="position:absolute;left:928px;right:0;top:0;display:grid;gap:16px">
           <div class="card" style="padding:18px 20px">
             <span class="label">DCGM fields on the dashboard</span>
@@ -462,7 +526,7 @@
           </div>
         </div>`,
       notes: [
-        'Layer four. Remember the green GPU utilization tile? This is real DCGM data from the L40S, replayed into Prometheus: concurrency 1, 8, 32, 64 one after another.',
+        'Layer four. Remember the green GPU utilization tile? This is real DCGM data from the L40S, sampled every 500 milliseconds: concurrency 1, 8, 32 and 64, one after another.',
         '[→ reveal] The green line, GPU util, sits at 100 percent the whole time. The blue line, tensor cores active: at one request, 0.1 percent. At 64, 34 percent.',
         '[→ reveal] GPU util only means some kernel was running. At batch one, decode is memory-bound: it streams all 15 gigabytes of weights for every token. DRAM is 92 percent busy, tensor cores are idle. Batching is what turns those bytes into tokens. If you autoscale on GPU util, you are scaling on the wrong number. Use DCGM profiling fields.',
       ],
@@ -733,7 +797,6 @@
       chapter: 3, layout: 'end', short: 'Thank you', time: '0:30',
       scene: () => `
         <div style="flex:1.25">
-          <div class="stamp" aria-hidden="true"><span><small>New Delhi</small><b>Thank you</b><em>★ ★ ★</em></span></div>
           <span class="eyebrow">Thank you · questions?</span>
           <h1 style="margin-top:22px">Tracing finds the slow stage.<br><em>Profiling explains it.</em></h1>
           <p class="byline">Rudraksh Karpe <span>· rudrakshkarpe.com</span></p>

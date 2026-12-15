@@ -16,7 +16,7 @@ profiling one LLM inference request from the gateway to the GPU kernel on vLLM +
 | `scripts/extract-nsys.sh` | Turns an Nsight report into small CSVs |
 | `results/l40s-qwen2.5-7b-2026-12-09/` | Raw data behind every published number |
 | `observability/` | Docker Compose stack: Prometheus, Grafana, Jaeger, OTel Collector |
-| `observability/replay/` | Rebuilds the Grafana GIFs without a GPU (DCGM replay, simulator load, capture) |
+| `observability/replay/` | Rebuilds the Grafana dashboards and GIFs without a GPU (DCGM replay, simulator load, capture) |
 | `sim/` | llm-d-inference-sim profile calibrated to the L40S results |
 | `docs/` | Methodology, request anatomy, case studies, pitfalls, playbook |
 | `slides/` | The talk deck: static HTML, CSS and JS. `data.js` and `SPEAKER_NOTES.md` are generated; see `slides/README.md` |

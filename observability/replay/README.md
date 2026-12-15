@@ -1,6 +1,6 @@
 # Replay: Grafana without the GPU
 
-The L40S host is gone. These scripts rebuild the dashboard GIFs used in the slides.
+The L40S host is gone. These scripts rebuild the Grafana dashboards and GIFs from the published data. The slides draw their own panels from `slides/data.js` instead.
 
 ## GPU dashboard from real DCGM samples
 
