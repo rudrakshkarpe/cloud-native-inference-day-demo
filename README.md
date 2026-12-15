@@ -104,6 +104,7 @@ Full write-up: [docs/profiling-approach.md](docs/profiling-approach.md).
 | [observability/](observability/) | OTel Collector with tail sampling, Jaeger, Prometheus, Grafana dashboards (Docker Compose) |
 | [sim/](sim/) | `llm-d-inference-sim` profile calibrated from the L40S results |
 | [scripts/](scripts/) | Host setup, vLLM launcher, experiment runner, analysis |
+| [slides/](slides/) | The talk deck: HTML slides with speaker notes and presenter view, runs on localhost |
 
 ## Reproduce
 
@@ -124,6 +125,17 @@ docker run -d -e POD_IP=127.0.0.1 -p 8000:8000 -v $PWD/../sim:/cfg \
   ghcr.io/llm-d/llm-d-inference-sim:v1.1.0 --config /cfg/qwen2.5-7b-l40s.yaml
 # Grafana: http://localhost:3000   Jaeger: http://localhost:16686
 ```
+
+## Slides
+
+The talk deck lives in [slides/](slides/). Serve it from the repository root and open it in a browser:
+
+```bash
+python3 -m http.server 8080 -d slides
+# http://localhost:8080/   arrow keys to move, S for the presenter window, N for notes
+```
+
+Or open [slides/Where_Did_My_Token_Go.html](slides/Where_Did_My_Token_Go.html) directly; it works offline.
 
 ## Stack
 
@@ -150,7 +162,7 @@ Gaps we hit, framed as invitations:
 
 - [x] Track B: real-GPU results, charts, docs, dashboards
 - [ ] Track A: kind cluster with gateway, llm-d EPP and simulator pods
-- [ ] Slides and animated deck
+- [x] Slides and animated deck ([slides/](slides/))
 - [ ] Reruns: clean single-request prefill timing, steady-state py-spy capture
 
 ## License
